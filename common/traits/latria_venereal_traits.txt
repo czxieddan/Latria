@@ -15,7 +15,7 @@ latria_wanton_bloom = {
 	health = -0.1
 	fertility = -0.05
 
-	ruler_designer_cost = 20
+	ruler_designer_cost = -30
 	# Enable character-creation selection once the icons are finalized.
 	shown_in_ruler_designer = yes
 
@@ -65,7 +65,7 @@ latria_bone_fire = {
 
 	health = -0.1
 
-	ruler_designer_cost = 20
+	ruler_designer_cost = -20
 	shown_in_ruler_designer = yes
 
 	desc = {
@@ -111,7 +111,7 @@ latria_wanton_madness = {
 
 	stress_gain_mult = 0.1
 
-	ruler_designer_cost = 20
+	ruler_designer_cost = -15
 	shown_in_ruler_designer = yes
 
 	desc = {
@@ -161,7 +161,7 @@ latria_bayberry_pox = {
 
 	attraction_opinion = -5
 
-	ruler_designer_cost = 20
+	ruler_designer_cost = -10
 	shown_in_ruler_designer = yes
 
 	desc = {
@@ -209,7 +209,7 @@ latria_hidden_rot = {
 	health = -0.1
 	dread_baseline_add = -2
 
-	ruler_designer_cost = 20
+	ruler_designer_cost = -25
 	shown_in_ruler_designer = yes
 
 	desc = {
