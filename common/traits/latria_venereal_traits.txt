@@ -1,7 +1,7 @@
 ﻿# Period-flavored venereal diseases (folk names, not modern medical terms), varied in nature:
 # wasting, consumptive fever, madness, sores, and deep rot - not all the same "sore" symptom.
 # Each is a single trait with a faltering_heart-style track (25/50/75/100), not split traits.
-# shown_in_ruler_designer is kept "no" for now (grayscale rollout): flip the commented "yes" once icons are final.
+# shown_in_ruler_designer is "yes": the diseases are selectable at character creation now that icons are final.
 # Placeholder icons are copies of vanilla lovers_pox.dds and are meant to be replaced per the manifest.
 
 latria_wanton_bloom = {
@@ -17,8 +17,7 @@ latria_wanton_bloom = {
 
 	ruler_designer_cost = 20
 	# Enable character-creation selection once the icons are finalized.
-	shown_in_ruler_designer = no
-	# shown_in_ruler_designer = yes
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -67,8 +66,7 @@ latria_bone_fire = {
 	health = -0.1
 
 	ruler_designer_cost = 20
-	shown_in_ruler_designer = no
-	# shown_in_ruler_designer = yes
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -114,8 +112,7 @@ latria_wanton_madness = {
 	stress_gain_mult = 0.1
 
 	ruler_designer_cost = 20
-	shown_in_ruler_designer = no
-	# shown_in_ruler_designer = yes
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -165,8 +162,7 @@ latria_bayberry_pox = {
 	attraction_opinion = -5
 
 	ruler_designer_cost = 20
-	shown_in_ruler_designer = no
-	# shown_in_ruler_designer = yes
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -214,8 +210,7 @@ latria_hidden_rot = {
 	dread_baseline_add = -2
 
 	ruler_designer_cost = 20
-	shown_in_ruler_designer = no
-	# shown_in_ruler_designer = yes
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {

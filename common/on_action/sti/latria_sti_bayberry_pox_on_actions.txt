@@ -8,10 +8,10 @@ latria_on_act_sti_spread = {
 			}
 			if = {
 				limit = { scope:latria_act_kind = flag:latria_act_intercourse }
-				# latria_sti_transmit_disease_pair = { DISEASE = latria_bayberry_pox CHANCE = 40 }
+				latria_sti_transmit_disease_pair = { DISEASE = latria_bayberry_pox CHANCE = 40 }
 			}
 			else = {
-				# latria_sti_transmit_disease_pair = { DISEASE = latria_bayberry_pox CHANCE = 15 }
+				latria_sti_transmit_disease_pair = { DISEASE = latria_bayberry_pox CHANCE = 15 }
 			}
 		}
 	}
