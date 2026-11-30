@@ -1,5 +1,12 @@
-﻿# Wanton's Madness (insanity) STI: spread + infection on_actions. Grayscale: spread lines commented until icons are final.
+﻿# Wanton's Madness (insanity) STI: registers this disease's spread + infection handlers.
 latria_on_act_sti_spread = {
+	on_actions = { latria_sti_wanton_madness_spread }
+}
+latria_on_sti_contract = {
+	on_actions = { latria_sti_wanton_madness_contract }
+}
+
+latria_sti_wanton_madness_spread = {
 	effect = {
 		if = {
 			limit = {
@@ -16,7 +23,8 @@ latria_on_act_sti_spread = {
 		}
 	}
 }
-latria_on_sti_contract = {
+
+latria_sti_wanton_madness_contract = {
 	effect = {
 		if = {
 			limit = { scope:disease_type = flag:latria_wanton_madness }

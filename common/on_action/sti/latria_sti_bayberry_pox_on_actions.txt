@@ -1,5 +1,13 @@
-﻿# Bayberry Pox (sores) STI: spread + infection on_actions. Sores re-aggravate with every act, so carriers gain track progress per act.
+﻿# Bayberry Pox (sores) STI: registers this disease's spread + infection handlers.
+# Sores re-aggravate with every act, so carriers gain a little track progress per act.
 latria_on_act_sti_spread = {
+	on_actions = { latria_sti_bayberry_pox_spread }
+}
+latria_on_sti_contract = {
+	on_actions = { latria_sti_bayberry_pox_contract }
+}
+
+latria_sti_bayberry_pox_spread = {
 	effect = {
 		if = {
 			limit = {
@@ -29,7 +37,8 @@ latria_on_act_sti_spread = {
 		}
 	}
 }
-latria_on_sti_contract = {
+
+latria_sti_bayberry_pox_contract = {
 	effect = {
 		if = {
 			limit = { scope:disease_type = flag:latria_bayberry_pox }

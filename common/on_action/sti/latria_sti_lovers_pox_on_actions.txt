@@ -1,6 +1,14 @@
-﻿# Genital herpes (lovers_pox) STI: spread + infection on_actions.
-# Spread: latria_on_act_sti_spread. Infection: latria_on_sti_contract. Both merge across the sti/ files.
+﻿# Genital herpes (lovers_pox) STI: registers this disease's spread + infection handlers.
+# The shared on_actions only accumulate on_actions lists (they must not each define an effect);
+# the actual effect lives in the disease-specific on_actions below.
 latria_on_act_sti_spread = {
+	on_actions = { latria_sti_lovers_pox_spread }
+}
+latria_on_sti_contract = {
+	on_actions = { latria_sti_lovers_pox_contract }
+}
+
+latria_sti_lovers_pox_spread = {
 	effect = {
 		if = {
 			limit = {
@@ -17,7 +25,8 @@ latria_on_act_sti_spread = {
 		}
 	}
 }
-latria_on_sti_contract = {
+
+latria_sti_lovers_pox_contract = {
 	effect = {
 		if = {
 			limit = { scope:disease_type = flag:lovers_pox }
