@@ -69,7 +69,7 @@ random_yearly_everyone_pulse = {
 
 # At game start, seed the venereal diseases into the AI population at low, period-plausible rates.
 # Only AI characters aged 21+ whose highest title is a duchy or lower (or who hold no title at all).
-# Chances are per-disease independent rolls (roughly a few percent of the eligible population overall).
+# Weights are per-10000 (random_list relative weights), so sub-1% rates actually roll; personality nudges the odds.
 latria_sti_starting_assignment = {
 	effect = {
 		every_living_character = {
@@ -79,25 +79,60 @@ latria_sti_starting_assignment = {
 				age >= latria_sti_starting_minimum_age
 				NOT = { highest_held_title_tier >= tier_kingdom }
 			}
-			random = {
-				chance = 1.5
-				add_trait = latria_bayberry_pox
+			random_list = {
+				9850 = { }
+				150 = {
+					modifier = { factor = 3    has_trait = lustful }
+					modifier = { factor = 2    has_trait = seducer }
+					modifier = { factor = 1.5  has_trait = lifestyle_reveler }
+					modifier = { factor = 0.5  has_trait = chaste }
+					modifier = { factor = 0.5  has_trait = celibate }
+					add_trait = latria_bayberry_pox
+				}
 			}
-			random = {
-				chance = 0.8
-				add_trait = latria_bone_fire
+			random_list = {
+				9920 = { }
+				80 = {
+					modifier = { factor = 3    has_trait = lustful }
+					modifier = { factor = 2    has_trait = seducer }
+					modifier = { factor = 1.5  has_trait = lifestyle_reveler }
+					modifier = { factor = 0.5  has_trait = chaste }
+					modifier = { factor = 0.5  has_trait = celibate }
+					add_trait = latria_bone_fire
+				}
 			}
-			random = {
-				chance = 0.4
-				add_trait = latria_hidden_rot
+			random_list = {
+				9960 = { }
+				40 = {
+					modifier = { factor = 3    has_trait = lustful }
+					modifier = { factor = 2    has_trait = seducer }
+					modifier = { factor = 1.5  has_trait = lifestyle_reveler }
+					modifier = { factor = 0.5  has_trait = chaste }
+					modifier = { factor = 0.5  has_trait = celibate }
+					add_trait = latria_hidden_rot
+				}
 			}
-			random = {
-				chance = 0.3
-				add_trait = latria_wanton_bloom
+			random_list = {
+				9970 = { }
+				30 = {
+					modifier = { factor = 3    has_trait = lustful }
+					modifier = { factor = 2    has_trait = seducer }
+					modifier = { factor = 1.5  has_trait = lifestyle_reveler }
+					modifier = { factor = 0.5  has_trait = chaste }
+					modifier = { factor = 0.5  has_trait = celibate }
+					add_trait = latria_wanton_bloom
+				}
 			}
-			random = {
-				chance = 0.2
-				add_trait = latria_wanton_madness
+			random_list = {
+				9980 = { }
+				20 = {
+					modifier = { factor = 3    has_trait = lustful }
+					modifier = { factor = 2    has_trait = seducer }
+					modifier = { factor = 1.5  has_trait = lifestyle_reveler }
+					modifier = { factor = 0.5  has_trait = chaste }
+					modifier = { factor = 0.5  has_trait = celibate }
+					add_trait = latria_wanton_madness
+				}
 			}
 		}
 	}
