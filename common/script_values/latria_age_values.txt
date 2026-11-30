@@ -65,3 +65,8 @@ latria_white_tiger_female_minimum_age = {
 latria_white_tiger_male_minimum_age = {
 	value = 11
 }
+
+# Minimum age for a character to be seeded with a venereal disease at game start.
+latria_sti_starting_minimum_age = {
+	value = 21
+}

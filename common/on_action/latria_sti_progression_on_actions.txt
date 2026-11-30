@@ -66,3 +66,43 @@ latria_sti_progression_pulse = {
 random_yearly_everyone_pulse = {
 	on_actions = { latria_sti_progression_pulse }
 }
+
+# At game start, seed the venereal diseases into the AI population at low, period-plausible rates.
+# Only AI characters aged 21+ whose highest title is a duchy or lower (or who hold no title at all).
+# Chances are per-disease independent rolls (roughly a few percent of the eligible population overall).
+latria_sti_starting_assignment = {
+	effect = {
+		every_living_character = {
+			limit = {
+				is_alive = yes
+				is_ai = yes
+				age >= latria_sti_starting_minimum_age
+				NOT = { tier >= KING }
+			}
+			random = {
+				chance = 1.5
+				add_trait = latria_bayberry_pox
+			}
+			random = {
+				chance = 0.8
+				add_trait = latria_bone_fire
+			}
+			random = {
+				chance = 0.4
+				add_trait = latria_hidden_rot
+			}
+			random = {
+				chance = 0.3
+				add_trait = latria_wanton_bloom
+			}
+			random = {
+				chance = 0.2
+				add_trait = latria_wanton_madness
+			}
+		}
+	}
+}
+
+on_game_start_after_lobby = {
+	on_actions = { latria_sti_starting_assignment }
+}
