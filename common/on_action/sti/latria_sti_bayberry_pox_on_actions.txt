@@ -1,10 +1,23 @@
-﻿# Bayberry Pox (sores) STI: spread + infection on_actions. Grayscale: spread lines commented until icons are final.
+﻿# Bayberry Pox (sores) STI: spread + infection on_actions. Sores re-aggravate with every act, so carriers gain track progress per act.
 latria_on_act_sti_spread = {
 	effect = {
 		if = {
 			limit = {
 				scope:latria_actor = { is_alive = yes }
 				scope:latria_partner = { is_alive = yes }
+			}
+			# Each act re-aggravates the sores: whichever participant carries it gains a little track progress.
+			scope:latria_actor = {
+				if = {
+					limit = { has_trait = latria_bayberry_pox }
+					add_trait_xp = { trait = latria_bayberry_pox track = latria_bayberry_pox value = 3 }
+				}
+			}
+			scope:latria_partner = {
+				if = {
+					limit = { has_trait = latria_bayberry_pox }
+					add_trait_xp = { trait = latria_bayberry_pox track = latria_bayberry_pox value = 3 }
+				}
 			}
 			if = {
 				limit = { scope:latria_act_kind = flag:latria_act_intercourse }

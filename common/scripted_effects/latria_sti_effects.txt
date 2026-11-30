@@ -51,3 +51,24 @@ latria_sti_transmit_disease_pair = {
 	latria_sti_transmit_one_way = { SOURCE = scope:latria_actor  TARGET = scope:latria_partner DISEASE = $DISEASE$ CHANCE = $CHANCE$ }
 	latria_sti_transmit_one_way = { SOURCE = scope:latria_partner TARGET = scope:latria_actor  DISEASE = $DISEASE$ CHANCE = $CHANCE$ }
 }
+
+# Override vanilla disease_data_save_contraction_effect (called on every disease contraction) to also make an
+# existing wanton's bloom jump a level when the character catches any other illness (opportunistic infection),
+# mirroring the vanilla infirm jump. The original data-tracking block is kept intact. This replaces the need for
+# per-event jumps in the mod STI events.
+disease_data_save_contraction_effect = {
+	if = {
+		limit = {
+			activate_disease_data_tracking_trigger = yes
+			has_variable = disease_data_activate_tracking
+		}
+		change_variable = {
+			name = disease_data_character_$DISEASE$_amount
+			add = 1
+		}
+	}
+	if = {
+		limit = { has_trait = latria_wanton_bloom }
+		add_trait_xp = { trait = latria_wanton_bloom track = latria_wanton_bloom value = 25 }
+	}
+}

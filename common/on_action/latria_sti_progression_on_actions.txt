@@ -1,0 +1,68 @@
+﻿# Yearly progression of the venereal disease tracks, mirroring the vanilla yearly_health_pulse principle
+# (add_trait_xp on a track; each 25 xp = one tier, 100 = max). Rates differ per disease to match its nature.
+# wanton_bloom (AIDS-like wasting): slow but relentless, and accelerates while burdened by another illness.
+# bone_fire (consumptive fever): steady, fairly quick. hidden_rot (deep rot): steady.
+# wanton_madness (neuro): very slow, creeping. bayberry_pox (sores): slow yearly, flares per act instead.
+latria_sti_progression_pulse = {
+	effect = {
+		if = {
+			limit = {
+				has_trait = latria_wanton_bloom
+				is_alive = yes
+			}
+			random = {
+				chance = 100
+				add_trait_xp = { trait = latria_wanton_bloom track = latria_wanton_bloom value = 8 }
+			}
+			if = {
+				limit = { has_any_debilitating_illness = yes }
+				add_trait_xp = { trait = latria_wanton_bloom track = latria_wanton_bloom value = 12 }
+			}
+		}
+		if = {
+			limit = {
+				has_trait = latria_bone_fire
+				is_alive = yes
+			}
+			random = {
+				chance = 100
+				add_trait_xp = { trait = latria_bone_fire track = latria_bone_fire value = 6 }
+			}
+		}
+		if = {
+			limit = {
+				has_trait = latria_hidden_rot
+				is_alive = yes
+			}
+			random = {
+				chance = 100
+				add_trait_xp = { trait = latria_hidden_rot track = latria_hidden_rot value = 5 }
+			}
+		}
+		if = {
+			limit = {
+				has_trait = latria_wanton_madness
+				is_alive = yes
+			}
+			random = {
+				chance = 40
+				add_trait_xp = { trait = latria_wanton_madness track = latria_wanton_madness value = 3 }
+			}
+		}
+		if = {
+			limit = {
+				has_trait = latria_bayberry_pox
+				is_alive = yes
+			}
+			random = {
+				chance = 30
+				add_trait_xp = { trait = latria_bayberry_pox track = latria_bayberry_pox value = 2 }
+			}
+		}
+	}
+}
+
+# Hook the pulse onto the vanilla yearly everyone pulse (on_actions lists merge across definitions).
+random_yearly_everyone_pulse = {
+	on_actions = { latria_sti_progression_pulse }
+}

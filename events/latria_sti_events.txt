@@ -16,7 +16,10 @@ latria_sti.1 = {
 	}
 	right_portrait = scope:infecting_partner
 	trigger = { NOT = { has_trait = latria_wanton_bloom } }
-	immediate = { add_trait_force_tooltip = latria_wanton_bloom }
+	immediate = {
+		disease_data_save_contraction_effect = { DISEASE = latria_wanton_bloom }
+		add_trait_force_tooltip = latria_wanton_bloom
+	}
 	option = {
 		name = latria_sti.1.a
 	}
@@ -34,7 +37,10 @@ latria_sti.2 = {
 	}
 	right_portrait = scope:infecting_partner
 	trigger = { NOT = { has_trait = latria_bone_fire } }
-	immediate = { add_trait_force_tooltip = latria_bone_fire }
+	immediate = {
+		disease_data_save_contraction_effect = { DISEASE = latria_bone_fire }
+		add_trait_force_tooltip = latria_bone_fire
+	}
 	option = {
 		name = latria_sti.2.a
 	}
@@ -52,7 +58,10 @@ latria_sti.3 = {
 	}
 	right_portrait = scope:infecting_partner
 	trigger = { NOT = { has_trait = latria_wanton_madness } }
-	immediate = { add_trait_force_tooltip = latria_wanton_madness }
+	immediate = {
+		disease_data_save_contraction_effect = { DISEASE = latria_wanton_madness }
+		add_trait_force_tooltip = latria_wanton_madness
+	}
 	option = {
 		name = latria_sti.3.a
 	}
@@ -70,7 +79,10 @@ latria_sti.4 = {
 	}
 	right_portrait = scope:infecting_partner
 	trigger = { NOT = { has_trait = latria_bayberry_pox } }
-	immediate = { add_trait_force_tooltip = latria_bayberry_pox }
+	immediate = {
+		disease_data_save_contraction_effect = { DISEASE = latria_bayberry_pox }
+		add_trait_force_tooltip = latria_bayberry_pox
+	}
 	option = {
 		name = latria_sti.4.a
 	}
@@ -88,7 +100,10 @@ latria_sti.5 = {
 	}
 	right_portrait = scope:infecting_partner
 	trigger = { NOT = { has_trait = latria_hidden_rot } }
-	immediate = { add_trait_force_tooltip = latria_hidden_rot }
+	immediate = {
+		disease_data_save_contraction_effect = { DISEASE = latria_hidden_rot }
+		add_trait_force_tooltip = latria_hidden_rot
+	}
 	option = {
 		name = latria_sti.5.a
 	}
