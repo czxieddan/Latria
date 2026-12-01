@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ game_concept_latria_sti: "性病"
+ game_concept_latria_sti_desc: "[latria_sti|E]是经由[latria_sexual_act|E]传播的疾病。"
+ game_concept_latria_sexual_act: "性行为"
+ game_concept_latria_sexual_act_desc: "[latria_sexual_act|E]是二者之间的肉欲之欢。"

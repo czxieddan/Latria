@@ -1,0 +1,12 @@
+﻿# Game concepts for the venereal disease system.
+# latria_sti (venereal disease): parent is the health trait category; spread through latria_sexual_act.
+# latria_sexual_act (sexual act): parent is the interaction category; the carnal act between two partners.
+latria_sti = {
+	parent = health_trait
+	texture = "gfx/interface/icons/traits/latria_bayberry_pox.dds"
+}
+
+latria_sexual_act = {
+	parent = interaction
+	texture = "gfx/interface/icons/character_interactions/latria_propose_intercourse.dds"
+}
