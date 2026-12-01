@@ -64,3 +64,14 @@ latria_ai_carnal_scope_is_restricted = {
 latria_ai_carnal_scope_includes_courtiers = {
 	has_game_rule = latria_ai_carnal_scope_ruler_court
 }
+
+# Evaluated in the receiving character's scope. False when the rule blocks this target:
+# "none" blocks everyone; "ai_only" blocks a player target at the moment of transmission
+# (no ruler-switching is considered). A save that never stored the rule behaves as default.
+latria_sti_transmission_allows_target = {
+	NOT = { has_game_rule = latria_sti_transmission_none }
+	NOT = {
+		has_game_rule = latria_sti_transmission_ai_only
+		is_ai = no
+	}
+}

@@ -85,3 +85,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "Игрок может начать смертельную ласку или связь независимо от [intrigue|E]. Никто другой начать их не может."
  setting_latria_fatal_scheme_intrigue_everyone: "#high Все игнорируют интригу#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "Любой может начать смертельную ласку или связь независимо от [intrigue|E]."
+
+ rule_latria_sti_transmission: "Передача венерических болезней"
+ setting_latria_sti_transmission_default: "По умолчанию"
+ setting_latria_sti_transmission_default_desc: "Венерические болезни передаются как обычно при половых актах."
+ setting_latria_sti_transmission_ai_only: "#high Только ИИ#!"
+ setting_latria_sti_transmission_ai_only_desc: "Венерические болезни никогда не передаются персонажу игрока."
+ setting_latria_sti_transmission_none: "#high Нет#!"
+ setting_latria_sti_transmission_none_desc: "Венерические болезни не передаются."

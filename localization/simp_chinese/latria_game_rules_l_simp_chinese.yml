@@ -86,3 +86,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "玩家无视[intrigue|E]即可发起致命爱抚与交合计谋。其他角色不能发起。"
  setting_latria_fatal_scheme_intrigue_everyone: "#high 所有人无视计谋点数可用#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "任何人都无视[intrigue|E]即可发起致命爱抚与交合计谋。"
+
+ rule_latria_sti_transmission: "性病传染"
+ setting_latria_sti_transmission_default: "默认"
+ setting_latria_sti_transmission_default_desc: "性病随性行为照常传播。"
+ setting_latria_sti_transmission_ai_only: "#high 仅AI#!"
+ setting_latria_sti_transmission_ai_only_desc: "性病不会传给玩家角色。"
+ setting_latria_sti_transmission_none: "#high 无#!"
+ setting_latria_sti_transmission_none_desc: "性病不会传染。"

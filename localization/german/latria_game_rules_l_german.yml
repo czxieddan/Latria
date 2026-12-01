@@ -86,3 +86,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "Ein Spieler kann ein Komplott tödlicher Berührung oder Verbindung unabhängig von [intrigue|E] beginnen. Niemand sonst kann eines beginnen."
  setting_latria_fatal_scheme_intrigue_everyone: "#high Alle ignorieren Intrige#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "Jeder kann ein Komplott tödlicher Berührung oder Verbindung unabhängig von [intrigue|E] beginnen."
+
+ rule_latria_sti_transmission: "Übertragung von Geschlechtskrankheiten"
+ setting_latria_sti_transmission_default: "Standard"
+ setting_latria_sti_transmission_default_desc: "Geschlechtskrankheiten verbreiten sich normal durch sexuelle Handlungen."
+ setting_latria_sti_transmission_ai_only: "#high Nur KI#!"
+ setting_latria_sti_transmission_ai_only_desc: "Geschlechtskrankheiten verbreiten sich nie auf eine Spielerfigur."
+ setting_latria_sti_transmission_none: "#high Keine#!"
+ setting_latria_sti_transmission_none_desc: "Geschlechtskrankheiten verbreiten sich nie."

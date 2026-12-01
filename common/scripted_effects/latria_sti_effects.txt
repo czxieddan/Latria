@@ -29,6 +29,7 @@ latria_sti_transmit_one_way = {
 			$TARGET$ = { NOT = { has_trait = $DISEASE$ } }
 			$TARGET$ = { NOT = { has_character_flag = $DISEASE$ } }
 			$TARGET$ = { NOT = { has_character_flag = immune_to_disease } }
+			$TARGET$ = { latria_sti_transmission_allows_target = yes }
 		}
 		random = {
 			chance = $CHANCE$

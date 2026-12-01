@@ -148,3 +148,15 @@ latria_vicar_mandate = {
 	latria_vicar_mandate_enabled = {}
 	latria_vicar_mandate_disabled = {}
 }
+
+latria_sti_transmission = {
+	categories = {
+		latria health
+	}
+
+	default = latria_sti_transmission_default
+
+	latria_sti_transmission_default = {}
+	latria_sti_transmission_ai_only = {}
+	latria_sti_transmission_none = {}
+}

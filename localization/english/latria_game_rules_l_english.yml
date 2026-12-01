@@ -86,3 +86,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "A player can start a fatal caress or liaison scheme regardless of [intrigue|E]. Nobody else can start one."
  setting_latria_fatal_scheme_intrigue_everyone: "#high Everyone Ignores Intrigue#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "Anyone can start a fatal caress or liaison scheme regardless of [intrigue|E]."
+
+ rule_latria_sti_transmission: "Venereal Disease Transmission"
+ setting_latria_sti_transmission_default: "Default"
+ setting_latria_sti_transmission_default_desc: "Venereal diseases spread through sexual acts as normal."
+ setting_latria_sti_transmission_ai_only: "#high AI Only#!"
+ setting_latria_sti_transmission_ai_only_desc: "Venereal diseases never spread to a player character."
+ setting_latria_sti_transmission_none: "#high None#!"
+ setting_latria_sti_transmission_none_desc: "Venereal diseases never spread."

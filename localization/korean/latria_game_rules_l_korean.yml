@@ -85,3 +85,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "플레이어는 [intrigue|E]와 관계없이 치명적인 애무와 정사 모략을 시작할 수 있습니다. 다른 인물은 시작할 수 없습니다."
  setting_latria_fatal_scheme_intrigue_everyone: "#high 모두가 계략 무시#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "누구나 [intrigue|E]와 관계없이 치명적인 애무와 정사 모략을 시작할 수 있습니다."
+
+ rule_latria_sti_transmission: "성병 전파"
+ setting_latria_sti_transmission_default: "기본"
+ setting_latria_sti_transmission_default_desc: "성병은 평소대로 성행위를 통해 전파된다."
+ setting_latria_sti_transmission_ai_only: "#high AI 한정#!"
+ setting_latria_sti_transmission_ai_only_desc: "성병은 플레이어 캐릭터에게 전파되지 않는다."
+ setting_latria_sti_transmission_none: "#high 없음#!"
+ setting_latria_sti_transmission_none_desc: "성병은 전파되지 않는다."

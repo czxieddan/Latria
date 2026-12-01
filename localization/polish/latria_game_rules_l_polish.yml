@@ -85,3 +85,11 @@
  setting_latria_fatal_scheme_intrigue_player_unrestricted_desc: "Gracz może rozpocząć śmiertelny dotyk lub związek niezależnie od [intrigue|E]. Nikt inny nie może ich rozpocząć."
  setting_latria_fatal_scheme_intrigue_everyone: "#high Wszyscy ignorują intrygę#!"
  setting_latria_fatal_scheme_intrigue_everyone_desc: "Każdy może rozpocząć śmiertelny dotyk lub związek niezależnie od [intrigue|E]."
+
+ rule_latria_sti_transmission: "Przenoszenie chorób wenerycznych"
+ setting_latria_sti_transmission_default: "Domyślna"
+ setting_latria_sti_transmission_default_desc: "Choroby weneryczne przenoszą się normalnie podczas aktów płciowych."
+ setting_latria_sti_transmission_ai_only: "#high Tylko SI#!"
+ setting_latria_sti_transmission_ai_only_desc: "Choroby weneryczne nigdy nie przenoszą się na postać gracza."
+ setting_latria_sti_transmission_none: "#high Brak#!"
+ setting_latria_sti_transmission_none_desc: "Choroby weneryczne nigdy się nie przenoszą."
