@@ -137,10 +137,12 @@
 				NOT = { latria_lack_of_ability_to_say_no = yes }
 			}
 		}
+		latria_act_sti_acceptance_modifiers = yes
 	}
 	ai_will_do = {
 		base = 0
 		modifier = { add = latria_partner_act_ai_desire }
+		modifier = { add = latria_act_sti_willdo_penalty }
 	}
 }
 latria_propose_manual_interaction = {
@@ -275,9 +277,11 @@ latria_propose_manual_interaction = {
 		latria_act_attitude_acceptance_modifiers = yes
 		latria_act_rank_acceptance_modifiers = yes
 		latria_act_recency_acceptance_modifiers = yes
+		latria_act_sti_acceptance_modifiers = yes
 	}
 	ai_will_do = {
 		base = 0
 		modifier = { add = latria_manual_overture_chance }
+		modifier = { add = latria_act_sti_willdo_penalty }
 	}
 }

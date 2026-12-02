@@ -246,3 +246,22 @@ latria_serene_mind_base_chance = {
 	min = 5
 	max = 95
 }
+
+# Added to the carnal act willdo: an infected target makes a character far less willing to initiate,
+# and a sober high ruler almost never beds an infected partner.
+latria_act_sti_willdo_penalty = {
+	value = 0
+	if = {
+		limit = { scope:recipient = { latria_has_venereal_disease = yes } }
+		add = -40
+	}
+	if = {
+		limit = {
+			scope:recipient = { latria_has_venereal_disease = yes }
+			latria_is_high_rank_sober = yes
+		}
+		add = -100
+	}
+	min = -1000
+	max = 0
+}

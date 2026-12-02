@@ -77,6 +77,7 @@
  latria_act_accept_rival: "[rival|E]: $VALUE|+0=$"
  latria_act_accept_nemesis: "[nemesis|E]: $VALUE|+0=$"
  latria_act_accept_pregnant: "$trait_pregnant$: $VALUE|+0=$"
+ latria_act_accept_sti: "[latria_sti|E]: $VALUE|+0=$"
  latria_act_accept_recent_act: "최근의 친밀한 만남: $VALUE|+0=$"
  latria_satisfying_night_opinion: "만족스러운 하룻밤"
  latria_dreadful_night_opinion: "끔찍한 하룻밤"

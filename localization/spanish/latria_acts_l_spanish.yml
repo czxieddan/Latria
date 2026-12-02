@@ -77,6 +77,7 @@
  latria_act_accept_rival: "[rival|E]: $VALUE|+0=$"
  latria_act_accept_nemesis: "[nemesis|E]: $VALUE|+0=$"
  latria_act_accept_pregnant: "$trait_pregnant$: $VALUE|+0=$"
+ latria_act_accept_sti: "[latria_sti|E]: $VALUE|+0=$"
  latria_act_accept_recent_act: "Intimidad reciente: $VALUE|+0=$"
  latria_satisfying_night_opinion: "Una noche satisfactoria"
  latria_dreadful_night_opinion: "Una noche nefasta"

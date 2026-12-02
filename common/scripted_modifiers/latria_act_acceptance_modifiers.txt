@@ -133,3 +133,12 @@ latria_act_recency_acceptance_modifiers = {
 		scope:recipient = { is_ai = yes }
 	}
 }
+
+# An infected proposer makes the recipient far less willing to accept. Shared by both invitations.
+latria_act_sti_acceptance_modifiers = {
+	modifier = {
+		add = -30
+		desc = latria_act_accept_sti
+		scope:puppet_or_actor = { latria_has_venereal_disease = yes }
+	}
+}

@@ -77,6 +77,7 @@
  latria_act_accept_rival: "[rival|E]：$VALUE|+0=$"
  latria_act_accept_nemesis: "[nemesis|E]：$VALUE|+0=$"
  latria_act_accept_pregnant: "$trait_pregnant$：$VALUE|+0=$"
+ latria_act_accept_sti: "[latria_sti|E]：$VALUE|+0=$"
  latria_act_accept_recent_act: "近期有过亲密行为：$VALUE|+0=$"
  latria_satisfying_night_opinion: "令人满意的一夜"
  latria_dreadful_night_opinion: "糟糕透顶的一夜"

@@ -1,0 +1,36 @@
+﻿# Venereal disease (STI) helpers for the carnal act interactions.
+# A carrier is anyone with the trait or the same-named pathogen flag (incubating, not yet symptomatic).
+
+latria_has_venereal_disease = {
+	OR = {
+		has_trait = lovers_pox
+		has_character_flag = lovers_pox
+		has_trait = latria_wanton_bloom
+		has_character_flag = latria_wanton_bloom
+		has_trait = latria_bone_fire
+		has_character_flag = latria_bone_fire
+		has_trait = latria_wanton_madness
+		has_character_flag = latria_wanton_madness
+		has_trait = latria_bayberry_pox
+		has_character_flag = latria_bayberry_pox
+		has_trait = latria_hidden_rot
+		has_character_flag = latria_hidden_rot
+	}
+}
+
+# A sober high ruler: independent ruler or king-and-above, without an STI and without a lustful temperament.
+# Such a character almost never beds an infected partner.
+latria_is_high_rank_sober = {
+	AND = {
+		OR = {
+			is_independent_ruler = yes
+			highest_held_title_tier >= tier_kingdom
+		}
+		NOT = { latria_has_venereal_disease = yes }
+		NOR = {
+			has_trait = lustful
+			has_trait = seducer
+			has_trait = lifestyle_reveler
+		}
+	}
+}
