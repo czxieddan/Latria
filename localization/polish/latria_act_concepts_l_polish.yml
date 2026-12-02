@@ -1,0 +1,5 @@
+﻿l_polish:
+ game_concept_latria_intercourse: "Obcowanie"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E] to rodzaj [latria_sexual_act|E], który łagodzi [latria_sexual_repression|E] postaci i może powodować [GetTrait('pregnant').GetName( GetNullCharacter )]."
+ game_concept_latria_caress: "Pieszczoty"
+ game_concept_latria_caress_desc: "[latria_caress|E] to rodzaj [latria_sexual_act|E], który łagodzi [latria_sexual_repression|E] postaci."

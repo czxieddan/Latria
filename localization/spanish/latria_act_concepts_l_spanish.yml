@@ -1,0 +1,5 @@
+﻿l_spanish:
+ game_concept_latria_intercourse: "Ayuntamiento"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E] es un [latria_sexual_act|E] que alivia la [latria_sexual_repression|E] de un personaje y puede causar [GetTrait('pregnant').GetName( GetNullCharacter )]."
+ game_concept_latria_caress: "Caricia"
+ game_concept_latria_caress_desc: "[latria_caress|E] es un [latria_sexual_act|E] que alivia la [latria_sexual_repression|E] de un personaje."

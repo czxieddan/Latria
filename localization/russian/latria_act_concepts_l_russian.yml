@@ -1,0 +1,5 @@
+﻿l_russian:
+ game_concept_latria_intercourse: "Соитие"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E] — это вид [latria_sexual_act|E], который смягчает [latria_sexual_repression|E] персонажа и может привести к [GetTrait('pregnant').GetName( GetNullCharacter )]."
+ game_concept_latria_caress: "Ласка"
+ game_concept_latria_caress_desc: "[latria_caress|E] — это вид [latria_sexual_act|E], который смягчает [latria_sexual_repression|E] персонажа."

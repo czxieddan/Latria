@@ -1,0 +1,5 @@
+﻿l_japanese:
+ game_concept_latria_intercourse: "交合"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E]は[latria_sexual_act|E]の一種で、[latria_sexual_repression|E]を和らげ、[GetTrait('pregnant').GetName( GetNullCharacter )]を招くこともある。"
+ game_concept_latria_caress: "愛撫"
+ game_concept_latria_caress_desc: "[latria_caress|E]は[latria_sexual_act|E]の一種で、[latria_sexual_repression|E]を和らげる。"

@@ -1,0 +1,5 @@
+﻿l_korean:
+ game_concept_latria_intercourse: "교합"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E]은(는) [latria_sexual_act|E]의 일종으로 [latria_sexual_repression|E]을(를) 완화하며 [GetTrait('pregnant').GetName( GetNullCharacter )]을(를) 일으킬 수 있다."
+ game_concept_latria_caress: "애무"
+ game_concept_latria_caress_desc: "[latria_caress|E]은(는) [latria_sexual_act|E]의 일종으로 [latria_sexual_repression|E]을(를) 완화한다."

@@ -1,0 +1,5 @@
+﻿l_german:
+ game_concept_latria_intercourse: "Beischlaf"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E] ist ein [latria_sexual_act|E], das die [latria_sexual_repression|E] eines Charakters lindert und [GetTrait('pregnant').GetName( GetNullCharacter )] verursachen kann."
+ game_concept_latria_caress: "Streicheln"
+ game_concept_latria_caress_desc: "[latria_caress|E] ist ein [latria_sexual_act|E], das die [latria_sexual_repression|E] eines Charakters lindert."

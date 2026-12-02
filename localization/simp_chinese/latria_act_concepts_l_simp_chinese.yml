@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ game_concept_latria_intercourse: "交合"
+ game_concept_latria_intercourse_desc: "[latria_intercourse|E]是一种[latria_sexual_act|E]，可缓解角色的[latria_sexual_repression|E]，也可能使角色[GetTrait('pregnant').GetName( GetNullCharacter )]。"
+ game_concept_latria_caress: "爱抚"
+ game_concept_latria_caress_desc: "[latria_caress|E]是一种[latria_sexual_act|E]，可缓解角色的[latria_sexual_repression|E]。"

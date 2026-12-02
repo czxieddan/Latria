@@ -1,0 +1,11 @@
+﻿# Carnal act game concepts.
+# latria_intercourse (intercourse) and latria_caress (manual/caress): both are sexual acts, parent interaction.
+latria_intercourse = {
+	parent = interaction
+	texture = "gfx/interface/icons/character_interactions/latria_propose_intercourse.dds"
+}
+
+latria_caress = {
+	parent = interaction
+	texture = "gfx/interface/icons/character_interactions/latria_propose_manual.dds"
+}
