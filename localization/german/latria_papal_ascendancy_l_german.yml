@@ -126,3 +126,5 @@
  game_concept_latria_holy_see_government_desc: "Mit dem Titel [GetTitleByKey('e_latria_holy_see').GetNameNoTier] ist eine [Concept('theocracy', 'theokratische')|E] [government_form|E] unter einem [head_of_faith|E] verbunden, die geistliche und weltliche Macht in einer Hand vereint.\n\nDer [latria_vicar|E] regiert seine [vassals|E] durch die [church_authority|E] und verwaltet den [treasury|E] der Kirche.\n\nDie $latria_divine_succession_law$ regelt, wer den Titel [GetTitleByKey('e_latria_holy_see').GetNameNoTier] erbt: Der [latria_vicar|E] verkündet Gottes Willen und ernennt einen Nachfolger."
  game_concept_latria_vicar: "$latria_holy_see_ruler_male$"
  game_concept_latria_vicar_desc: "Der $game_concept_latria_vicar$ trägt den Titel [GetTitleByKey('e_latria_holy_see').GetNameNoTier] und führt im Namen Gottes die Kirche und die weltlichen Fürsten."
+ game_concept_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ game_concept_latria_vicar_mandate_desc: "Wird ausgerufen, wenn der [latria_vicar|E] das gegen den Papst erhobene Heer zerschlägt und verkündet, dass Gott dem [latria_vicar|E] die absolute Autorität und die Rettung der Welt anvertraut hat."

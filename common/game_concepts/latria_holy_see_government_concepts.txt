@@ -8,3 +8,7 @@ latria_vicar = {
 	texture = "gfx/interface/icons/government_types/latria_holy_see_government.dds"
 	parent = head_of_faith
 }
+
+latria_vicar_mandate = {
+	parent = latria_vicar
+}

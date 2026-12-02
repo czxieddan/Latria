@@ -126,3 +126,5 @@
  game_concept_latria_holy_see_government_desc: "$latria_holy_see_government$是一种由[head_of_faith|E]统治的[theocratic|E][government_form|E]，教会与世俗的权力统一于[GetTitleByKey('e_latria_holy_see').GetNameNoTier]。\n\n[latria_vicar|E]通过[church_authority|E]统辖[vassals|E]，并使用[treasury|E]管理教会的财富。\n\n[GetTitleByKey('e_latria_holy_see').GetNameNoTier]依照$latria_divine_succession_law$传承，由[latria_vicar|E]宣明神意，择定继承人。"
  game_concept_latria_vicar: "$latria_holy_see_ruler_male$"
  game_concept_latria_vicar_desc: "$game_concept_latria_vicar$是[GetTitleByKey('e_latria_holy_see').GetNameNoTier]的[holder|E]，以天主之名统领教会与世俗诸侯。"
+ game_concept_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ game_concept_latria_vicar_mandate_desc: "[latria_vicar|E]击溃为废黜教宗而来的大军后宣告成立，宣称上帝已将绝对的权威与救赎世界的使命托付给[latria_vicar|E]。"

@@ -126,3 +126,5 @@
  game_concept_latria_holy_see_government_desc: "$latria_holy_see_government$는 [head_of_faith|E]가 통치하는 [theocratic|E] [government_form|E]로, 교회와 세속의 권력을 [GetTitleByKey('e_latria_holy_see').GetNameNoTier]에 모은다.\n\n[latria_vicar|E]는 [church_authority|E]으로 [vassals|E]을 다스리며, [treasury|E]로 교회의 재산을 관리한다.\n\n[GetTitleByKey('e_latria_holy_see').GetNameNoTier]는 $latria_divine_succession_law$에 따라 이어지며, [latria_vicar|E]는 신의 뜻을 선포하고 후계자를 정한다."
  game_concept_latria_vicar: "$latria_holy_see_ruler_male$"
  game_concept_latria_vicar_desc: "$game_concept_latria_vicar$는 [GetTitleByKey('e_latria_holy_see').GetNameNoTier]의 [holder|E]로, 신의 이름으로 교회와 세속 제후들을 이끈다."
+ game_concept_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ game_concept_latria_vicar_mandate_desc: "[latria_vicar|E]이 교황에 맞서 일으킨 군세를 격파하고, 신이 [latria_vicar|E]에게 절대적 권위와 세상의 구원을 맡겼다고 선포할 때 선언된다."

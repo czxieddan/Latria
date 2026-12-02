@@ -126,3 +126,5 @@
  game_concept_latria_holy_see_government_desc: "The $latria_holy_see_government$ is a [theocratic|E] [government_form|E] ruled by a [head_of_faith|E], uniting ecclesiastical and temporal power in a single seat.\n\nThe [latria_vicar|E] governs [vassals|E] through [church_authority|E] and administers the wealth of the Church through the [treasury|E].\n\nThe [GetTitleByKey('e_latria_holy_see').GetNameNoTier] passes on through $latria_divine_succession_law$, with the [latria_vicar|E] proclaiming God's will and naming a successor."
  game_concept_latria_vicar: "$latria_holy_see_ruler_male$"
  game_concept_latria_vicar_desc: "The $game_concept_latria_vicar$ is the [holder|E] of the [GetTitleByKey('e_latria_holy_see').GetNameNoTier], leading the Church and secular princes in God's name."
+ game_concept_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ game_concept_latria_vicar_mandate_desc: "Proclaimed when the [latria_vicar|E] breaks the host raised against the Pope, declaring that God has entrusted absolute authority and the salvation of the world to the [latria_vicar|E]."

@@ -126,3 +126,5 @@
  game_concept_latria_holy_see_government_desc: "$latria_holy_see_government$ — [Concept('theocracy', 'теократическая')|E] [government_form|E], при которой [head_of_faith|E] объединяет духовную и светскую власть в своих руках.\n\n[church_authority|E] определяет власть [Concept('latria_vicar', 'наместника')|E] над [Concept('vassals', 'вассалами')|E], а [treasury|E] хранит богатства Церкви.\n\n$latria_divine_succession_law$ определяет, кому перейдёт [GetTitleByKey('e_latria_holy_see').GetNameNoTier]: [latria_vicar|El] провозглашает волю Бога и назначает наследника."
  game_concept_latria_vicar: "$latria_holy_see_ruler_male$"
  game_concept_latria_vicar_desc: "$game_concept_latria_vicar$ — [holder|E] титула [GetTitleByKey('e_latria_holy_see').GetNameNoTier], возглавляющий Церковь и светских князей во имя Бога."
+ game_concept_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ game_concept_latria_vicar_mandate_desc: "Провозглашается, когда [latria_vicar|E] разбивает войско, поднятое против Папы, объявляя, что Бог вручает [latria_vicar|E] абсолютную власть и спасение мира."
