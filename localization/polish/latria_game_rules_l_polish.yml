@@ -54,7 +54,7 @@
  setting_latria_ai_carnal_scope_ruler_court: "#high Władcy i dworzanie#!"
  setting_latria_ai_carnal_scope_ruler_court_desc: "Jak #V Władcy#!, a ponadto [courtiers|E] gracza wraz z ich [spouses|E], [concubines|E], [lovers|E] i [soulmates|E] również są rozliczani co miesiąc."
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high Niedozwolone#!"
  setting_latria_vicar_mandate_disabled_desc: "[secret|E] papieża o kochanku znika, gdy tylko zostanie ujawniony. $latria_papal_scandal_depose_war$ nie wybucha, a [decision|E] „$latria_reveal_papal_secret_decision$” jest niedostępna."
  setting_latria_vicar_mandate_enabled: "Dozwolone"

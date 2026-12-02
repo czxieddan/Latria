@@ -54,7 +54,7 @@
  setting_latria_ai_carnal_scope_ruler_court: "#high Правители и придворные#!"
  setting_latria_ai_carnal_scope_ruler_court_desc: "Как #V Правители#!, а также [courtiers|E] игрока вместе с их [spouses|E], [concubines|E], [lovers|E] и [soulmates|E] тоже рассчитываются ежемесячно."
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high Недоступно#!"
  setting_latria_vicar_mandate_disabled_desc: "[secret|E] Папы о любовнике исчезает, как только его раскрывают. $latria_papal_scandal_depose_war$ не начинается, а [decision|E] «$latria_reveal_papal_secret_decision$» недоступно."
  setting_latria_vicar_mandate_enabled: "Доступно"

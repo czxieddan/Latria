@@ -55,7 +55,7 @@
  setting_latria_ai_carnal_scope_ruler_court_desc: "在#V 是统治者#!的基础上，玩家的[courtiers|E]及其[spouses|E]、[concubines|E]、[lovers|E]、[soulmates|E]也进行每月结算。"
 
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high 禁用#!"
  setting_latria_vicar_mandate_disabled_desc: "教宗的情人[secret|E]一经曝光便随即消失，不会引发$latria_papal_scandal_depose_war$。“$latria_reveal_papal_secret_decision$”[decision|E]不可用。"
  setting_latria_vicar_mandate_enabled: "启用"

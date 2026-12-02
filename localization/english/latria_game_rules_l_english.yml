@@ -55,7 +55,7 @@
  setting_latria_ai_carnal_scope_ruler_court_desc: "As #V Rulers#!, a player's [courtiers|E], together with their [spouses|E], [concubines|E], [lovers|E], and [soulmates|E], are also settled each month."
 
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high Disabled#!"
  setting_latria_vicar_mandate_disabled_desc: "A Pope's lover [secret|E] vanishes as soon as it is exposed, and no $latria_papal_scandal_depose_war$ follows. The $latria_reveal_papal_secret_decision$ [decision|E] is unavailable."
  setting_latria_vicar_mandate_enabled: "Enabled"

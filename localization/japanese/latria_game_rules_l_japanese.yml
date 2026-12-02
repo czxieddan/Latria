@@ -54,7 +54,7 @@
  setting_latria_ai_carnal_scope_ruler_court: "#high 統治者と廷臣#!"
  setting_latria_ai_carnal_scope_ruler_court_desc: "#V 統治者#!と同様に、プレイヤーの[courtiers|E]とその[spouses|E]・[concubines|E]・[lovers|E]・[soulmates|E]も毎月処理されます。"
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high 無効#!"
  setting_latria_vicar_mandate_disabled_desc: "教皇の愛人の[secret|E]は暴露されるとすぐに消え、$latria_papal_scandal_depose_war$は起こりません。[decision|E]「$latria_reveal_papal_secret_decision$」は利用できません。"
  setting_latria_vicar_mandate_enabled: "有効"

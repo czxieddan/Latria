@@ -55,7 +55,7 @@
  setting_latria_ai_carnal_scope_ruler_court_desc: "Wie #V Herrscher#!, zusätzlich werden die [courtiers|E] eines Spielers samt ihren [spouses|E], [concubines|E], [lovers|E] und [soulmates|E] monatlich abgerechnet."
 
 
- rule_latria_vicar_mandate: "$latria_papal_ascendancy.0002.t$"
+ rule_latria_vicar_mandate: "[latria_vicar_mandate|E]"
  setting_latria_vicar_mandate_disabled: "#high Deaktiviert#!"
  setting_latria_vicar_mandate_disabled_desc: "Das Liebhaber-[secret|E] eines Papstes verschwindet, sobald es enthüllt wird, und löst keinen $latria_papal_scandal_depose_war$ aus. Die [decision|E] $latria_reveal_papal_secret_decision$ ist nicht verfügbar."
  setting_latria_vicar_mandate_enabled: "Aktiviert"
