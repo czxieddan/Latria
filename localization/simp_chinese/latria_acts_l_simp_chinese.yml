@@ -1,11 +1,11 @@
 ﻿l_simp_chinese:
  death_latria_intercourse_strain: "死于交合"
  death_latria_manual_strain: "死于爱抚"
- death_latria_wanton_bloom: "死于[GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]"
- death_latria_bone_fire: "死于[GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]"
- death_latria_wanton_madness: "死于[GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]"
- death_latria_bayberry_pox: "死于[GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]"
- death_latria_hidden_rot: "死于[GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]"
+ death_latria_wanton_bloom:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), '随维纳斯醉入长夜、韶华早谢，终不敌', '终是耗尽了颜色，殒于' )][GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]"
+ death_latria_bone_fire:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), '形销骨立、英年早逝，终不敌', '气血熬尽，殁于' )][GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]"
+ death_latria_wanton_madness:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), '沉溺欢愉、韶华之年便失了心魂，终不敌', '神魂俱损，殁于' )][GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]"
+ death_latria_bayberry_pox:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), '芳华正好却肌损形销、英年早逝，终不敌', '肌骨俱损，殁于' )][GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]"
+ death_latria_hidden_rot:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), '内里早被蛀空、未及暮年便油尽灯枯，终不敌', '内里尽腐，殁于' )][GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]"
 
  latria_act.0101.t: "门后"
  latria_act.0101.desc: "房门合上时，走廊里还有人在低声说笑。那些脚步一步步走远，门缝里的光也跟着窄下去。我这才回头，看见[latria_partner.GetShortUIName]已经坐到床边，外衣还搭在臂上，像是进门以后就没再想起它。\n\n灯被吹矮了。椅背上的衣裳谁也没有去理，被褥却很快暖成一片。夜过得很慢，慢到我能听见灯芯每一次轻响；可等我再留意窗外，天色已经白了，靠外的那半床也凉了。\n\n侍从在门外敲了两下，又停住，仿佛不敢确定里面是否已经可以打扰。我这才想起，今日原还有许多事等着我。"

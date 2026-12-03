@@ -1,11 +1,11 @@
 ﻿l_english:
  death_latria_intercourse_strain: "died in carnal pleasure"
  death_latria_manual_strain: "died under a carnal touch"
- death_latria_wanton_bloom:1 "died of [GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]"
- death_latria_bone_fire:1 "died of [GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]"
- death_latria_wanton_madness:1 "died of [GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]"
- death_latria_bayberry_pox:1 "died of [GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]"
- death_latria_hidden_rot:1 "died of [GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]"
+ death_latria_wanton_bloom:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), 'was taken in the flower of youth, following Venus past the veil, by ', 'had the last of the bloom drained from within by ' )][GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]"
+ death_latria_bone_fire:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), 'burned out before full years, devoured from within by ', 'was slowly burned away from the marrow by ' )][GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]"
+ death_latria_wanton_madness:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), 'chased pleasure to an early grave, reason and life both claimed by ', 'had wits and warmth alike undone by ' )][GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]"
+ death_latria_bayberry_pox:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), 'was wasted away in the flower of youth by ', 'was worn down, mark upon mark, by ' )][GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]"
+ death_latria_hidden_rot:0 "[Select_CString( LessThan_int32( CHARACTER.GetAge, '(int32)30' ), 'was hollowed from within and carried off before old age by ', 'was eaten hollow from the inside by ' )][GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]"
 
  latria_act.0101.t: "Behind the Door"
  latria_act.0101.desc: "When the door shuts, people are still talking quietly in the passage. Their footsteps recede, and the line of light in the crack narrows with them. Only then do I turn and see [latria_partner.GetShortUIName] already seated at the edge of the bed, clothes still over one arm, as though forgotten after coming in.\n\nThe lamp has been lowered. Neither of us moves to gather what lies across the chair, though the bedclothes soon grow warm. The night passes slowly enough for me to hear every small crack of the wick. When I look at the window again, daylight is there, and the outer half of the bed has gone cold.\n\nA servant knocks twice and stops, as though unsure whether we may yet be disturbed. Only then do I remember how much of the day is already waiting for me."
