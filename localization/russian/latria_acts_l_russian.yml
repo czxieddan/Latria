@@ -1,6 +1,11 @@
 ﻿l_russian:
  death_latria_intercourse_strain: "умирает во время плотских утех"
  death_latria_manual_strain: "умирает от любовных ласк"
+ death_latria_wanton_bloom: "[Select_CString(CHARACTER.IsFemale, 'умерла', 'умер' )] от болезни «[GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]»"
+ death_latria_bone_fire: "[Select_CString(CHARACTER.IsFemale, 'умерла', 'умер' )] от болезни «[GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]»"
+ death_latria_wanton_madness: "[Select_CString(CHARACTER.IsFemale, 'умерла', 'умер' )] от болезни «[GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]»"
+ death_latria_bayberry_pox: "[Select_CString(CHARACTER.IsFemale, 'умерла', 'умер' )] от болезни «[GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]»"
+ death_latria_hidden_rot: "[Select_CString(CHARACTER.IsFemale, 'умерла', 'умер' )] от болезни «[GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]»"
 
  latria_act.0101.t: "За дверью"
  latria_act.0101.desc: "Когда дверь закрывается, в коридоре ещё тихо разговаривают. Шаги удаляются, и полоска света в щели сужается вместе с ними. Только тогда я оборачиваюсь и вижу, что [latria_partner.GetShortUIName] уже сидит на краю постели: одежда всё ещё лежит на руке, словно о ней забыли, войдя.\n\nЛампа приглушена. Никто из нас не берёт то, что лежит на стуле, но постель скоро теплеет. Ночь тянется так медленно, что я слышу каждый тихий треск фитиля. Когда я снова смотрю в окно, уже светло, и внешняя половина постели остыла.\n\nСлуга стучит дважды и останавливается, словно не уверен, можно ли уже нас беспокоить. Только тогда я вспоминаю, сколько дел уже ждёт меня днём."

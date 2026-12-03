@@ -1,6 +1,11 @@
 ﻿l_korean:
  death_latria_intercourse_strain: "육욕의 쾌락을 즐기다 사망함"
  death_latria_manual_strain: "애무를 받다 사망함"
+ death_latria_wanton_bloom: "[GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]으로 사망"
+ death_latria_bone_fire: "[GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]으로 사망"
+ death_latria_wanton_madness: "[GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]으로 사망"
+ death_latria_bayberry_pox: "[GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]으로 사망"
+ death_latria_hidden_rot: "[GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]으로 사망"
 
  latria_act.0101.t: "문 뒤에서"
  latria_act.0101.desc: "문이 닫힐 때도 복도에서는 낮은 말소리가 남아 있다. 발소리가 멀어지고, 문틈의 빛도 함께 좁아진다. 그때서야 돌아보니 [latria_partner.GetShortUIName](은)는 이미 침대 가장자리에 앉아 있고, 옷은 아직 팔에 걸쳐져 들어온 뒤 잊힌 듯하다.\n\n등잔은 낮춰져 있다. 의자 위의 것은 둘 다 집어 들지 않지만 이불은 곧 따뜻해진다. 밤은 느리게 흘러 등잔심의 작은 소리가 하나씩 들린다. 다시 창을 보니 날이 밝았고, 바깥쪽 이불의 반은 식어 있다.\n\n시종이 두 번 두드리고 멈춘다. 안을 이미 방해해도 되는지 확실하지 않은 듯하다. 그제야 낮에 기다리는 일이 얼마나 많은지 떠올린다."

@@ -1,6 +1,11 @@
 ﻿l_french:
  death_latria_intercourse_strain: "a succombé aux plaisirs charnels"
  death_latria_manual_strain: "a succombé à une caresse charnelle"
+ death_latria_wanton_bloom: "est mort[CHARACTER.Custom('FR_E')] de la [GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )|l]"
+ death_latria_bone_fire: "est mort[CHARACTER.Custom('FR_E')] d’un [GetTrait('latria_bone_fire').GetName( CHARACTER.Self )|l]"
+ death_latria_wanton_madness: "est mort[CHARACTER.Custom('FR_E')] de la [GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )|l]"
+ death_latria_bayberry_pox: "est mort[CHARACTER.Custom('FR_E')] d’une [GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )|l]"
+ death_latria_hidden_rot: "est mort[CHARACTER.Custom('FR_E')] de la [GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )|l]"
 
  latria_act.0101.t: "Derrière la porte"
  latria_act.0101.desc: "Quand la porte se referme, on parle encore à voix basse dans le couloir. Les pas s’éloignent, et la ligne de lumière dans l’entrebâillement se rétrécit avec eux. Alors seulement je me retourne et vois [latria_partner.GetShortUIName], qui a déjà pris place au bord du lit, ses vêtements encore sur le bras, comme oubliés après son entrée.\n\nLa lampe a été baissée. Nous ne songeons pas à reprendre ce qui repose sur la chaise, mais les draps deviennent bientôt tièdes. La nuit passe assez lentement pour que j’entende chaque petit crépitement de la mèche. Lorsque je regarde de nouveau la fenêtre, le jour est là et la moitié extérieure du lit a refroidi.\n\nUn serviteur frappe deux fois et s’arrête, comme s’il n’était pas sûr que l’on puisse déjà nous déranger. Alors seulement, je me rappelle tout ce que la journée attend déjà de moi."

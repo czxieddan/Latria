@@ -1,6 +1,11 @@
 ﻿l_spanish:
  death_latria_intercourse_strain: "murió durante el placer carnal"
  death_latria_manual_strain: "murió bajo una caricia carnal"
+ death_latria_wanton_bloom: "murió de [GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]"
+ death_latria_bone_fire: "murió de [GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]"
+ death_latria_wanton_madness: "murió de [GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]"
+ death_latria_bayberry_pox: "murió de [GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]"
+ death_latria_hidden_rot: "murió de [GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]"
 
  latria_act.0101.t: "Tras la puerta"
  latria_act.0101.desc: "Cuando la puerta se cierra, todavía se habla en voz baja en el pasillo. Los pasos se alejan y la línea de luz de la rendija se estrecha con ellos. Solo entonces me vuelvo y veo a [latria_partner.GetShortUIName] ya [Select_CString(latria_partner.IsFemale, 'sentada', 'sentado')] al borde de la cama, con la ropa todavía sobre un brazo, como olvidada después de entrar.\n\nLa lámpara está baja. No recogemos lo que descansa sobre la silla, aunque las sábanas pronto se entibian. La noche pasa tan despacio que oigo cada leve crepitar de la mecha. Cuando miro otra vez la ventana, ha llegado el día y la mitad exterior de la cama se ha enfriado.\n\nUn sirviente llama dos veces y se detiene, como si no estuviera seguro de que ya se nos pueda molestar. Solo entonces recuerdo cuánto espera ya de mí la jornada."

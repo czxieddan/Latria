@@ -1,6 +1,11 @@
 ﻿l_japanese:
  death_latria_intercourse_strain: "肉体の快楽のさなかに死亡した"
  death_latria_manual_strain: "愛撫を受けているさなかに死亡した"
+ death_latria_wanton_bloom: "[GetTrait('latria_wanton_bloom').GetName( CHARACTER.Self )]により死亡した"
+ death_latria_bone_fire: "[GetTrait('latria_bone_fire').GetName( CHARACTER.Self )]により死亡した"
+ death_latria_wanton_madness: "[GetTrait('latria_wanton_madness').GetName( CHARACTER.Self )]により死亡した"
+ death_latria_bayberry_pox: "[GetTrait('latria_bayberry_pox').GetName( CHARACTER.Self )]により死亡した"
+ death_latria_hidden_rot: "[GetTrait('latria_hidden_rot').GetName( CHARACTER.Self )]により死亡した"
 
  latria_act.0101.t: "扉の向こうで"
  latria_act.0101.desc: "扉が閉まるとき、廊下ではまだ低い話し声がしている。足音が遠ざかり、隙間の光もそれとともに細くなる。そのとき初めて振り返ると、[latria_partner.GetShortUIName]はすでに寝台の端に座り、衣はまだ腕にかかったまま、入ってから忘れたかのようだった。\n\n灯は低くしてある。椅子の上のものはどちらも取らないが、寝具はすぐに暖まる。夜はゆっくり過ぎ、灯芯の小さな音が一つずつ聞こえる。再び窓を見ると、空は白み、外側の半分の寝台は冷えていた。\n\n侍従が二度ノックして止まる。中をすでに妨げてよいか、確かでないようだ。そのとき初めて、昼に待っている用事の多さを思い出す。"

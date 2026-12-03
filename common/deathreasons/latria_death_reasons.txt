@@ -7,3 +7,45 @@ death_latria_manual_strain = {
 	public_knowledge = no
 	icon = "death_natural.dds"
 }
+
+# Venereal diseases kill at max track level via death_on_max_level; route the
+# reported cause through natural_death_trigger (see vanilla 00_natural_deaths.txt).
+death_latria_wanton_bloom = {
+	natural_death_trigger = {
+		has_trait = latria_wanton_bloom
+	}
+	priority = 102
+	icon = "death_disease.dds"
+}
+
+death_latria_bone_fire = {
+	natural_death_trigger = {
+		has_trait = latria_bone_fire
+	}
+	priority = 103
+	icon = "death_disease.dds"
+}
+
+death_latria_wanton_madness = {
+	natural_death_trigger = {
+		has_trait = latria_wanton_madness
+	}
+	priority = 100
+	icon = "death_disease.dds"
+}
+
+death_latria_bayberry_pox = {
+	natural_death_trigger = {
+		has_trait = latria_bayberry_pox
+	}
+	priority = 101
+	icon = "death_disease.dds"
+}
+
+death_latria_hidden_rot = {
+	natural_death_trigger = {
+		has_trait = latria_hidden_rot
+	}
+	priority = 104
+	icon = "death_disease.dds"
+}

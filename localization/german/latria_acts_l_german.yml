@@ -1,6 +1,11 @@
 ﻿l_german:
  death_latria_intercourse_strain: "starb bei fleischlichen Freuden"
  death_latria_manual_strain: "starb unter einer zärtlichen Berührung"
+ death_latria_wanton_bloom: "starb an [GetTrait('latria_wanton_bloom').GetName(CHARACTER.Self)]"
+ death_latria_bone_fire: "starb an [GetTrait('latria_bone_fire').GetName(CHARACTER.Self)]"
+ death_latria_wanton_madness: "starb an [GetTrait('latria_wanton_madness').GetName(CHARACTER.Self)]"
+ death_latria_bayberry_pox: "starb an [GetTrait('latria_bayberry_pox').GetName(CHARACTER.Self)]"
+ death_latria_hidden_rot: "starb an [GetTrait('latria_hidden_rot').GetName(CHARACTER.Self)]"
 
  latria_act.0101.t: "Hinter der Tür"
  latria_act.0101.desc: "Als die Tür sich schließt, wird im Gang noch leise gesprochen. Die Schritte entfernen sich, und der Lichtstreifen im Spalt wird mit ihnen schmaler. Erst dann wende ich mich um und sehe [latria_partner.GetShortUIName] bereits an der Bettkante sitzen, die Kleider noch über dem Arm, als wären sie nach dem Eintreten vergessen worden.\n\nDie Lampe ist heruntergedreht. Keiner von uns nimmt auf, was über dem Stuhl liegt, doch die Decken werden bald warm. Die Nacht vergeht langsam genug, dass ich jedes leise Knacken des Dochts höre. Als ich wieder zum Fenster sehe, ist es Tag, und die äußere Hälfte des Bettes ist kalt geworden.\n\nEin Diener klopft zweimal und hält inne, als wäre er unsicher, ob man uns schon stören darf. Erst da fällt mir ein, wie viel der Tag bereits von mir erwartet."
