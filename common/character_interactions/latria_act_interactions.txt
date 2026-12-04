@@ -8,16 +8,6 @@
 	send_name = latria_propose_act_send
 	auto_accept = { latria_lack_of_ability_to_say_no = yes }
 
-	# Engine target scans are off. AI partners resolve directly; monthly overtures reach related players.
-	ai_frequency_by_tier = {
-		barony = 0
-		county = 0
-		duchy = 0
-		kingdom = 0
-		empire = 0
-		hegemony = 0
-	}
-
 	is_shown = {
 		exists = scope:puppet_or_actor
 		scope:puppet_or_actor != scope:recipient
@@ -154,15 +144,6 @@ latria_propose_manual_interaction = {
 	use_diplomatic_range = { NOT = { latria_lack_of_ability_to_say_no = yes } }
 	send_name = latria_propose_act_send
 	auto_accept = { latria_lack_of_ability_to_say_no = yes }
-
-	ai_frequency_by_tier = {
-		barony = 0
-		county = 0
-		duchy = 0
-		kingdom = 0
-		empire = 0
-		hegemony = 0
-	}
 
 	is_shown = {
 		exists = scope:puppet_or_actor
