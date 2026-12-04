@@ -104,7 +104,7 @@
 		}
 		1 = {
 			trigger = {
-				culture = han
+				culture = culture:han
 				latria_can_roll_flavor_event = { EVENT = 1216 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1216 } }
@@ -158,7 +158,7 @@
 		}
 		1 = {
 			trigger = {
-				culture = mongol
+				culture = culture:mongol
 				latria_can_roll_flavor_event = { EVENT = 1224 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1224 } }
@@ -236,7 +236,7 @@
 		}
 		1 = {
 			trigger = {
-				culture = norse
+				culture = culture:norse
 				latria_can_roll_flavor_event = { EVENT = 1236 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1236 } }
@@ -245,7 +245,7 @@
 		}
 		1 = {
 			trigger = {
-				culture = egyptian
+				culture = culture:egyptian
 				latria_can_roll_flavor_event = { EVENT = 1237 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1237 } }
@@ -263,7 +263,7 @@
 		}
 		1 = {
 			trigger = {
-				culture = turkic
+				culture = { has_cultural_pillar = heritage_turkic }
 				latria_can_roll_flavor_event = { EVENT = 1239 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1239 } }

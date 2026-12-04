@@ -110,7 +110,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = han
+				culture = culture:han
 				latria_can_roll_flavor_event = { EVENT = 1415 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1415 } }
@@ -146,7 +146,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = mongol
+				culture = culture:mongol
 				latria_can_roll_flavor_event = { EVENT = 1420 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1420 } }
@@ -179,7 +179,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = persian
+				culture = culture:persian
 				latria_can_roll_flavor_event = { EVENT = 1424 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1424 } }
@@ -212,7 +212,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = byzantine
+				culture = { has_cultural_pillar = heritage_byzantine }
 				latria_can_roll_flavor_event = { EVENT = 1428 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1428 } }
@@ -266,7 +266,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = mongol
+				culture = culture:mongol
 				latria_can_roll_flavor_event = { EVENT = 1436 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1436 } }
@@ -275,7 +275,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = arabic
+				culture = { has_cultural_pillar = heritage_arabic }
 				latria_can_roll_flavor_event = { EVENT = 1437 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1437 } }
@@ -293,7 +293,7 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 		}
 		1 = {
 			trigger = {
-				culture = andalusian
+				culture = culture:andalusian
 				latria_can_roll_flavor_event = { EVENT = 1439 }
 			}
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1439 } }
