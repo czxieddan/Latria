@@ -236,7 +236,7 @@ latria_sexual_frustration_flavor.1221 = {
 	option = { name = latria_sexual_frustration_flavor.1221.a latria_flavor_release = yes latria_flavor_public_duty_indulgence = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_public_release } } }
 	option = { name = latria_sexual_frustration_flavor.1221.b latria_flavor_resist = yes latria_flavor_duty_restraint = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
 	option = { name = latria_sexual_frustration_flavor.1221.c latria_flavor_reflect = yes latria_flavor_diligent_work = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
-	option = { name = latria_sexual_frustration_flavor.1221.d trigger = { has_trait = lifestyle_intrigue } latria_flavor_reflect = yes latria_flavor_practice_intrigue = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+	option = { name = latria_sexual_frustration_flavor.1221.d trigger = { has_lifestyle = intrigue_lifestyle } latria_flavor_reflect = yes latria_flavor_practice_intrigue = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
 }
 
 latria_sexual_frustration_flavor.1222 = {
@@ -418,7 +418,7 @@ latria_sexual_frustration_flavor.1228 = {
 	option = { name = latria_sexual_frustration_flavor.1228.a latria_flavor_release = yes latria_flavor_duty_indulgence = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
 	option = { name = latria_sexual_frustration_flavor.1228.b latria_flavor_resist = yes latria_flavor_duty_restraint = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
 	option = { name = latria_sexual_frustration_flavor.1228.c latria_flavor_reflect = yes latria_flavor_clear_judgment = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
-	option = { name = latria_sexual_frustration_flavor.1228.d trigger = { has_trait = lifestyle_steward } latria_flavor_reflect = yes latria_flavor_practice_stewardship = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
+	option = { name = latria_sexual_frustration_flavor.1228.d trigger = { has_lifestyle = stewardship_lifestyle } latria_flavor_reflect = yes latria_flavor_practice_stewardship = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_duty } } }
 }
 
 latria_sexual_frustration_flavor.1229 = {
