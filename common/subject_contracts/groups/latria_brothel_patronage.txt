@@ -1,0 +1,23 @@
+﻿# Patronage between a house and a landed patron.
+# Sits beside tributary_merchant without touching it.
+latria_brothel_patronage = {
+	is_tributary = yes
+	is_beneficiary_relationship = yes
+	tributary_can_break_free = { always = no }
+	suzerain_line_type = line_suzerain
+	tributary_line_type = line_tributary
+	tributary_heir_succession = yes
+	suzerain_heir_succession = yes
+
+	is_valid_tributary_contract = {
+		government_has_flag = latria_government_is_brothel
+		is_landed = no
+		scope:suzerain = { is_landed = yes }
+	}
+
+	contracts = {
+		latria_brothel_patron_gold
+		latria_brothel_patron_prestige
+		latria_brothel_patron_licence
+	}
+}
