@@ -120,7 +120,7 @@ latria_brothel_patron_prestige = {
 # Granting it pleases the patron and the house; refusing pleases neither, but keeps the name clean.
 latria_brothel_patron_licence = {
 	display_mode = checkbox
-	icon = "gfx/interface/icons/traits/latria_wanton_bloom.dds"
+	icon = charter_icon
 
 	obligation_levels = {
 		latria_brothel_patron_licence_denied = {
