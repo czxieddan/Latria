@@ -2,6 +2,15 @@
 GetGovernmentIcon = {
 	type = character
 
+	# Mod: Latria - Brothel
+	text = {
+		trigger = {
+			latria_character_has_government_icon_source = yes
+			latria_character_uses_government_flag_icon = { GOVERNMENT = latria_brothel_government FLAG = latria_government_is_brothel }
+		}
+		localization_key = latria_brothel_government_icon
+	}
+
 	# Mod: Latria - Holy See
 	text = {
 		trigger = {

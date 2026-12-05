@@ -1,0 +1,11 @@
+﻿# Government concept. Icon is a placeholder copied from the merchant government.
+latria_brothel_government = {
+	texture = "gfx/interface/icons/government_types/latria_brothel_government.dds"
+	parent = government
+	alias = { latria_brothel_government_i }
+}
+
+latria_brothel_keeper = {
+	texture = "gfx/interface/icons/government_types/latria_brothel_government.dds"
+	parent = court_position
+}

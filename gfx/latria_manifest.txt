@@ -42,3 +42,6 @@ latria_bone_fire gfx/interface/icons/traits/latria_bone_fire.dds bone-fire vener
 latria_wanton_madness gfx/interface/icons/traits/latria_wanton_madness.dds wanton's madness venereal insanity trait icon (placeholder, replace)
 latria_bayberry_pox gfx/interface/icons/traits/latria_bayberry_pox.dds bayberry pox venereal sores trait icon (placeholder, replace)
 latria_hidden_rot gfx/interface/icons/traits/latria_hidden_rot.dds hidden rot venereal deep abscess trait icon (placeholder, replace)
+latria_brothel_government gfx/interface/icons/government_types/latria_brothel_government.dds brothel government-type icon and text icon
+latria_courtesan gfx/interface/icons/traits/latria_courtesan.dds courtesan trait icon
+latria_performer gfx/interface/icons/traits/latria_performer.dds minstrel trait icon

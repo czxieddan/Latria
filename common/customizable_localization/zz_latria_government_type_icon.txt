@@ -4,6 +4,10 @@ GetGovernmentTypeIcon = {
 
 	# Mod: Latria
 	text = {
+		trigger = { government_type_has_flag = latria_government_is_brothel }
+		localization_key = latria_brothel_government_icon
+	}
+	text = {
 		trigger = { government_type_has_flag = latria_government_is_holy_see }
 		localization_key = latria_holy_see_government_icon
 	}
