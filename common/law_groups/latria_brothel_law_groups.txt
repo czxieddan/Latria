@@ -1,0 +1,9 @@
+﻿# Brothel size law. Mirrors the merchant company size tiers.
+# A separate group so it only appears for the brothel government.
+latria_brothel_size = {
+	required_government_flag = { latria_government_is_brothel }
+	default = latria_brothel_size_small
+	flag = realm_law
+	flag = latria_brothel_size
+	flag = BlockLightTexture
+}

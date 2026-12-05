@@ -1,0 +1,172 @@
+﻿# Brothel size, mirroring the merchant company size tiers.
+# Only visible to rulers of the brothel government.
+@latria_brothel_size_prestige_cost = 300
+@latria_brothel_size_cooldown_years = 5
+
+latria_brothel_size_small = {
+	law_group_type = latria_brothel_size
+	index = 0
+
+	can_keep = { government_has_flag = latria_government_is_brothel }
+
+	modifier = {
+	}
+
+	requires_approve = { always = no }
+}
+
+latria_brothel_size_medium = {
+	law_group_type = latria_brothel_size
+	index = 1
+
+	can_pass = {
+		has_realm_law = latria_brothel_size_small
+		custom_description = {
+			subject = root
+			text = has_latria_brothel_size_cooldown
+			NAND = {
+				has_variable = latria_brothel_size_cooldown
+				NOT = { culture = { has_innovation = innovation_all_things } }
+			}
+		}
+	}
+
+	can_keep = { government_has_flag = latria_government_is_brothel }
+
+	pass_cost = {
+		prestige = {
+			if = {
+				limit = {
+					is_ai = no
+					has_realm_law = latria_brothel_size_small
+				}
+				add = @latria_brothel_size_prestige_cost
+			}
+		}
+	}
+
+	modifier = {
+		monthly_dynasty_prestige = 0.25
+	}
+
+	on_pass = {
+		set_variable = {
+			name = latria_brothel_size_cooldown
+			years = @latria_brothel_size_cooldown_years
+		}
+		remove_law_related_modifiers_effect = yes
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		if = {
+			limit = { has_realm_law = latria_brothel_size_small }
+			value = 1
+		}
+	}
+}
+
+latria_brothel_size_large = {
+	law_group_type = latria_brothel_size
+	index = 2
+
+	can_pass = {
+		has_realm_law = latria_brothel_size_medium
+		custom_description = {
+			subject = root
+			text = has_latria_brothel_size_cooldown
+			NAND = {
+				has_variable = latria_brothel_size_cooldown
+				NOT = { culture = { has_innovation = innovation_all_things } }
+			}
+		}
+	}
+
+	can_keep = { government_has_flag = latria_government_is_brothel }
+
+	pass_cost = {
+		prestige = {
+			if = {
+				limit = {
+					is_ai = no
+					has_realm_law = latria_brothel_size_medium
+				}
+				add = @latria_brothel_size_prestige_cost
+			}
+		}
+	}
+
+	modifier = {
+		monthly_dynasty_prestige = 0.5
+	}
+
+	on_pass = {
+		set_variable = {
+			name = latria_brothel_size_cooldown
+			years = @latria_brothel_size_cooldown_years
+		}
+		remove_law_related_modifiers_effect = yes
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		if = {
+			limit = { has_realm_law = latria_brothel_size_medium }
+			value = 1
+		}
+	}
+}
+
+latria_brothel_size_huge = {
+	law_group_type = latria_brothel_size
+	index = 3
+
+	can_pass = {
+		has_realm_law = latria_brothel_size_large
+		custom_description = {
+			subject = root
+			text = has_latria_brothel_size_cooldown
+			NAND = {
+				has_variable = latria_brothel_size_cooldown
+				NOT = { culture = { has_innovation = innovation_all_things } }
+			}
+		}
+	}
+
+	can_keep = { government_has_flag = latria_government_is_brothel }
+
+	pass_cost = {
+		prestige = {
+			if = {
+				limit = {
+					is_ai = no
+					has_realm_law = latria_brothel_size_large
+				}
+				add = @latria_brothel_size_prestige_cost
+			}
+		}
+	}
+
+	modifier = {
+		monthly_dynasty_prestige = 0.75
+	}
+
+	on_pass = {
+		set_variable = {
+			name = latria_brothel_size_cooldown
+			years = @latria_brothel_size_cooldown_years
+		}
+		remove_law_related_modifiers_effect = yes
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		if = {
+			limit = { has_realm_law = latria_brothel_size_large }
+			value = 1
+		}
+	}
+}

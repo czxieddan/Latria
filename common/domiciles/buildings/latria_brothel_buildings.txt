@@ -1,0 +1,223 @@
+﻿# Latria brothel house buildings.
+# Placeholder art reuses the vanilla merchant company assets until dedicated
+# brothel art exists. House tiers follow the brothel size law.
+
+# Main building: the house itself.
+latria_brothel_building_main_01 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	construction_time = 1
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.5
+		negate_health_penalty_add = 0.6
+	}
+
+	ai_value = {
+		value = 100
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_villa.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_villa_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_villa_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}
+
+latria_brothel_building_main_02 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	previous_building = latria_brothel_building_main_01
+	construction_time = 365
+
+	cost = {
+		gold = 300
+	}
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.15
+		negate_health_penalty_add = 0.1
+		monthly_dynasty_prestige = 0.15
+		prestige_standalone_gain_mult = 0.05
+	}
+
+	ai_value = {
+		value = 120
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_manor.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_manor_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_manor_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}
+
+latria_brothel_building_main_03 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	previous_building = latria_brothel_building_main_02
+	construction_time = 545
+
+	can_construct = {
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_small }
+			always = no
+		}
+	}
+
+	cost = {
+		gold = 600
+	}
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.15
+		negate_health_penalty_add = 0.1
+		monthly_dynasty_prestige = 0.15
+		prestige_standalone_gain_mult = 0.05
+	}
+
+	ai_value = {
+		value = 140
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_mansion.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_mansion_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_mansion_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}
+
+latria_brothel_building_main_04 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	previous_building = latria_brothel_building_main_03
+	construction_time = 730
+
+	can_construct = {
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_small }
+			always = no
+		}
+	}
+
+	cost = {
+		gold = 900
+	}
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.2
+		negate_health_penalty_add = 0.1
+		monthly_dynasty_prestige = 0.15
+		prestige_standalone_gain_mult = 0.05
+	}
+
+	ai_value = {
+		value = 160
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_estate.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_estate_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_estate_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}
+
+latria_brothel_building_main_05 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	previous_building = latria_brothel_building_main_04
+	construction_time = 915
+
+	can_construct = {
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_small }
+			always = no
+		}
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_medium }
+			always = no
+		}
+	}
+
+	cost = {
+		gold = 1200
+	}
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.25
+		negate_health_penalty_add = 0.1
+		monthly_dynasty_prestige = 0.2
+		prestige_standalone_gain_mult = 0.05
+	}
+
+	ai_value = {
+		value = 180
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_palace.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_palace_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_palace_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}
+
+latria_brothel_building_main_06 = {
+	allowed_domicile_types = { latria_brothel_house }
+	slot_type = main
+	internal_slots = 0
+	previous_building = latria_brothel_building_main_05
+	construction_time = 1100
+
+	can_construct = {
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_small }
+			always = no
+		}
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_medium }
+			always = no
+		}
+		trigger_if = {
+			limit = { has_realm_law = latria_brothel_size_large }
+			always = no
+		}
+	}
+
+	cost = {
+		gold = 1600
+	}
+
+	character_modifier = {
+		domicile_monthly_gold_add = 0.3
+		negate_health_penalty_add = 0.1
+		monthly_dynasty_prestige = 0.25
+		prestige_standalone_gain_mult = 0.05
+	}
+
+	ai_value = {
+		value = 200
+	}
+
+	asset = {
+
+		icon = "gfx/interface/icons/domicile_building/domicile_building_merchant_western_family_palace.dds"
+		texture = "gfx/interface/window_domiciles/merchant_company_family_palace_western.dds"
+		intersectionmask_texture = "gfx/interface/window_domiciles/merchant_company_family_palace_western_mask.png"
+		soundeffect = "event:/DLC/EP3/SFX/UI/domicile_buildings/ep3_ui_domicile_buildings_estate_main_building"
+	}
+}

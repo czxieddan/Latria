@@ -1,0 +1,35 @@
+﻿# Shared checks for the brothel government and its size law.
+latria_brothel_uses_size_law = {
+	government_has_flag = latria_government_is_brothel
+}
+
+# Size tier checks, used by flavorization, traits and copy.
+latria_brothel_is_small = {
+	has_realm_law = latria_brothel_size_small
+}
+
+latria_brothel_is_medium = {
+	has_realm_law = latria_brothel_size_medium
+}
+
+latria_brothel_is_large = {
+	has_realm_law = latria_brothel_size_large
+}
+
+latria_brothel_is_huge = {
+	has_realm_law = latria_brothel_size_huge
+}
+
+# Is this character part of a brothel house, as owner or retainer?
+latria_is_brothel_folk = {
+	OR = {
+		government_has_flag = latria_government_is_brothel
+		liege ?= { government_has_flag = latria_government_is_brothel }
+	}
+}
+
+# Has the patron licensed carnal trade in this house?
+# The contract writes the obligation flag; this mirrors it for script and copy.
+latria_brothel_carnal_sales_licensed = {
+	has_character_flag = latria_brothel_carnal_sales_granted
+}

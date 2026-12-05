@@ -1,0 +1,124 @@
+﻿# Holder styles for the brothel government, switched by the size law.
+# Only the highest priority entry applies, so list them from large to small.
+
+latria_brothel_head_huge = {
+	type = character
+	gender = male
+	special = holder
+	priority = 1000
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_huge }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_huge_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 1000
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_huge }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_large = {
+	type = character
+	gender = male
+	special = holder
+	priority = 999
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_large }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_large_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 999
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_large }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_medium = {
+	type = character
+	gender = male
+	special = holder
+	priority = 998
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_medium }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_medium_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 998
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_medium }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_small = {
+	type = character
+	gender = male
+	special = holder
+	priority = 997
+	governments = { latria_brothel_government }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_small_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 997
+	governments = { latria_brothel_government }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+# The domicile itself is styled as a house of pleasure.
+latria_brothel_domicile = {
+	type = domicile
+	domicile_type = latria_brothel_house
+	priority = 26
+	governments = { latria_brothel_government }
+
+	flavourization_rules = {
+		top_liege = no
+	}
+}

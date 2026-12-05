@@ -1,0 +1,50 @@
+﻿# Moving cost, rising with the size of the house.
+latria_brothel_move_cost_value = {
+	value = {
+		value = medium_gold_value
+		format = "BASE_VALUE_FORMAT"
+		desc = "BASE_VALUE"
+	}
+	if = {
+		limit = { latria_brothel_size_value = 2 }
+		multiply = {
+			value = 1.25
+			desc = latria_brothel_size_medium
+		}
+	}
+	else_if = {
+		limit = { latria_brothel_size_value = 3 }
+		multiply = {
+			value = 1.5
+			desc = latria_brothel_size_large
+		}
+	}
+	else_if = {
+		limit = { latria_brothel_size_value = 4 }
+		multiply = {
+			value = 2
+			desc = latria_brothel_size_huge
+		}
+	}
+}
+# Size reading: 1 smallest up to 4 largest. Vanilla company_size_value only
+# answers for merchant governments, so brothels read their own law.
+latria_brothel_size_value = {
+	value = 0
+	if = {
+		limit = { has_realm_law = latria_brothel_size_small }
+		add = 1
+	}
+	if = {
+		limit = { has_realm_law = latria_brothel_size_medium }
+		add = 2
+	}
+	else_if = {
+		limit = { has_realm_law = latria_brothel_size_large }
+		add = 3
+	}
+	else_if = {
+		limit = { has_realm_law = latria_brothel_size_huge }
+		add = 4
+	}
+}
