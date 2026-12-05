@@ -27,6 +27,7 @@ NGovernment = {
 
 		# Latria
 		"latria_holy_see_government"
+		"latria_brothel_government"
 
 		# Oriental Empires (All Under Heaven), Workshop 2506311074
 		"stratocratic_government"

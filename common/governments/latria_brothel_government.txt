@@ -1,0 +1,65 @@
+﻿# A brothel government: a landless household that holds one house of pleasure
+# as its domicile and answers to a patron. Vanilla files are never replaced.
+latria_brothel_government = {
+	government_rules = {
+		court_generate_spouses = no
+		create_cadet_branches = yes
+		rulers_should_have_dynasty = yes
+		landless_playable = yes
+		allow_out_of_realm_inheritance = yes
+		use_as_base_on_landed = yes
+		can_have_vassal_suzerain = yes
+		profit_trade_routes = no
+		distribution_trade_routes = no
+		trade_post = no
+		can_sponsor_construction = yes
+		disable_regnal_numbers = yes
+	}
+
+	domicile_type = latria_brothel_house
+	court_generate_commanders = no
+	house_unity = merchant_house_unity
+	mechanic_type = merchant
+
+	# Holders are house heads with a landless county-tier house title.
+	can_get_government = {
+		any_held_title = {
+			title_tier = county
+			is_landless_type_title = yes
+		}
+	}
+
+	valid_holdings = { tribal_holding church_holding castle_holding city_holding temple_citadel_holding }
+
+	character_modifier = {
+		men_at_arms_cap = -99
+		men_at_arms_limit = -99
+		character_travel_speed = 20
+		mercenary_hire_cost_mult = 1
+		domicile_travel_speed = -0.75
+		prestige_standalone_gain_mult = -0.5
+	}
+
+	ai = {
+		use_goals = no
+		use_scripted_guis = no
+		perform_religious_reformation = no
+		use_legends = no
+	}
+
+	flags = {
+		cannot_be_vassal_or_liege
+		latria_government_is_brothel
+		government_uses_landless_lifestyle_perks
+		government_uses_landless_or_trader_lifestyle_perks
+		government_uses_company_sentiment
+	}
+
+	color = hsv{ 0.93 0.55 0.62 }
+	realm_mask_offset = { 0.0 0.05 }
+	realm_mask_scale = { 1 1 }
+
+	build_queue_reserve_categories = {
+		gold
+	}
+}

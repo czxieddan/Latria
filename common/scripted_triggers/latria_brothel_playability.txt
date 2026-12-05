@@ -1,0 +1,8 @@
+﻿# Whether a ruler of the brothel government may be taken over by the player.
+#
+# The main mod keeps this at no: the brothel's playable content ships as a
+# separate submod. That submod overrides this one trigger to yes and adds the
+# systems a player needs, without touching the rule file below.
+latria_brothel_can_be_played = {
+	always = no
+}

@@ -1,0 +1,23 @@
+﻿### Brothel Houses
+#
+# A house title for a brothel house. It mirrors the merchant family title so
+# the house keeps its domicile across holders, but it is its own type so the
+# brothel government never picks up merchant-only trade post rules.
+#
+title_type_latria_brothel_house = {
+	prefix = latriahouse
+
+	landless = yes
+	house_title = yes
+	domicile_type = latria_brothel_house
+
+	properties = {
+		definite_form = yes
+		landless = yes
+		ruler_uses_title_name = no
+		always_follows_primary_heir = yes
+		no_automatic_claims = yes
+		noble_family = yes
+		destroy_if_invalid_heir = yes
+	}
+}

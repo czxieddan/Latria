@@ -1,0 +1,122 @@
+﻿is_character_allowed_to_be_player = {
+	### Latria: whether a brothel ruler may be played is decided by a single
+	### trigger, so the playable submod only has to override that trigger.
+	trigger_if = {
+		limit = { government_has_flag = latria_government_is_brothel }
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL"
+			latria_brothel_can_be_played = yes
+		}
+	}
+
+	trigger_if = {
+		limit = {
+			scope:will_override_government = no
+		}
+
+		trigger_if = {
+			limit = {
+				NOT = { has_dlc_feature = playable_republics }
+			}
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_REPUBLIC"
+				NOT = { government_has_flag = government_is_republic }
+			}
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_MERCHANT"
+				NOT = { government_has_flag = government_is_merchant }
+			}
+		}
+
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_MERCENARY"
+			NOT = { government_has_flag = government_is_mercenary }
+		}
+
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_HOLY_ORDER"
+			NOT = { government_has_flag = government_is_holy_order }
+		}
+
+		trigger_if = {
+			limit = {
+				NOT = { has_dlc_feature = admin_gov }
+			}
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_ADMIN"
+				NOT = { government_has_flag = government_is_administrative }
+			}
+		}
+
+		trigger_if = {
+			limit = {
+				NOT = { has_dlc_feature = by_god_alone }
+			}
+			trigger_if = {
+				limit = { government_has_flag = government_is_ecclesiastical }
+				custom_description = {
+					text = "GAME_OVER_CANNOT_PLAY_ECCLESIASTICAL"
+					NOT = { government_has_flag = government_is_ecclesiastical }
+				}
+			}
+			trigger_else = {
+				custom_description = {
+					text = "GAME_OVER_CANNOT_PLAY_THEOCRACY"
+					NOT = { government_has_flag = government_is_theocracy }
+				}
+			}
+		}
+
+		# We cannot become landless adventurers
+		trigger_if = {
+			limit = {
+				NOT = { has_dlc_feature = landless_adventurer }
+			}
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_ADVENTURER"
+				NOT = { government_has_flag = government_is_landless_adventurer }
+			}
+		}
+
+		trigger_if = {
+			limit = {
+				NOT = { has_dlc_feature = roads_to_power }
+			}
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_BARON"
+				NOT = { highest_held_title_tier = tier_barony }
+			}
+		}
+
+		# This character is not playable
+		trigger_if = {
+			limit = {
+				OR = {
+					government_is_japanese_trigger = yes
+					government_has_flag = government_is_theocracy
+				}
+				is_landed = no
+				not = { exists = clerical_elector_title }
+			}
+
+			custom_tooltip = {
+				text = GAME_OVER_CANNOT_PLAY_ESTATELESS
+				has_domicile = yes
+			}
+		}
+		
+		# We can become landless adventurers
+		trigger_else = {
+			# This is a generic "catch all", we should have caught it before this
+			trigger_if = {
+				limit = { is_playable_character = no }
+				is_ruler = no # We're not a ruler, but we can become a landless adventurer
+				custom_tooltip = {
+					text = is_valid_for_laampdom_tt
+					is_valid_for_laampdom = yes
+					NOT = { has_character_flag = declined_become_laamp }
+				}
+			}
+		}
+	}
+}
