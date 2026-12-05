@@ -1,0 +1,143 @@
+﻿# Court position of a brothel house: the keeper who runs it.
+# Only offered while the employer holds the brothel government.
+latria_brothel_keeper_court_position = {
+	sort_order = 398
+	max_available_positions = 1
+	skill = stewardship
+
+	court_position_asset = {
+		trigger = { culture_has_east_asian_heritage_pillar_trigger = yes }
+		animation = steward
+		background = "gfx/interface/illustrations/event_scenes/tgp_asia_estate.dds"
+	}
+
+	court_position_asset = {
+		animation = steward
+		background = "gfx/interface/illustrations/event_scenes/ep3_medi_estate.dds"
+	}
+
+	opinion = {
+		value = regular_court_position_opinion
+	}
+
+	aptitude_level_breakpoints = { 20 40 60 80 }
+
+	aptitude = {
+		value = 25
+		add = {
+			value = stewardship
+			multiply = 2.5
+			max = 50
+			desc = court_position_skill_stewardship
+		}
+		if = {
+			limit = { has_trait = administrator }
+			add = {
+				value = 20
+				desc = court_position_administrator_trait
+			}
+		}
+		if = {
+			limit = { has_trait = gregarious }
+			add = {
+				value = 15
+			}
+		}
+		add = court_position_aptitude_low_penalty_value
+		if = {
+			limit = {
+				exists = employer
+				is_spouse_of = employer
+			}
+			add = {
+				value = 25
+			}
+		}
+	}
+
+	is_shown = {
+		government_has_flag = latria_government_is_brothel
+	}
+
+	valid_position = {
+		custom_tooltip = {
+			text = latria_brothel_government_tt
+			government_has_flag = latria_government_is_brothel
+		}
+	}
+
+	is_shown_character = {
+		scope:employee = {
+			court_position_employee_shown_trigger = yes
+		}
+	}
+
+	valid_character = {
+		scope:employee = {
+			is_adult = yes
+			court_position_employee_shown_trigger = yes
+		}
+	}
+
+	salary = {
+		gold = {
+			value = 0
+			if = {
+				limit = { scope:liege = { has_treasury = no } }
+				add = partner_total_salary_value
+			}
+		}
+		treasury = {
+			value = 0
+			if = {
+				limit = { scope:liege = { has_treasury = yes } }
+				add = partner_total_salary_value
+			}
+		}
+		round = no
+	}
+
+	received_salary = {
+		gold = {
+			value = partner_total_salary_value
+		}
+		round = no
+	}
+
+	scaling_employer_modifiers = {
+		terrible = {
+			domicile_monthly_gold_add = 0.1
+		}
+		poor = {
+			domicile_monthly_gold_add = 0.2
+		}
+		average = {
+			domicile_monthly_gold_add = 0.4
+		}
+		good = {
+			domicile_monthly_gold_add = 0.7
+		}
+		excellent = {
+			domicile_monthly_gold_add = 1
+		}
+	}
+
+	modifier = {
+		general_opinion = 5
+		monthly_stewardship_lifestyle_xp_gain_mult = 0.2
+	}
+
+	on_court_position_vacated = {
+		court_position_vacated_event_effect = {
+			COURT_POSITION_TYPE = latria_brothel_keeper_court_position
+		}
+	}
+
+	ai_position_score = {
+		value = 150
+	}
+
+	ai_candidate_score = {
+		value = 150
+	}
+}
