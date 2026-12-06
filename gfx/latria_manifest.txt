@@ -48,3 +48,4 @@ latria_performer gfx/interface/icons/traits/latria_performer.dds minstrel trait 
 latria_former_courtesan gfx/interface/icons/traits/latria_former_courtesan.dds former courtesan trait icon
 latria_former_performer gfx/interface/icons/traits/latria_former_performer.dds former minstrel trait icon
 latria_night_with_courtesan gfx/interface/icons/character_interactions/latria_night_with_courtesan.dds paid night interaction and event icon
+latria_redeem_courtesan gfx/interface/icons/character_interactions/latria_redeem_courtesan.dds redemption interaction and event icon
