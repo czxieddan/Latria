@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Kann kein [GetGovernment('latria_brothel_government').GetName] spielen"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Einstige Kurtisane"
+ trait_latria_former_courtesan_desc: "Dieser Charakter lebte einst vom Verkauf des eigenen Körpers."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] lebte einst vom Verkauf des eigenen Körpers."
+ trait_latria_former_performer: "Einstiger Spielmann"
+ trait_latria_former_performer_desc: "Dieser Charakter sang, spielte und tanzte einst in einem Freudenhaus."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] sang, spielte und tanzte einst in einem Freudenhaus."
+ trait_track_latria_former_courtesan: "Einstige Kurtisane"
+ trait_track_latria_former_courtesan_desc: "Das Haus steht noch; das Gewerbe liegt hinter ihr."
+ trait_track_latria_former_performer: "Einstiger Spielmann"
+ trait_track_latria_former_performer_desc: "Die Lieder sind geblieben; der Saal gehört ihnen nicht mehr."

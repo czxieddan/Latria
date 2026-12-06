@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Nie można grać jako [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Dawna kurtyzana"
+ trait_latria_former_courtesan_desc: "Ta postać niegdyś żyła ze sprzedaży własnego ciała."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] niegdyś żył ze sprzedaży własnego ciała."
+ trait_latria_former_performer: "Dawny grajek"
+ trait_latria_former_performer_desc: "Ta postać niegdyś śpiewała, grała i tańczyła w domu publicznym."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] niegdyś śpiewał, grał i tańczył w domu publicznym."
+ trait_track_latria_former_courtesan: "Dawna kurtyzana"
+ trait_track_latria_former_courtesan_desc: "Dom wciąż stoi; rzemiosło zostało za nimi."
+ trait_track_latria_former_performer: "Dawny grajek"
+ trait_track_latria_former_performer_desc: "Pieśni się pamięta; sala nie jest już ich."

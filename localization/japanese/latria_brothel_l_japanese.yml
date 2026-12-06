@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "[GetGovernment('latria_brothel_government').GetName]は操作できない"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "かつての遊女"
+ trait_latria_former_courtesan_desc: "この人物はかつて体を売って暮らしていた。"
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]はかつて体を売って暮らしていた。"
+ trait_latria_former_performer: "かつての伶人"
+ trait_latria_former_performer_desc: "この人物はかつて娼館で歌い、奏で、舞っていた。"
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]はかつて娼館で歌い、奏で、舞っていた。"
+ trait_track_latria_former_courtesan: "かつての遊女"
+ trait_track_latria_former_courtesan_desc: "家は残っているが、商いはもう背にある。"
+ trait_track_latria_former_performer: "かつての伶人"
+ trait_track_latria_former_performer_desc: "唄は覚えられているが、座はもう彼らのものではない。"

@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Нельзя играть за [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Бывшая куртизанка"
+ trait_latria_former_courtesan_desc: "Когда-то этот персонаж жил продажей своего тела."
+ trait_latria_former_courtesan_character_desc: "Когда-то [ROOT.GetCharacter.GetFirstNameNoTooltip] жил продажей своего тела."
+ trait_latria_former_performer: "Бывший менестрель"
+ trait_latria_former_performer_desc: "Когда-то этот персонаж пел, играл и танцевал в борделе."
+ trait_latria_former_performer_character_desc: "Когда-то [ROOT.GetCharacter.GetFirstNameNoTooltip] пел, играл и танцевал в борделе."
+ trait_track_latria_former_courtesan: "Бывшая куртизанка"
+ trait_track_latria_former_courtesan_desc: "Дом ещё стоит; ремесло осталось позади."
+ trait_track_latria_former_performer: "Бывший менестрель"
+ trait_track_latria_former_performer_desc: "Песни помнят; зал уже не их."

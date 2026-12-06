@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "不能扮演[GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "曾经的倡"
+ trait_latria_former_courtesan_desc: "该角色曾经以卖身为业。"
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]曾经以出卖[ROOT.GetCharacter.GetHerHis]身体为业。"
+ trait_latria_former_performer: "曾经的伶"
+ trait_latria_former_performer_desc: "该角色曾经在妓院里唱曲、奏乐、起舞。"
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]曾经在妓院里唱曲、奏乐、起舞。"
+ trait_track_latria_former_courtesan: "曾经的倡"
+ trait_track_latria_former_courtesan_desc: "旧日的门庭还在，人已不在其中。"
+ trait_track_latria_former_performer: "曾经的伶"
+ trait_track_latria_former_performer_desc: "曲子还记得，人已不在堂前。"

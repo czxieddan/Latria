@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "[GetGovernment('latria_brothel_government').GetName] 플레이 불가"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "한때의 창부"
+ trait_latria_former_courtesan_desc: "이 인물은 한때 몸을 팔아 살았습니다."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]은(는) 한때 몸을 팔아 살았습니다."
+ trait_latria_former_performer: "한때의 광대"
+ trait_latria_former_performer_desc: "이 인물은 한때 창관에서 노래하고 연주하고 춤췄습니다."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]은(는) 한때 창관에서 노래하고 연주하고 춤췄습니다."
+ trait_track_latria_former_courtesan: "한때의 창부"
+ trait_track_latria_former_courtesan_desc: "집은 아직 서 있지만, 일은 이미 뒤에 있습니다."
+ trait_track_latria_former_performer: "한때의 광대"
+ trait_track_latria_former_performer_desc: "노래는 남았지만, 자리는 이들의 것이 아닙니다."

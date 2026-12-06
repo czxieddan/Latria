@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "No puedes jugar como [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Antigua cortesana"
+ trait_latria_former_courtesan_desc: "Este personaje vivió antaño de vender su cuerpo."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] vivió antaño de vender su cuerpo."
+ trait_latria_former_performer: "Antiguo juglar"
+ trait_latria_former_performer_desc: "Este personaje cantó, tocó y danzó antaño en un burdel."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] cantó, tocó y danzó antaño en un burdel."
+ trait_track_latria_former_courtesan: "Antigua cortesana"
+ trait_track_latria_former_courtesan_desc: "La casa sigue en pie; el oficio quedó atrás."
+ trait_track_latria_former_performer: "Antiguo juglar"
+ trait_track_latria_former_performer_desc: "Las canciones se recuerdan; la sala ya no es suya."

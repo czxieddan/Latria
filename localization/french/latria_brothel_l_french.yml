@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Impossible de jouer un [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Ancienne courtisane"
+ trait_latria_former_courtesan_desc: "Ce personnage a jadis vécu en vendant son corps."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] a jadis vécu en vendant son corps."
+ trait_latria_former_performer: "Ancien ménestrel"
+ trait_latria_former_performer_desc: "Ce personnage a jadis chanté, joué et dansé dans un lupanar."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] a jadis chanté, joué et dansé dans un lupanar."
+ trait_track_latria_former_courtesan: "Ancienne courtisane"
+ trait_track_latria_former_courtesan_desc: "La maison tient toujours ; le métier est derrière."
+ trait_track_latria_former_performer: "Ancien ménestrel"
+ trait_track_latria_former_performer_desc: "On se souvient des chansons ; la salle n’est plus la leur."

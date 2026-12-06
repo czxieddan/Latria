@@ -112,3 +112,14 @@
 
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Cannot play [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
+
+ trait_latria_former_courtesan: "Former Courtesan"
+ trait_latria_former_courtesan_desc: "This character once lived by selling their body."
+ trait_latria_former_courtesan_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] once lived by selling [ROOT.GetCharacter.GetHerHis] body."
+ trait_latria_former_performer: "Former Minstrel"
+ trait_latria_former_performer_desc: "This character once sang, played, and danced in a brothel."
+ trait_latria_former_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] once sang, played, and danced in a brothel."
+ trait_track_latria_former_courtesan: "Former Courtesan"
+ trait_track_latria_former_courtesan_desc: "The house still stands; the trade is behind them."
+ trait_track_latria_former_performer: "Former Minstrel"
+ trait_track_latria_former_performer_desc: "The songs are remembered; the hall is not theirs."

@@ -81,3 +81,80 @@ latria_performer = {
 		}
 	}
 }
+
+# Former work. The track keeps whatever standing was earned in the trade
+# before the character left it.
+latria_former_courtesan = {
+	category = fame
+	icon = latria_former_courtesan.dds
+
+	attraction_opinion = 5
+	monthly_prestige = 0.05
+
+	shown_in_ruler_designer = yes
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = trait_latria_former_courtesan_desc
+			}
+			desc = trait_latria_former_courtesan_character_desc
+		}
+	}
+
+	tracks = {
+		latria_former_courtesan = {
+			25 = {
+				attraction_opinion = 5
+			}
+			50 = {
+				monthly_prestige = 0.05
+			}
+			75 = {
+				attraction_opinion = 5
+			}
+			100 = {
+				monthly_prestige = 0.05
+				diplomacy = 1
+			}
+		}
+	}
+}
+
+latria_former_performer = {
+	category = fame
+	icon = latria_former_performer.dds
+
+	diplomacy = 1
+	monthly_prestige = 0.05
+
+	shown_in_ruler_designer = yes
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = trait_latria_former_performer_desc
+			}
+			desc = trait_latria_former_performer_character_desc
+		}
+	}
+
+	tracks = {
+		latria_former_performer = {
+			25 = {
+				monthly_prestige = 0.05
+			}
+			50 = {
+				stress_loss_mult = 0.05
+			}
+			75 = {
+				monthly_prestige = 0.05
+			}
+			100 = {
+				diplomacy = 1
+			}
+		}
+	}
+}
