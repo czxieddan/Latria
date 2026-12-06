@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "이 인물은 창관에서 노래하고 연주하고 춤춥니다."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]은(는) 창관에서 노래하고 연주하고 춤춥니다."
 
+ trait_track_latria_courtesan: "창부"
+ trait_track_latria_courtesan_desc: "단골이 늘수록 몸값이 오른다."
+ trait_track_latria_performer: "광대"
+ trait_track_latria_performer_desc: "오래 부를수록 자리가 꽉 찬다."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "[GetGovernment('latria_brothel_government').GetName] 플레이 불가"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

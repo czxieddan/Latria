@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "该角色在妓院里唱曲、奏乐、起舞。"
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]在妓院里唱曲、奏乐、起舞。"
 
+ trait_track_latria_courtesan: "倡"
+ trait_track_latria_courtesan_desc: "熟客越多，身价越高。"
+ trait_track_latria_performer: "伶"
+ trait_track_latria_performer_desc: "唱得越久，座儿越满。"
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "不能扮演[GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

@@ -1,6 +1,7 @@
 ﻿# Traits for the people working in a brothel house.
 # The keeper itself is a court position, not a trait.
-# Icons are placeholders copied from vanilla trait icons.
+# Both traits carry a level track. Nothing feeds the tracks yet; the XP gain
+# sources are still to be written.
 latria_courtesan = {
 	category = fame
 	icon = latria_courtesan.dds
@@ -9,7 +10,7 @@ latria_courtesan = {
 	fertility = 0.05
 	monthly_prestige = -0.05
 
-	shown_in_ruler_designer = no
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -18,6 +19,26 @@ latria_courtesan = {
 				desc = trait_latria_courtesan_desc
 			}
 			desc = trait_latria_courtesan_character_desc
+		}
+	}
+
+	tracks = {
+		latria_courtesan = {
+			25 = {
+				attraction_opinion = 5
+			}
+			50 = {
+				attraction_opinion = 5
+			}
+			75 = {
+				attraction_opinion = 5
+				monthly_prestige = 0.05
+			}
+			100 = {
+				attraction_opinion = 5
+				monthly_prestige = 0.05
+				diplomacy = 1
+			}
 		}
 	}
 }
@@ -30,7 +51,7 @@ latria_performer = {
 	monthly_prestige = 0.05
 	stress_loss_mult = 0.1
 
-	shown_in_ruler_designer = no
+	shown_in_ruler_designer = yes
 
 	desc = {
 		first_valid = {
@@ -39,6 +60,24 @@ latria_performer = {
 				desc = trait_latria_performer_desc
 			}
 			desc = trait_latria_performer_character_desc
+		}
+	}
+
+	tracks = {
+		latria_performer = {
+			25 = {
+				monthly_prestige = 0.05
+			}
+			50 = {
+				stress_loss_mult = 0.05
+			}
+			75 = {
+				monthly_prestige = 0.05
+			}
+			100 = {
+				diplomacy = 1
+				monthly_prestige = 0.1
+			}
 		}
 	}
 }

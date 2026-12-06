@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "Этот персонаж поёт, играет и танцует в борделе."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] поёт, играет и танцует в борделе."
 
+ trait_track_latria_courtesan: "Куртизанка"
+ trait_track_latria_courtesan_desc: "Чем больше постоянных гостей, тем выше цена."
+ trait_track_latria_performer: "Менестрель"
+ trait_track_latria_performer_desc: "Чем дольше игра, тем полнее зал."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Нельзя играть за [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

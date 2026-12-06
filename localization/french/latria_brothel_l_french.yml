@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "Ce personnage chante, joue et danse dans un lupanar."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] chante, joue et danse dans un lupanar."
 
+ trait_track_latria_courtesan: "Courtisane"
+ trait_track_latria_courtesan_desc: "Plus les habitués sont nombreux, plus le prix monte."
+ trait_track_latria_performer: "Ménestrel"
+ trait_track_latria_performer_desc: "Plus la veillée dure, plus la salle se remplit."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Impossible de jouer un [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

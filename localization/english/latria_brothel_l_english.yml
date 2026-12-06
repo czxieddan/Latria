@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "This character sings, plays, and dances in a brothel."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] sings, plays, and dances in a brothel."
 
+ trait_track_latria_courtesan: "Courtesan"
+ trait_track_latria_courtesan_desc: "The more regulars, the higher the price."
+ trait_track_latria_performer: "Minstrel"
+ trait_track_latria_performer_desc: "The longer the set, the fuller the house."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Cannot play [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

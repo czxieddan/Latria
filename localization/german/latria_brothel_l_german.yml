@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "Dieser Charakter singt, spielt und tanzt in einem Freudenhaus."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] singt, spielt und tanzt in einem Freudenhaus."
 
+ trait_track_latria_courtesan: "Kurtisane"
+ trait_track_latria_courtesan_desc: "Je mehr Stammgäste, desto höher der Preis."
+ trait_track_latria_performer: "Spielmann"
+ trait_track_latria_performer_desc: "Je länger der Auftritt, desto voller das Haus."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Kann kein [GetGovernment('latria_brothel_government').GetName] spielen"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

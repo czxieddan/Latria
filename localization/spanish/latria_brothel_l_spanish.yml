@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "Este personaje canta, toca y danza en un burdel."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] canta, toca y danza en un burdel."
 
+ trait_track_latria_courtesan: "Cortesana"
+ trait_track_latria_courtesan_desc: "Cuantos más parroquianos, más alto el precio."
+ trait_track_latria_performer: "Juglar"
+ trait_track_latria_performer_desc: "Cuanto más larga la velada, más llena la sala."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "No puedes jugar como [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

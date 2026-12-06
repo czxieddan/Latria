@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "Ta postać śpiewa, gra i tańczy w domu publicznym."
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] śpiewa, gra i tańczy w domu publicznym."
 
+ trait_track_latria_courtesan: "Kurtyzana"
+ trait_track_latria_courtesan_desc: "Im więcej stałych bywalców, tym wyższa cena."
+ trait_track_latria_performer: "Grajek"
+ trait_track_latria_performer_desc: "Im dłuższy występ, tym pełniejsza sala."
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "Nie można grać jako [GetGovernment('latria_brothel_government').GetName]"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"

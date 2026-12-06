@@ -105,5 +105,10 @@
  trait_latria_performer_desc: "この人物は娼館で歌い、奏で、舞う。"
  trait_latria_performer_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip]は娼館で歌い、奏で、舞う。"
 
+ trait_track_latria_courtesan: "遊女"
+ trait_track_latria_courtesan_desc: "常連が増えるほど、値が上がる。"
+ trait_track_latria_performer: "伶人"
+ trait_track_latria_performer_desc: "長く唄うほど、座が埋まる。"
+
  GAME_OVER_CANNOT_PLAY_LATRIA_BROTHEL: "[GetGovernment('latria_brothel_government').GetName]は操作できない"
  latria_brothel_government_tt: "[GetGovernment('latria_brothel_government').GetName]"
