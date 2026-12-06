@@ -71,6 +71,7 @@
  latria_act_too_recent: "Es demasiado pronto."
  latria_act_accept_opinion: "[opinion|E] del pretendiente: $VALUE|+0=$"
  latria_act_accept_no_bond: "Sin vínculo íntimo: $VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]: $VALUE|+0=$"
  latria_act_accept_appearance: "Apariencia del pretendiente: $VALUE|+0=$"
  latria_act_accept_rank: "Diferencia de rango: $VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]: $VALUE|+0=$"

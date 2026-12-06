@@ -71,6 +71,7 @@
  latria_act_too_recent: "为时过早。"
  latria_act_accept_opinion: "对邀约者的[opinion|E]：$VALUE|+0=$"
  latria_act_accept_no_bond: "并无亲密关系：$VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]：$VALUE|+0=$"
  latria_act_accept_appearance: "邀约者的容貌：$VALUE|+0=$"
  latria_act_accept_rank: "身份高低：$VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]：$VALUE|+0=$"

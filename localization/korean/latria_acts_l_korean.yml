@@ -71,6 +71,7 @@
  latria_act_too_recent: "너무 이릅니다."
  latria_act_accept_opinion: "구애자에 대한 [opinion|E]: $VALUE|+0=$"
  latria_act_accept_no_bond: "친밀한 관계가 아님: $VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]: $VALUE|+0=$"
  latria_act_accept_appearance: "구애자의 외모: $VALUE|+0=$"
  latria_act_accept_rank: "지위의 차이: $VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]: $VALUE|+0=$"

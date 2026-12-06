@@ -71,6 +71,7 @@
  latria_act_too_recent: "時期尚早。"
  latria_act_accept_opinion: "誘った相手への[opinion|E]：$VALUE|+0=$"
  latria_act_accept_no_bond: "親密な関係にない：$VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]: $VALUE|+0=$"
  latria_act_accept_appearance: "誘った相手の容姿：$VALUE|+0=$"
  latria_act_accept_rank: "身分の差：$VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]：$VALUE|+0=$"

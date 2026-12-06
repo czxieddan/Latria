@@ -127,6 +127,14 @@
 				NOT = { latria_lack_of_ability_to_say_no = yes }
 			}
 		}
+		modifier = {
+			add = -200
+			desc = latria_act_accept_courtesan_no_bond
+			scope:recipient = {
+				has_trait = latria_courtesan
+				NOT = { latria_has_intimate_bond = { PARTNER = scope:puppet_or_actor } }
+			}
+		}
 		latria_act_sti_acceptance_modifiers = yes
 	}
 	ai_will_do = {
@@ -258,6 +266,14 @@ latria_propose_manual_interaction = {
 		latria_act_attitude_acceptance_modifiers = yes
 		latria_act_rank_acceptance_modifiers = yes
 		latria_act_recency_acceptance_modifiers = yes
+		modifier = {
+			add = -200
+			desc = latria_act_accept_courtesan_no_bond
+			scope:recipient = {
+				has_trait = latria_courtesan
+				NOT = { latria_has_intimate_bond = { PARTNER = scope:puppet_or_actor } }
+			}
+		}
 		latria_act_sti_acceptance_modifiers = yes
 	}
 	ai_will_do = {

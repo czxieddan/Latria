@@ -71,6 +71,7 @@
  latria_act_too_recent: "Zu früh."
  latria_act_accept_opinion: "[opinion|E] vom Werbenden: $VALUE|+0=$"
  latria_act_accept_no_bond: "Keine innige Bindung: $VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]: $VALUE|+0=$"
  latria_act_accept_appearance: "Aussehen des Werbenden: $VALUE|+0=$"
  latria_act_accept_rank: "Rangunterschied: $VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]: $VALUE|+0=$"

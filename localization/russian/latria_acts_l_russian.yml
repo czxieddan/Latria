@@ -71,6 +71,7 @@
  latria_act_too_recent: "Слишком рано."
  latria_act_accept_opinion: "[opinion|E] о приглашающем: $VALUE|+0=$"
  latria_act_accept_no_bond: "Нет близкой связи: $VALUE|+0=$"
+ latria_act_accept_courtesan_no_bond: "[GetTrait('latria_courtesan').GetName( GetNullCharacter )]: $VALUE|+0=$"
  latria_act_accept_appearance: "Внешность приглашающего: $VALUE|+0=$"
  latria_act_accept_rank: "Разница в ранге: $VALUE|+0=$"
  latria_act_accept_soulmate: "[soulmate|E]: $VALUE|+0=$"
