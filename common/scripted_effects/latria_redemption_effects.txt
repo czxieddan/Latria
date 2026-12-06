@@ -1,0 +1,138 @@
+﻿# The money leaves the payer's purse and lands in the house's treasury.
+# A keeper buying out their own worker pays themselves nothing.
+latria_redemption_pay_effect = {
+	save_scope_value_as = {
+		name = latria_redemption_price
+		value = latria_redemption_offer
+	}
+	if = {
+		limit = { NOT = { scope:latria_redeem_owner = scope:latria_redeem_actor } }
+		add_gold = {
+			value = scope:latria_redemption_price
+			multiply = -1
+		}
+		if = {
+			limit = { scope:latria_redeem_owner = { has_treasury = yes } }
+			scope:latria_redeem_owner = {
+				add_treasury = { value = scope:latria_redemption_price }
+			}
+		}
+		else = {
+			scope:latria_redeem_owner = {
+				add_gold = scope:latria_redemption_price
+			}
+		}
+	}
+}
+
+# The worker leaves the trade with the standing already earned.
+# The tier is read before the trait goes, so nothing is lost in the swap.
+latria_redemption_retire_trait_effect = {
+	if = {
+		limit = {
+			has_trait = $TRAIT$
+			has_trait_xp = { trait = $TRAIT$ track = $TRAIT$ value >= 100 }
+		}
+		add_trait = $FORMER$
+		add_trait_xp = { trait = $FORMER$ track = $FORMER$ value = 100 }
+		remove_trait = $TRAIT$
+	}
+	else_if = {
+		limit = {
+			has_trait = $TRAIT$
+			has_trait_xp = { trait = $TRAIT$ track = $TRAIT$ value >= 75 }
+		}
+		add_trait = $FORMER$
+		add_trait_xp = { trait = $FORMER$ track = $FORMER$ value = 75 }
+		remove_trait = $TRAIT$
+	}
+	else_if = {
+		limit = {
+			has_trait = $TRAIT$
+			has_trait_xp = { trait = $TRAIT$ track = $TRAIT$ value >= 50 }
+		}
+		add_trait = $FORMER$
+		add_trait_xp = { trait = $FORMER$ track = $FORMER$ value = 50 }
+		remove_trait = $TRAIT$
+	}
+	else_if = {
+		limit = {
+			has_trait = $TRAIT$
+			has_trait_xp = { trait = $TRAIT$ track = $TRAIT$ value >= 25 }
+		}
+		add_trait = $FORMER$
+		add_trait_xp = { trait = $FORMER$ track = $FORMER$ value = 25 }
+		remove_trait = $TRAIT$
+	}
+	else_if = {
+		limit = { has_trait = $TRAIT$ }
+		add_trait = $FORMER$
+		remove_trait = $TRAIT$
+	}
+}
+
+latria_redemption_retire_effect = {
+	latria_redemption_retire_trait_effect = {
+		TRAIT = latria_courtesan
+		FORMER = latria_former_courtesan
+	}
+	latria_redemption_retire_trait_effect = {
+		TRAIT = latria_performer
+		FORMER = latria_former_performer
+	}
+}
+
+# The freed worker follows the payer home, unless either of them already rules:
+# a ruler keeps a court of their own and cannot join another.
+latria_redemption_join_court_effect = {
+	if = {
+		limit = {
+			scope:latria_redeem_actor = {
+				OR = {
+					is_ruler = yes
+					is_landless_ruler = yes
+				}
+			}
+			NOT = { scope:latria_redeem_actor = scope:latria_redeem_target }
+			NOT = {
+				scope:latria_redeem_target = {
+					OR = {
+						is_ruler = yes
+						is_landless_ruler = yes
+					}
+				}
+			}
+		}
+		scope:latria_redeem_actor = {
+			add_courtier = scope:latria_redeem_target
+		}
+	}
+}
+
+# The keeper has agreed: the coin moves, the worker is freed and follows the payer.
+latria_redemption_complete_effect = {
+	scope:latria_redeem_actor = { latria_redemption_pay_effect = yes }
+	scope:latria_redeem_target = { latria_redemption_retire_effect = yes }
+	latria_redemption_join_court_effect = yes
+	if = {
+		limit = {
+			scope:latria_redeem_use_hook ?= yes
+			exists = scope:latria_redeem_owner
+			scope:latria_redeem_actor = { has_usable_hook = scope:latria_redeem_owner }
+		}
+		scope:latria_redeem_actor = { use_hook = scope:latria_redeem_owner }
+	}
+	scope:latria_redeem_target = {
+		if = {
+			limit = { is_ai = no }
+			trigger_event = latria_redemption.0101
+		}
+	}
+	scope:latria_redeem_actor = {
+		send_interface_toast = {
+			type = event_toast_effect_positive
+			title = latria_redemption.0100.accept_toast
+			left_icon = scope:latria_redeem_target
+		}
+	}
+}

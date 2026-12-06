@@ -1,0 +1,124 @@
+﻿# Buying a worker out of a brothel.
+# The purse is picked from four fixed blocks, so the price is known before sending.
+latria_redemption_offer = {
+	value = 50
+	if = {
+		limit = { scope:latria_redeem_offer_medium ?= yes }
+		value = 120
+	}
+	if = {
+		limit = { scope:latria_redeem_offer_large ?= yes }
+		value = 300
+	}
+	if = {
+		limit = { scope:latria_redeem_offer_huge ?= yes }
+		value = 700
+	}
+}
+
+# Has the target climbed at least this far along either trade track?
+latria_redemption_target_reached = {
+	OR = {
+		AND = {
+			has_trait = latria_courtesan
+			has_trait_xp = {
+				trait = latria_courtesan
+				track = latria_courtesan
+				value >= $TIER$
+			}
+		}
+		AND = {
+			has_trait = latria_performer
+			has_trait_xp = {
+				trait = latria_performer
+				track = latria_performer
+				value >= $TIER$
+			}
+		}
+	}
+}
+
+# What the purse adds to the answer.
+latria_redemption_offer_bonus = {
+	if = {
+		limit = { latria_redemption_offer >= 700 }
+		add = 65
+	}
+	else_if = {
+		limit = { latria_redemption_offer >= 300 }
+		add = 40
+	}
+	else_if = {
+		limit = { latria_redemption_offer >= 120 }
+		add = 20
+	}
+	else = {
+		add = 5
+	}
+}
+
+# A name worth keeping in the house costs more to let go.
+latria_redemption_standing_cost = {
+	if = {
+		limit = { scope:latria_redeem_target = { latria_redemption_target_reached = { TIER = 100 } } }
+		add = -30
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { latria_redemption_target_reached = { TIER = 75 } } }
+		add = -20
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { latria_redemption_target_reached = { TIER = 50 } } }
+		add = -10
+	}
+}
+
+# Youth and a fair face are the stock in trade.
+latria_redemption_looks_cost = {
+	if = {
+		limit = { scope:latria_redeem_target = { age < 20 } }
+		add = -15
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { age < 26 } }
+		add = -8
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { age >= 40 } }
+		add = 10
+	}
+
+	if = {
+		limit = { scope:latria_redeem_target = { has_trait = beauty_good_3 } }
+		add = -20
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { has_trait = beauty_good_2 } }
+		add = -12
+	}
+	else_if = {
+		limit = { scope:latria_redeem_target = { has_trait = beauty_good_1 } }
+		add = -6
+	}
+}
+
+# A held hook settles the matter faster than any purse.
+latria_redemption_hook_bonus = {
+	if = {
+		limit = { scope:latria_redeem_use_hook ?= yes }
+		add = 60
+	}
+}
+
+# The keeper's own willingness to take the price, judged on the keeper (event root).
+latria_redemption_keeper_acceptance = {
+	value = 5
+	add = latria_redemption_offer_bonus
+	add = latria_redemption_standing_cost
+	add = latria_redemption_looks_cost
+	add = latria_redemption_hook_bonus
+	add = {
+		value = "opinion(scope:latria_redeem_actor)"
+		multiply = 0.5
+	}
+}

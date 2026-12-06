@@ -1,0 +1,141 @@
+﻿# Buying a worker out of a house.
+# The keeper names the price; the payer picks a purse and may add a hook.
+latria_redeem_courtesan_interaction = {
+	icon = latria_redeem_courtesan
+	desc = latria_redeem_courtesan_interaction_desc
+	common_interaction = yes
+	interface_priority = 42
+	category = interaction_category_friendly
+	send_name = latria_redeem_courtesan_send
+	auto_accept = yes
+
+	is_shown = {
+		scope:recipient = {
+			OR = {
+				has_trait = latria_courtesan
+				has_trait = latria_performer
+			}
+			latria_is_brothel_folk = yes
+		}
+		OR = {
+			scope:actor = scope:recipient
+			scope:actor = {
+				OR = {
+					is_ruler = yes
+					is_landless_ruler = yes
+				}
+			}
+		}
+		# A house keeps its keeper: only someone outside the house carries one off.
+		trigger_if = {
+			limit = { scope:recipient = { government_has_flag = latria_government_is_brothel } }
+			OR = {
+				scope:actor = scope:recipient
+				NOT = { scope:actor = { is_courtier_of = scope:recipient } }
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		scope:actor = {
+			custom_tooltip = {
+				text = latria_redeem_courtesan_cannot_pay
+				gold >= 50
+			}
+		}
+	}
+
+	# Four purses, one at a time. The hook rides along with any of them.
+	send_option = {
+		flag = latria_redeem_offer_small
+		localization = latria_redeem_offer_small
+		is_valid = {
+			scope:actor = { gold >= 50 }
+			NOR = {
+				scope:latria_redeem_offer_medium ?= yes
+				scope:latria_redeem_offer_large ?= yes
+				scope:latria_redeem_offer_huge ?= yes
+			}
+		}
+	}
+	send_option = {
+		flag = latria_redeem_offer_medium
+		localization = latria_redeem_offer_medium
+		is_valid = {
+			scope:actor = { gold >= 120 }
+			NOR = {
+				scope:latria_redeem_offer_small ?= yes
+				scope:latria_redeem_offer_large ?= yes
+				scope:latria_redeem_offer_huge ?= yes
+			}
+		}
+	}
+	send_option = {
+		flag = latria_redeem_offer_large
+		localization = latria_redeem_offer_large
+		is_valid = {
+			scope:actor = { gold >= 300 }
+			NOR = {
+				scope:latria_redeem_offer_small ?= yes
+				scope:latria_redeem_offer_medium ?= yes
+				scope:latria_redeem_offer_huge ?= yes
+			}
+		}
+	}
+	send_option = {
+		flag = latria_redeem_offer_huge
+		localization = latria_redeem_offer_huge
+		is_valid = {
+			scope:actor = { gold >= 700 }
+			NOR = {
+				scope:latria_redeem_offer_small ?= yes
+				scope:latria_redeem_offer_medium ?= yes
+				scope:latria_redeem_offer_large ?= yes
+			}
+		}
+	}
+	send_option = {
+		flag = latria_redeem_use_hook
+		localization = latria_redeem_use_hook
+		icon = "gfx/interface/icons/character_interactions/hook_icon.dds"
+		is_valid = {
+			trigger_if = {
+				limit = { scope:recipient = { government_has_flag = latria_government_is_brothel } }
+				scope:actor = { has_usable_hook = scope:recipient }
+			}
+			trigger_else = {
+				scope:recipient = { exists = liege }
+				scope:actor = { has_usable_hook = scope:recipient.liege }
+			}
+		}
+	}
+	send_options_exclusive = no
+
+	on_accept = {
+		scope:actor = { save_scope_as = latria_redeem_actor }
+		scope:recipient = { save_scope_as = latria_redeem_target }
+		scope:recipient = {
+			if = {
+				limit = { government_has_flag = latria_government_is_brothel }
+				save_scope_as = latria_redeem_owner
+			}
+			else = {
+				liege = { save_scope_as = latria_redeem_owner }
+			}
+		}
+		# The keeper answers, not the worker: hand the offer to the house.
+		if = {
+			limit = {
+				exists = scope:latria_redeem_owner
+				NOT = { scope:latria_redeem_owner = scope:latria_redeem_actor }
+			}
+			scope:latria_redeem_owner = {
+				set_variable = { name = latria_redeem_offer value = latria_redemption_offer }
+				trigger_event = latria_redemption.0100
+			}
+		}
+		else = {
+			latria_redemption_complete_effect = yes
+		}
+	}
+}

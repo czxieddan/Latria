@@ -1,0 +1,58 @@
+﻿namespace = latria_redemption
+
+# The keeper of the house weighs the ransom offered for one of their own.
+# Fired to scope:latria_redeem_owner; the payer and the worker are saved scopes.
+# The payer names the purse, but only the keeper answers.
+latria_redemption.0100 = {
+	type = character_event
+	theme = diplomacy
+	override_icon = {
+		reference = "gfx/interface/icons/character_interactions/latria_redeem_courtesan.dds"
+	}
+
+	title = latria_redemption.0100.t
+	desc = latria_redemption.0100.desc
+
+	left_portrait = scope:latria_redeem_actor
+	right_portrait = scope:latria_redeem_owner
+
+	# Take the coin and let the worker go.
+	option = {
+		name = latria_redemption.0100.a
+		latria_redemption_complete_effect = yes
+		ai_chance = { base = latria_redemption_keeper_acceptance }
+	}
+
+	# Keep the worker; the payer is turned away.
+	option = {
+		name = latria_redemption.0100.b
+		scope:latria_redeem_actor = {
+			send_interface_toast = {
+				type = event_toast_effect_negative
+				title = latria_redemption.0100.refuse_toast
+				left_icon = scope:latria_redeem_target
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# The one who was bought out sees the door close behind them for the last time.
+# Fired to the freed worker once the keeper has agreed.
+latria_redemption.0101 = {
+	type = character_event
+	theme = learning
+	override_icon = {
+		reference = "gfx/interface/icons/character_interactions/latria_redeem_courtesan.dds"
+	}
+
+	title = latria_redemption.0101.t
+	desc = latria_redemption.0101.desc
+
+	left_portrait = root
+	right_portrait = scope:latria_redeem_actor
+
+	option = {
+		name = latria_redemption.0101.a
+	}
+}
