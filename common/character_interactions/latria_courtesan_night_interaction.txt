@@ -1,0 +1,113 @@
+﻿# A paid night with someone who works the trade.
+# The actor pays coin; the recipient's courtesan track sets the amount.
+latria_night_with_courtesan_interaction = {
+	icon = latria_night_with_courtesan
+	desc = latria_night_with_courtesan_interaction_desc
+	common_interaction = yes
+	interface_priority = 41
+	category = interaction_category_friendly
+	use_diplomatic_range = { NOT = { latria_lack_of_ability_to_say_no = yes } }
+	send_name = latria_night_with_courtesan_send
+	auto_accept = { latria_lack_of_ability_to_say_no = yes }
+
+	is_shown = {
+		exists = scope:puppet_or_actor
+		scope:puppet_or_actor != scope:recipient
+		scope:recipient = { has_trait = latria_courtesan }
+		scope:puppet_or_actor = {
+			latria_can_exchange_act_invitation = { PARTNER = scope:recipient }
+			latria_can_propose_intercourse = { PARTNER = scope:recipient }
+		}
+		scope:puppet_or_actor = {
+			custom_tooltip = {
+				text = latria_act_too_recent
+				latria_act_interval_clear = { PARTNER = scope:recipient }
+			}
+			OR = {
+				latria_lack_of_ability_to_say_no = yes
+				AND = {
+					scope:recipient = { is_imprisoned = no }
+					OR = {
+						in_diplomatic_range = scope:recipient
+						location = scope:recipient.location
+					}
+				}
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		scope:puppet_or_actor = {
+			latria_not_celibate = yes
+			latria_can_exchange_act_invitation = { PARTNER = scope:recipient }
+			latria_can_propose_intercourse = { PARTNER = scope:recipient }
+			custom_tooltip = {
+				text = latria_act_too_recent
+				latria_act_interval_clear = { PARTNER = scope:recipient }
+			}
+			OR = {
+				latria_lack_of_ability_to_say_no = yes
+				AND = {
+					scope:recipient = { is_imprisoned = no }
+					OR = {
+						in_diplomatic_range = scope:recipient
+						location = scope:recipient.location
+					}
+				}
+			}
+		}
+		scope:puppet_or_actor = {
+			custom_tooltip = {
+				text = latria_night_with_courtesan_cannot_pay
+				gold >= latria_night_with_courtesan_price
+			}
+		}
+	}
+
+	on_accept = {
+		custom_tooltip = {
+			text = latria_night_with_courtesan_tt
+			hidden_effect = {
+				scope:puppet_or_actor = {
+					save_scope_as = latria_actor
+					scope:recipient = { save_scope_as = latria_partner }
+					save_scope_value_as = {
+						name = latria_act_kind
+						value = flag:latria_act_intercourse
+					}
+					latria_night_with_courtesan_pay_effect = { PAYER = scope:latria_actor WALKER = scope:latria_partner }
+					latria_resolve_act = yes
+					if = {
+						limit = { is_ai = no }
+						trigger_event = latria_act.0501
+					}
+				}
+				scope:recipient = {
+					if = {
+						limit = {
+							is_alive = yes
+							is_ai = no
+						}
+						trigger_event = latria_act.0502
+					}
+				}
+			}
+		}
+	}
+
+	ai_accept = {
+		# The trade answers on the coin alone. Bonds, looks, and disease
+		# do not move a courtesan who is naming a price.
+		base = 20
+		modifier = {
+			add = latria_night_with_courtesan_acceptance_bonus
+			desc = latria_act_accept_gold_offer
+		}
+	}
+
+	ai_will_do = {
+		base = 0
+		modifier = { add = latria_partner_act_ai_desire }
+		modifier = { add = latria_act_sti_willdo_penalty }
+	}
+}

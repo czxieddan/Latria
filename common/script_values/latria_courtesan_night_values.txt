@@ -1,0 +1,30 @@
+﻿# Price of a night, set by the courtesan track of the character being paid.
+# One base step per tier, then a rising share on top.
+latria_night_with_courtesan_price = {
+	value = 0
+	if = {
+		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 25 } }
+		add = 25
+	}
+	if = {
+		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 50 } }
+		add = 25
+	}
+	if = {
+		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 75 } }
+		add = 25
+	}
+	if = {
+		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 100 } }
+		add = 25
+	}
+}
+
+# The recipient asks more when the coin would reach a house rather than a purse.
+latria_night_with_courtesan_acceptance_bonus = {
+	value = 0
+	if = {
+		limit = { latria_is_brothel_folk = yes }
+		add = 10
+	}
+}

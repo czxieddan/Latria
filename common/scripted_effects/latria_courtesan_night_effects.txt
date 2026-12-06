@@ -1,0 +1,61 @@
+﻿# The payer hands over coin for the night.
+# When the paid character stands in a brothel ruler's court, most of the coin
+# goes into that ruler's treasury instead of the character's purse.
+latria_night_with_courtesan_pay_effect = {
+	$PAYER$ = {
+		save_scope_value_as = {
+			name = latria_night_price
+			value = {
+				value = $WALKER$.latria_night_with_courtesan_price
+				min = 25
+			}
+		}
+		add_gold = {
+			value = scope:latria_night_price
+			multiply = -1
+		}
+	}
+
+	if = {
+		limit = {
+			$WALKER$ = { latria_is_brothel_folk = yes }
+		}
+		$WALKER$ = {
+			if = {
+				limit = { government_has_flag = latria_government_is_brothel }
+				save_scope_as = latria_night_house
+			}
+			else = {
+				liege ?= { save_scope_as = latria_night_house }
+			}
+		}
+		if = {
+			limit = {
+				exists = scope:latria_night_house
+				scope:latria_night_house = { has_treasury = yes }
+			}
+			scope:latria_night_house = {
+				add_treasury = {
+					value = scope:latria_night_price
+					multiply = 0.9
+				}
+			}
+			$WALKER$ = {
+				add_gold = {
+					value = scope:latria_night_price
+					multiply = 0.1
+				}
+			}
+		}
+		else = {
+			$WALKER$ = {
+				add_gold = scope:latria_night_price
+			}
+		}
+	}
+	else = {
+		$WALKER$ = {
+			add_gold = scope:latria_night_price
+		}
+	}
+}
