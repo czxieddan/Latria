@@ -12,6 +12,10 @@
 	trigger_if = {
 		limit = {
 			scope:will_override_government = no
+			# Latria: brothel rulers are governed solely by the trigger above;
+			# the vanilla checks below (in particular the landless-adventurer
+			# catch-all) must not also apply to them.
+			NOT = { government_has_flag = latria_government_is_brothel }
 		}
 
 		trigger_if = {
