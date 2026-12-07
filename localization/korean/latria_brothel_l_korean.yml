@@ -18,6 +18,8 @@
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] [latria_brothel_house|E]"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
+ game_concept_latria_brothel_house_desc: "유곽은 그 집안의 운영 거점이며, 찾는 손님은 모두 이곳에서 맞는다.\n\n유곽 인물은 누구나 유곽이라는 [domicile|E]를 가진다. [merchant_patron|E]가 있으면 유곽은 대개 그[merchant_patron_possessive|E] [holding|E] 안에 자리한다.\n\n유곽 건물은 그 집의 [domicile_buildings|E]로, 영업과 관련자 전원에게 보너스를 제공한다. 유곽은 [courtiers|E]와 가족, 그리고 [deputies|E]로 고용될 수 있는 [knights|E]에게도 거처를 제공한다.\n\n#WEAK [courts|E]와 마찬가지로 유곽에도 그릴 만큼 중요하지 않은 이름 없는 [characters|E]가 있다(단 수는 더 적다).#!"
+ latria_brothel_government_potential_domicile: "$potential_domicile$"
  latria_brothel_house_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip] 가문의 $latria_brothel_house_domicile_type$"
  latria_brothel_house_move_desc: "#T 집을 옮기기#!\n[realm|E] 안의 다른 [barony|E]로 창관을 옮깁니다.\n@alert_icon! #alert_trial 한 번 옮기면 [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0]일 동안 다시 옮길 수 없습니다#!\n\n#S 비용:#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P 클릭하여 집을 옮기기#!"
  latria_brothel_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip] 가문의 $latria_brothel_house_domicile_type$"

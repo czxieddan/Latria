@@ -1,4 +1,4 @@
-# Latria copies of the vanilla realm-or-domicile functions with a brothel
+﻿# Latria copies of the vanilla realm-or-domicile functions with a brothel
 # branch prepended, so brothel rulers read as a brothel house instead of
 # falling through to the generic realm fallback.
 GetRealmOrDomicile = {

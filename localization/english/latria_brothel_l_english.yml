@@ -18,6 +18,8 @@
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] [latria_brothel_house|E]"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
+ game_concept_latria_brothel_house_desc: "Brothel houses are the base of operations of the brothel household, and all its guests are received within them.\n\nEach brothel character has a brothel house [domicile|E]. If a [merchant_patron|E] exists, the brothel house is typically located in their [merchant_patron_possessive|E] [holding|E].\n\nBrothel buildings are the [domicile_buildings|E] of the house, providing bonuses to its business and to all those who affiliate with it. The brothel house also offers residency to its [courtiers|E], along with family members, and [knights|E], who may be hired as [deputies|E].\n\n#WEAK Like [courts|E], brothel houses include some nameless [characters|E] not important enough to portray (albeit fewer of them).#!"
+ latria_brothel_government_potential_domicile: "$potential_domicile$"
  latria_brothel_house_domicile_title: "$latria_brothel_house_domicile_type$ of [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
  latria_brothel_house_move_desc: "#T Move the House#!\nMove the brothel to another [barony|E] within the [realm|E].\n@alert_icon! #alert_trial Once moved, it cannot be moved again for [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0] days#!\n\n#S Cost:#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P Click to move the house#!"
  latria_brothel_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip] $latria_brothel_house_domicile_type$"

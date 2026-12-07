@@ -18,6 +18,8 @@
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )]ая [latria_brothel_house|El]"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
+ game_concept_latria_brothel_house_desc: "Бордели — это база операций бордельного дома, и всех его гостей принимают в них.\n\nУ каждого персонажа борделя есть [domicile|E] — бордель. Если существует [merchant_patron|E], бордель обычно располагается в его [merchant_patron_possessive|E] [holding|E].\n\nЗдания борделя — это [domicile_buildings|E] дома, дающие бонусы его делу и всем, кто с ним связан. Бордель также предоставляет жильё своим [courtiers|E], членам семьи и [knights|E], которых можно нанять в [deputies|E].\n\n#WEAK Подобно [courts|E], бордели включают нескольких безымянных [characters|E], недостаточно важных для описания (хотя их меньше).#!"
+ latria_brothel_government_potential_domicile: "$potential_domicile$"
  latria_brothel_house_domicile_title: "$latria_brothel_house_domicile_type$ рода [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
  latria_brothel_house_move_desc: "#T Перевести дом#!\nПереведите бордель в другой [barony|E] внутри [realm|E].\n@alert_icon! #alert_trial После переезда его нельзя будет перевести снова [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0] дн.#!\n\n#S Стоимость:#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P Нажмите, чтобы перевести дом#!"
  latria_brothel_domicile_title: "$latria_brothel_house_domicile_type$ рода [CHARACTER.GetHouse.GetBaseNameNoTooltip]"

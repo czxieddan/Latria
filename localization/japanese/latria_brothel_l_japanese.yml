@@ -18,6 +18,8 @@
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )][latria_brothel_house|E]"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
+ game_concept_latria_brothel_house_desc: "妓院はその一家の作業拠点であり、訪れる客人はすべてここで迎えられる。\n\n妓院の人物はみな妓院という[domicile|E]を持つ。[merchant_patron|E]が存在する場合、妓院は通常その[merchant_patron_possessive|E][holding|E]内に置かれる。\n\n妓院の建物はその家の[domicile_buildings|E]であり、営業と関係者全員にボーナスを与える。妓院は[courtiers|E]、家族、そして[deputies|E]として雇われる[knights|E]にも住居を提供する。\n\n#WEAK [courts|E]と同様、妓院にも描くほど重要でない無名の[characters|E]がいる（ただし数は少ない）。#!"
+ latria_brothel_government_potential_domicile: "$potential_domicile$"
  latria_brothel_house_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip]家の$latria_brothel_house_domicile_type$"
  latria_brothel_house_move_desc: "#T 宿を移す#!\n[realm|E]内の別の[barony|E]へ娼館を移す。\n@alert_icon! #alert_trial 一度移すと、[EmptyScope.ScriptValue('estate_move_cooldown_value')|V0]日のあいだ再び移すことはできない#!\n\n#S 費用：#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P クリックして宿を移す#!"
  latria_brothel_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip]家の$latria_brothel_house_domicile_type$"
