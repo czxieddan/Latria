@@ -14,6 +14,10 @@
 
  latria_brothel_house_domicile_type: "妓院"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
+ GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')][Character.GetGovernment.GetAdjective]"
+ LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )][latria_brothel_house|E]"
+ game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
+ game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  latria_brothel_house_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip]$latria_brothel_house_domicile_type$"
  latria_brothel_house_move_desc: "#T 迁址#!\n把妓院迁往[realm|E]内的另一处[barony|E]。\n@alert_icon! #alert_trial 迁走之后，[EmptyScope.ScriptValue('estate_move_cooldown_value')|V0]天内不能再迁#!\n\n#S 花费：#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P 点击迁址#!"
  latria_brothel_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip]$latria_brothel_house_domicile_type$"

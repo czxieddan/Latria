@@ -9,3 +9,10 @@ latria_brothel_keeper = {
 	texture = "gfx/interface/icons/government_types/latria_brothel_government.dds"
 	parent = court_position
 }
+
+# The brothel house itself, used as the realm-or-domicile noun for brothel rulers.
+latria_brothel_house = {
+	texture = "gfx/interface/icons/government_types/latria_brothel_government.dds"
+	parent = domicile
+	alias = { latria_brothel_house_i }
+}

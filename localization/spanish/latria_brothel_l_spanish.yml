@@ -14,6 +14,10 @@
 
  latria_brothel_house_domicile_type: "Burdel"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
+ GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.GetGovernment.GetAdjective] [Character.Custom('GetGovernmentIcon')]"
+ LATRIA_BROTHEL_REALM_TYPE: "[latria_brothel_house|E] [SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )]"
+ game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
+ game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  latria_brothel_house_domicile_title: "$latria_brothel_house_domicile_type$ de los [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
  latria_brothel_house_move_desc: "#T Trasladar la casa#!\nTraslada el burdel a otra [barony|E] dentro del [realm|E].\n@alert_icon! #alert_trial Una vez trasladado, no podrá volver a moverse hasta dentro de [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0] días#!\n\n#S Coste:#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P Haz clic para trasladar la casa#!"
  latria_brothel_domicile_title: "$latria_brothel_house_domicile_type$ de los [CHARACTER.GetHouse.GetBaseNameNoTooltip]"

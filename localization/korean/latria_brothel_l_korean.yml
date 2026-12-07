@@ -14,6 +14,10 @@
 
  latria_brothel_house_domicile_type: "창관"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
+ GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetAdjective]"
+ LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] [latria_brothel_house|E]"
+ game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
+ game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  latria_brothel_house_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip] 가문의 $latria_brothel_house_domicile_type$"
  latria_brothel_house_move_desc: "#T 집을 옮기기#!\n[realm|E] 안의 다른 [barony|E]로 창관을 옮깁니다.\n@alert_icon! #alert_trial 한 번 옮기면 [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0]일 동안 다시 옮길 수 없습니다#!\n\n#S 비용:#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P 클릭하여 집을 옮기기#!"
  latria_brothel_domicile_title: "[CHARACTER.GetHouse.GetBaseNameNoTooltip] 가문의 $latria_brothel_house_domicile_type$"

@@ -14,6 +14,10 @@
 
  latria_brothel_house_domicile_type: "Lupanar"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
+ GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.GetGovernment.GetAdjective][Character.Custom('GetGovernmentIcon')]"
+ LATRIA_BROTHEL_REALM_TYPE: "[latria_brothel_house|E] [SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )]"
+ game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
+ game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  latria_brothel_house_domicile_title: "$latria_brothel_house_domicile_type$ des [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
  latria_brothel_house_move_desc: "#T Déménager la maison#!\nTransférez le lupanar vers une autre [barony|E] du [realm|E].\n@alert_icon! #alert_trial Une fois déplacé, il ne pourra plus l’être avant [EmptyScope.ScriptValue('estate_move_cooldown_value')|V0] jours#!\n\n#S Coût :#!\n#![GetCostString( DOMICILE_TYPE.GetMoveCost( Character.Self ) )]\n\n#P Cliquez pour déménager la maison#!"
  latria_brothel_domicile_title: "$latria_brothel_house_domicile_type$ des [CHARACTER.GetHouse.GetBaseNameNoTooltip]"
