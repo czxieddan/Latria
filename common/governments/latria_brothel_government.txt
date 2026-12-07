@@ -19,7 +19,8 @@ latria_brothel_government = {
 	domicile_type = latria_brothel_house
 	court_generate_commanders = no
 	house_unity = merchant_house_unity
-	mechanic_type = merchant
+	# Deliberately no merchant mechanic or merchant display flags: a brothel
+	# house must not surface company sentiment, company laws or trader perks.
 
 	# Holders are house heads with a landless county-tier house title.
 	can_get_government = {
@@ -51,8 +52,6 @@ latria_brothel_government = {
 		cannot_be_vassal_or_liege
 		latria_government_is_brothel
 		government_uses_landless_lifestyle_perks
-		government_uses_landless_or_trader_lifestyle_perks
-		government_uses_company_sentiment
 	}
 
 	color = hsv{ 0.93 0.55 0.62 }
