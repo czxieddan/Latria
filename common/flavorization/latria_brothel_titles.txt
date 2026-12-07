@@ -1,13 +1,15 @@
 ﻿# Holder styles for the brothel government, switched by the size law.
-# Only the highest priority entry applies, so list them from large to small.
+# Entries are listed small to large with ascending priority: an entry is
+# only evaluated while its priority beats everything tested before it, so
+# a large entry listed first would block the smaller fallbacks below it.
+# The size-specific laws outrank the catch-all small entry by priority.
 
-latria_brothel_head_huge = {
+latria_brothel_head_small = {
 	type = character
 	gender = male
 	special = holder
-	priority = 1000
+	priority = 2000
 	governments = { latria_brothel_government }
-	realm_laws = { latria_brothel_size_huge }
 	flavourization_rules = {
 		only_holder = yes
 		spouse_takes_title = no
@@ -15,41 +17,12 @@ latria_brothel_head_huge = {
 	}
 }
 
-latria_brothel_head_huge_female = {
+latria_brothel_head_small_female = {
 	type = character
 	gender = female
 	special = holder
-	priority = 1000
+	priority = 2000
 	governments = { latria_brothel_government }
-	realm_laws = { latria_brothel_size_huge }
-	flavourization_rules = {
-		only_holder = yes
-		spouse_takes_title = no
-		top_liege = no
-	}
-}
-
-latria_brothel_head_large = {
-	type = character
-	gender = male
-	special = holder
-	priority = 999
-	governments = { latria_brothel_government }
-	realm_laws = { latria_brothel_size_large }
-	flavourization_rules = {
-		only_holder = yes
-		spouse_takes_title = no
-		top_liege = no
-	}
-}
-
-latria_brothel_head_large_female = {
-	type = character
-	gender = female
-	special = holder
-	priority = 999
-	governments = { latria_brothel_government }
-	realm_laws = { latria_brothel_size_large }
 	flavourization_rules = {
 		only_holder = yes
 		spouse_takes_title = no
@@ -61,7 +34,7 @@ latria_brothel_head_medium = {
 	type = character
 	gender = male
 	special = holder
-	priority = 998
+	priority = 2001
 	governments = { latria_brothel_government }
 	realm_laws = { latria_brothel_size_medium }
 	flavourization_rules = {
@@ -75,7 +48,7 @@ latria_brothel_head_medium_female = {
 	type = character
 	gender = female
 	special = holder
-	priority = 998
+	priority = 2001
 	governments = { latria_brothel_government }
 	realm_laws = { latria_brothel_size_medium }
 	flavourization_rules = {
@@ -85,12 +58,13 @@ latria_brothel_head_medium_female = {
 	}
 }
 
-latria_brothel_head_small = {
+latria_brothel_head_large = {
 	type = character
 	gender = male
 	special = holder
-	priority = 997
+	priority = 2002
 	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_large }
 	flavourization_rules = {
 		only_holder = yes
 		spouse_takes_title = no
@@ -98,12 +72,41 @@ latria_brothel_head_small = {
 	}
 }
 
-latria_brothel_head_small_female = {
+latria_brothel_head_large_female = {
 	type = character
 	gender = female
 	special = holder
-	priority = 997
+	priority = 2002
 	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_large }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_huge = {
+	type = character
+	gender = male
+	special = holder
+	priority = 2003
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_huge }
+	flavourization_rules = {
+		only_holder = yes
+		spouse_takes_title = no
+		top_liege = no
+	}
+}
+
+latria_brothel_head_huge_female = {
+	type = character
+	gender = female
+	special = holder
+	priority = 2003
+	governments = { latria_brothel_government }
+	realm_laws = { latria_brothel_size_huge }
 	flavourization_rules = {
 		only_holder = yes
 		spouse_takes_title = no
