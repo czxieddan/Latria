@@ -141,3 +141,6 @@
  latria_brothel_kingdom_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] 유곽 왕국"
  latria_brothel_succession_house_subname: "장자 상속"
  latria_brothel_succession_single_subname: "[house|E] 최연장자 상속"
+ latria_brothel_county_title: "$latria_brothel_house_domicile_type$"
+ latria_brothel_duchy_title: "유곽 연합"
+ latria_brothel_kingdom_title: "유곽 왕국"

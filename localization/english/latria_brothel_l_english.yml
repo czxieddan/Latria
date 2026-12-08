@@ -141,3 +141,6 @@
  latria_brothel_kingdom_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Brothel Kingdom"
  latria_brothel_succession_house_subname: "Oldest Child Inherits"
  latria_brothel_succession_single_subname: "Oldest [house] Member Inherits"
+ latria_brothel_county_title: "$latria_brothel_house_domicile_type$"
+ latria_brothel_duchy_title: "Brothel Consortium"
+ latria_brothel_kingdom_title: "Brothel Kingdom"

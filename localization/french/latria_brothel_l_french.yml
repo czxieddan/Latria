@@ -141,3 +141,6 @@
  latria_brothel_kingdom_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip] Royaume des bordels"
  latria_brothel_succession_house_subname: "L’aîné hérite"
  latria_brothel_succession_single_subname: "Le membre de la [house|E] le plus âgé hérite"
+ latria_brothel_county_title: "$latria_brothel_house_domicile_type$"
+ latria_brothel_duchy_title: "Syndicat des bordels"
+ latria_brothel_kingdom_title: "Royaume des bordels"

@@ -132,3 +132,29 @@ latria_brothel_domicile = {
 		top_liege = no
 	}
 }
+
+# Title-type flavorization, mirroring county/duchy_landless_merchant_company:
+# without these the title name lookup fails for brothel house titles.
+latria_brothel_county_title = {
+	type = title
+	tier = county
+	priority = 10
+	governments = { latria_brothel_government }
+	domicile_type = latria_brothel_house
+}
+
+latria_brothel_duchy_title = {
+	type = title
+	tier = duchy
+	priority = 10
+	governments = { latria_brothel_government }
+	domicile_type = latria_brothel_house
+}
+
+latria_brothel_kingdom_title = {
+	type = title
+	tier = kingdom
+	priority = 10
+	governments = { latria_brothel_government }
+	domicile_type = latria_brothel_house
+}

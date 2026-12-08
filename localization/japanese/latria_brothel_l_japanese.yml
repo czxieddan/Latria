@@ -141,3 +141,6 @@
  latria_brothel_kingdom_title_name_001: "[new_brothel_head.GetHouse.GetBaseNameNoTooltip]妓院王国"
  latria_brothel_succession_house_subname: "最年長の子供が継承する"
  latria_brothel_succession_single_subname: "[house]の最年長のメンバーが相続する"
+ latria_brothel_county_title: "$latria_brothel_house_domicile_type$"
+ latria_brothel_duchy_title: "妓院連合"
+ latria_brothel_kingdom_title: "妓院王国"
