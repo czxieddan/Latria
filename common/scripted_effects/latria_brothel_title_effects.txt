@@ -1,0 +1,56 @@
+﻿# Size-to-title linkage for brothel houses, mirroring the vanilla republic
+# rank-up effect (gdp_republic_effects.txt): create the next-tier title
+# first, copy coat of arms, color, history and capital from the old title,
+# then destroy the old title only above county tier (a county house title
+# stays under the duchy/kingdom title, as republic family titles do).
+
+latria_brothel_apply_size_title_effect = {
+	save_scope_as = new_brothel_head
+	primary_title = { save_scope_as = old_brothel_title }
+
+	if = {
+		limit = {
+			highest_held_title_tier = tier_county
+			has_realm_law = latria_brothel_size_huge
+		}
+		create_dynamic_title = {
+			type = title_type_latria_brothel_house
+			tier = duchy
+			holder = scope:new_brothel_head
+			name = latria_brothel_duchy_title_name_001
+			article = DEFAULT_TITLE_NAME_ARTICLE
+			save_scope_as = new_brothel_title
+		}
+	}
+	else_if = {
+		limit = {
+			highest_held_title_tier = tier_duchy
+			has_realm_law = latria_brothel_size_kingdom
+		}
+		create_dynamic_title = {
+			type = title_type_latria_brothel_house
+			tier = kingdom
+			holder = scope:new_brothel_head
+			name = latria_brothel_kingdom_title_name_001
+			article = DEFAULT_TITLE_NAME_ARTICLE
+			save_scope_as = new_brothel_title
+		}
+	}
+
+	if = {
+		limit = { exists = scope:new_brothel_title }
+		hidden_effect = {
+			scope:new_brothel_title = {
+				set_coa = scope:old_brothel_title
+				set_color_from_title = scope:old_brothel_title
+				copy_title_history = scope:old_brothel_title
+				set_capital_county = scope:old_brothel_title.title_capital_county
+				set_no_automatic_claims = yes
+			}
+			if = {
+				limit = { scope:old_brothel_title.tier > tier_county }
+				destroy_title = scope:old_brothel_title
+			}
+		}
+	}
+}

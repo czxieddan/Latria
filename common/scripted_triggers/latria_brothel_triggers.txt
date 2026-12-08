@@ -20,6 +20,10 @@ latria_brothel_is_huge = {
 	has_realm_law = latria_brothel_size_huge
 }
 
+latria_brothel_is_kingdom = {
+	has_realm_law = latria_brothel_size_kingdom
+}
+
 # Is this character part of a brothel house, as owner or retainer?
 latria_is_brothel_folk = {
 	OR = {

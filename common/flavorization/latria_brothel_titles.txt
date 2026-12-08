@@ -97,6 +97,30 @@ latria_brothel_head_huge_female = {
 	}
 }
 
+latria_brothel_head_kingdom = {
+	type = character
+	gender = male
+	special = domicile
+	domicile_type = latria_brothel_house
+	priority = 34
+	realm_laws = { latria_brothel_size_kingdom }
+	flavourization_rules = {
+		spouse_takes_title = no
+	}
+}
+
+latria_brothel_head_kingdom_female = {
+	type = character
+	gender = female
+	special = domicile
+	domicile_type = latria_brothel_house
+	priority = 34
+	realm_laws = { latria_brothel_size_kingdom }
+	flavourization_rules = {
+		spouse_takes_title = no
+	}
+}
+
 # The domicile itself is styled as a house of pleasure.
 latria_brothel_domicile = {
 	type = domicile

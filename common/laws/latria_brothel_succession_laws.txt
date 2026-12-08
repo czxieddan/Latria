@@ -1,0 +1,115 @@
+﻿# Brothel house succession. Two orders in the shared succession_order_laws
+# group, mirroring the merchant company law (index 36): the house passes
+# inside the household, never to an outside realm. Only brothel rulers
+# may hold these laws.
+
+# Default: the title goes to the oldest child (or next closest relative)
+# who belongs to the house and holds no titles; the keeper may designate
+# an heir beforehand.
+latria_brothel_succession_house = {
+	law_group_type = succession_order_laws
+	index = 90
+
+	can_keep = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+	can_have = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+	can_pass = {
+		government_has_flag = latria_government_is_brothel
+	}
+	should_start_with = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+
+	succession = {
+		order_of_succession = inheritance
+		traversal_order = children
+		rank = oldest
+		title_division = single_heir
+		exclude_rulers = yes
+		limit_to_courtiers = yes
+	}
+
+	flag = can_designate_heirs
+
+	revoke_cost = {
+		prestige = change_title_succession_law_prestige_cost
+	}
+	pass_cost = {
+		prestige = change_title_succession_law_prestige_cost
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		value = 10
+	}
+
+	potential = {
+		government_has_flag = latria_government_is_brothel
+	}
+}
+
+# Alternative: the title stays on the senior line of the house. The oldest
+# house member inherits regardless of direct descent; passed-over children
+# resent it, the house elders approve.
+latria_brothel_succession_single = {
+	law_group_type = succession_order_laws
+	index = 91
+
+	can_keep = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+	can_have = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+	can_pass = {
+		government_has_flag = latria_government_is_brothel
+	}
+	should_start_with = {
+		government_has_flag = latria_government_is_brothel
+		highest_held_title_tier >= tier_county
+	}
+
+	succession = {
+		order_of_succession = inheritance
+		traversal_order = dynasty_house
+		rank = oldest
+		title_division = single_heir
+	}
+
+	flag = advanced_succession_law
+
+	modifier = {
+		glory_hound_opinion = -5
+		eligible_child_except_player_heir_opinion = -15
+		dynasty_house_opinion = 5
+	}
+
+	revoke_cost = {
+		prestige = change_title_succession_law_prestige_cost
+	}
+	pass_cost = {
+		prestige = change_title_succession_law_prestige_cost
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		if = {
+			limit = { has_realm_law = latria_brothel_succession_house }
+			value = 1
+		}
+	}
+
+	potential = {
+		government_has_flag = latria_government_is_brothel
+	}
+}

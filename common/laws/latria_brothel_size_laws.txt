@@ -1,11 +1,23 @@
-﻿# Brothel size, mirroring the merchant company size tiers.
+﻿# Brothel size ladder, mirroring the merchant company size tiers.
 # Only visible to rulers of the brothel government.
-@latria_brothel_size_prestige_cost = 300
+#
+# Tiers are indexed from 0 and only climb one step at a time. Tiers 0-2 are
+# county-level houses. Tier 3 (huge) is duchy level and tier 4 (kingdom) is
+# the top rung: passing either recreates the house title one tier up
+# (see latria_brothel_apply_size_title_effect).
+@latria_brothel_size_medium_prestige_cost = 300
+@latria_brothel_size_large_prestige_cost = 600
+@latria_brothel_size_huge_prestige_cost = 1000
+@latria_brothel_size_kingdom_prestige_cost = 2000
 @latria_brothel_size_cooldown_years = 5
 
 latria_brothel_size_small = {
 	law_group_type = latria_brothel_size
 	index = 0
+
+	pass_phrase = latria_brothel_size_pass_phrase
+	confirmation_title = latria_brothel_size_confirmation_title
+	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_keep = { government_has_flag = latria_government_is_brothel }
 
@@ -18,6 +30,10 @@ latria_brothel_size_small = {
 latria_brothel_size_medium = {
 	law_group_type = latria_brothel_size
 	index = 1
+
+	pass_phrase = latria_brothel_size_pass_phrase
+	confirmation_title = latria_brothel_size_confirmation_title
+	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
 		has_realm_law = latria_brothel_size_small
@@ -40,13 +56,14 @@ latria_brothel_size_medium = {
 					is_ai = no
 					has_realm_law = latria_brothel_size_small
 				}
-				add = @latria_brothel_size_prestige_cost
+				add = @latria_brothel_size_medium_prestige_cost
 			}
 		}
 	}
 
 	modifier = {
 		monthly_dynasty_prestige = 0.25
+		domicile_monthly_gold_add = 0.25
 	}
 
 	on_pass = {
@@ -71,6 +88,10 @@ latria_brothel_size_large = {
 	law_group_type = latria_brothel_size
 	index = 2
 
+	pass_phrase = latria_brothel_size_pass_phrase
+	confirmation_title = latria_brothel_size_confirmation_title
+	confirmation_button_text = latria_brothel_size_confirmation_button_text
+
 	can_pass = {
 		has_realm_law = latria_brothel_size_medium
 		custom_description = {
@@ -92,13 +113,14 @@ latria_brothel_size_large = {
 					is_ai = no
 					has_realm_law = latria_brothel_size_medium
 				}
-				add = @latria_brothel_size_prestige_cost
+				add = @latria_brothel_size_large_prestige_cost
 			}
 		}
 	}
 
 	modifier = {
 		monthly_dynasty_prestige = 0.5
+		domicile_monthly_gold_add = 0.5
 	}
 
 	on_pass = {
@@ -119,9 +141,15 @@ latria_brothel_size_large = {
 	}
 }
 
+# Tier 4: duchy level. A house of this standing can hold other brothels
+# under it once the title mechanism lands.
 latria_brothel_size_huge = {
 	law_group_type = latria_brothel_size
 	index = 3
+
+	pass_phrase = latria_brothel_size_pass_phrase
+	confirmation_title = latria_brothel_size_confirmation_title
+	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
 		has_realm_law = latria_brothel_size_large
@@ -144,13 +172,15 @@ latria_brothel_size_huge = {
 					is_ai = no
 					has_realm_law = latria_brothel_size_large
 				}
-				add = @latria_brothel_size_prestige_cost
+				add = @latria_brothel_size_huge_prestige_cost
 			}
 		}
 	}
 
 	modifier = {
 		monthly_dynasty_prestige = 0.75
+		domicile_monthly_gold_add = 0.75
+		domicile_build_gold_cost = -0.1
 	}
 
 	on_pass = {
@@ -159,6 +189,7 @@ latria_brothel_size_huge = {
 			years = @latria_brothel_size_cooldown_years
 		}
 		remove_law_related_modifiers_effect = yes
+		latria_brothel_apply_size_title_effect = yes
 	}
 
 	requires_approve = { always = no }
@@ -166,6 +197,67 @@ latria_brothel_size_huge = {
 	ai_will_do = {
 		if = {
 			limit = { has_realm_law = latria_brothel_size_large }
+			value = 1
+		}
+	}
+}
+
+# Tier 5: kingdom level. Passing it recreates the house title at kingdom
+# tier (see on_pass), as tier 4 does for duchy.
+latria_brothel_size_kingdom = {
+	law_group_type = latria_brothel_size
+	index = 4
+
+	pass_phrase = latria_brothel_size_pass_phrase
+	confirmation_title = latria_brothel_size_confirmation_title
+	confirmation_button_text = latria_brothel_size_confirmation_button_text
+
+	can_pass = {
+		has_realm_law = latria_brothel_size_huge
+		custom_description = {
+			subject = root
+			text = has_latria_brothel_size_cooldown
+			NAND = {
+				has_variable = latria_brothel_size_cooldown
+				NOT = { culture = { has_innovation = innovation_all_things } }
+			}
+		}
+	}
+
+	can_keep = { government_has_flag = latria_government_is_brothel }
+
+	pass_cost = {
+		prestige = {
+			if = {
+				limit = {
+					is_ai = no
+					has_realm_law = latria_brothel_size_huge
+				}
+				add = @latria_brothel_size_kingdom_prestige_cost
+			}
+		}
+	}
+
+	modifier = {
+		monthly_dynasty_prestige = 1
+		domicile_monthly_gold_add = 1
+		domicile_build_gold_cost = -0.2
+	}
+
+	on_pass = {
+		set_variable = {
+			name = latria_brothel_size_cooldown
+			years = @latria_brothel_size_cooldown_years
+		}
+		remove_law_related_modifiers_effect = yes
+		latria_brothel_apply_size_title_effect = yes
+	}
+
+	requires_approve = { always = no }
+
+	ai_will_do = {
+		if = {
+			limit = { has_realm_law = latria_brothel_size_huge }
 			value = 1
 		}
 	}
