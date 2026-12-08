@@ -37,6 +37,11 @@ latria_brothel_succession_house = {
 
 	flag = can_designate_heirs
 
+	modifier = {
+		dynasty_house_opinion = 3
+		eligible_child_except_player_heir_opinion = -5
+	}
+
 	revoke_cost = {
 		prestige = change_title_succession_law_prestige_cost
 	}
