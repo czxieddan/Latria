@@ -9,6 +9,12 @@
 		}
 	}
 
+	# Princes of Darkness, Workshop 2216659254 (common/scripted_rules/00_rules.txt)
+	trigger_if = {
+		limit = { latria_pod_is_loaded = yes }
+		POD_is_not_apocalyptic_background_character = yes
+	}
+
 	trigger_if = {
 		limit = {
 			scope:will_override_government = no
@@ -40,6 +46,12 @@
 		custom_description = {
 			text = "GAME_OVER_CANNOT_PLAY_HOLY_ORDER"
 			NOT = { government_has_flag = government_is_holy_order }
+		}
+
+		# Princes of Darkness, Workshop 2216659254 (common/scripted_rules/00_rules.txt)
+		custom_description = {
+			text = "GAME_OVER_WORLD_END"
+			NOT = { has_global_variable = the_end_of_the_world }
 		}
 
 		trigger_if = {
@@ -119,6 +131,86 @@
 					text = is_valid_for_laampdom_tt
 					is_valid_for_laampdom = yes
 					NOT = { has_character_flag = declined_become_laamp }
+				}
+			}
+		}
+
+		# A Game of Thrones, Workshop 2962333032 (common/scripted_rules/00_rules.txt)
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_RUINS"
+			NOT = { has_government = ruins_government }
+		}
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_REMOVED_REALM"
+			NOT = { has_government = unknown_government }
+		}
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_WILDERNESS"
+			NOT = { has_government = wilderness_government }
+		}
+		custom_description = {
+			text = "GAME_OVER_CANNOT_PLAY_NW_VASSAL"
+			NAND = {
+				government_has_flag = government_is_nw
+				NOR = {
+					is_independent_ruler = yes
+					AND = {
+						has_domicile = yes
+						has_dlc_feature = landless_playable
+					}
+				}
+			}
+		}
+		trigger_if = {
+			limit = { latria_agot_is_loaded = yes }
+			custom_description = {
+				text = "GAME_OVER_CANNOT_PLAY_GOLDFUROR_DURING_NPK"
+				NAND = {
+					this = character:starter_plc_10
+					game_start_date = 8258.12.21
+					NOT = { has_game_rule = agot_story_sandbox }
+					agot_has_any_shattered_rule_trigger = no
+				}
+			}
+		}
+
+		# Elder Kings 2, Workshop 2887120253 (common/scripted_rules/00_rules.txt)
+		custom_tooltip = {
+			text = "NOT_GAME_OVER_CANNOT_PLAY_ACADEMY"
+			NOT = { government_has_flag = government_is_academy }
+		}
+		custom_tooltip = {
+			text = "NOT_GAME_OVER_CANNOT_PLAY_LANDED_ORDER"
+			NOT = { government_has_flag = government_is_landed_order }
+		}
+		custom_tooltip = {
+			text = "NOT_GAME_OVER_CANNOT_PLAY_MINDLESS_CHARACTER"
+			NOT = { has_trait_with_flag = mindless_character }
+		}
+		custom_tooltip = {
+			text = "NOT_GAME_OVER_CANNOT_PLAY_SUMMONED_CHARACTER"
+			NOT = {
+				OR = {
+					has_character_flag = summoned_undead
+					has_character_flag = summoned_daedra
+				}
+			}
+		}
+
+		# LotR: Realms in Exile, Workshop 2291024373 (common/scripted_rules/00_rules.txt)
+		custom_tooltip = {
+			text = "GAME_OVER_CANNOT_PLAY_WASTELANDS"
+			NOT = { government_has_flag = government_is_wastelands }
+		}
+		custom_tooltip = {
+			text = "GAME_OVER_CANNOT_PLAY_VALINOR"
+			any_held_title = {
+				NOR = {
+					empire ?= title:e_valinor
+					this = title:k_alqualonde
+					this = title:k_tirion
+					this = title:k_valimar
+					this = title:e_valinor
 				}
 			}
 		}
