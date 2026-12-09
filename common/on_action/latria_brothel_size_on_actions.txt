@@ -1,0 +1,15 @@
+﻿# The first ruler pulse after updating repairs all houses in the save once.
+quarterly_playable_pulse = {
+	on_actions = { latria_brothel_update_size_titles }
+}
+
+latria_brothel_update_size_titles = {
+	trigger = { NOT = { has_global_variable = latria_brothel_size_titles_updated } }
+	effect = {
+		set_global_variable = { name = latria_brothel_size_titles_updated value = yes }
+		every_ruler = {
+			limit = { latria_brothel_uses_size_law = yes }
+			latria_brothel_apply_size_title_effect = yes
+		}
+	}
+}

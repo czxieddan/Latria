@@ -2,9 +2,8 @@
 # Only visible to rulers of the brothel government.
 #
 # Tiers are indexed from 0 and only climb one step at a time. Tiers 0-2 are
-# county-level houses. Tier 3 (huge) is duchy level and tier 4 (kingdom) is
-# the top rung: passing either recreates the house title one tier up
-# (see latria_brothel_apply_size_title_effect).
+# county-level houses. Passing tier 3 grants a duchy and tier 4 a kingdom.
+# The original county house holds the domicile at every rank.
 @latria_brothel_size_medium_prestige_cost = 300
 @latria_brothel_size_large_prestige_cost = 600
 @latria_brothel_size_huge_prestige_cost = 1000
@@ -141,8 +140,7 @@ latria_brothel_size_large = {
 	}
 }
 
-# Tier 4: duchy level. A house of this standing can hold other brothels
-# under it once the title mechanism lands.
+# Tier 4: duchy level.
 latria_brothel_size_huge = {
 	law_group_type = latria_brothel_size
 	index = 3
@@ -189,6 +187,9 @@ latria_brothel_size_huge = {
 			years = @latria_brothel_size_cooldown_years
 		}
 		remove_law_related_modifiers_effect = yes
+	}
+
+	on_after_pass = {
 		latria_brothel_apply_size_title_effect = yes
 	}
 
@@ -202,8 +203,7 @@ latria_brothel_size_huge = {
 	}
 }
 
-# Tier 5: kingdom level. Passing it recreates the house title at kingdom
-# tier (see on_pass), as tier 4 does for duchy.
+# Tier 5: kingdom level.
 latria_brothel_size_kingdom = {
 	law_group_type = latria_brothel_size
 	index = 4
@@ -250,6 +250,9 @@ latria_brothel_size_kingdom = {
 			years = @latria_brothel_size_cooldown_years
 		}
 		remove_law_related_modifiers_effect = yes
+	}
+
+	on_after_pass = {
 		latria_brothel_apply_size_title_effect = yes
 	}
 
