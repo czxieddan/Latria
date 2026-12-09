@@ -17,9 +17,7 @@ title_type_latria_brothel_house = {
 		ruler_uses_title_name = no
 		always_follows_primary_heir = yes
 		no_automatic_claims = yes
-		noble_family = yes
-		# Deliberately no destroy_if_invalid_heir: with only household heirs
-		# in play, an eligibility hiccup must never vaporize the house title
-		# from a living holder. Succession falls back to the normal order.
+		# The yearly maintenance destroys independent noble family titles.
+		noble_family = no
 	}
 }
