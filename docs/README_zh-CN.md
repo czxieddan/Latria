@@ -38,6 +38,6 @@ Latria 的未来由贡献者的创作与想象共同塑造。欢迎作者、译�
 
 ## 许可
 
-代码与脚本采用 **AHCL 1.2**。文案、本地化、图片、音频与视频采用 **CC BY-SA 4.0**。完整声明与条款见 [LICENSE](../LICENSE) 和 [licenses/](../licenses/)。
+代码与脚本采用 **AHCL 1.2**。文案、本地化、图片、音频与视频采用 **CC BY-NC-SA 4.0**。完整声明与条款见 [LICENSE](../LICENSE) 和 [licenses/](../licenses/)。
 
 **内容提示：** Latria 包含性内容、胁迫、暴力与宗教冲突等成人主题。

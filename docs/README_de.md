@@ -38,6 +38,6 @@ Besucht das [GitHub-Repository](https://github.com/czxieddan/Latria), um Ideen e
 
 ## Lizenz
 
-Code und Skripte stehen unter **AHCL 1.2**. Texte, Lokalisierung, Bilder, Audio und Video stehen unter **CC BY-SA 4.0**. Die vollständigen Hinweise und Bedingungen finden sich in [LICENSE](../LICENSE) und [licenses/](../licenses/).
+Code und Skripte stehen unter **AHCL 1.2**. Texte, Lokalisierung, Bilder, Audio und Video stehen unter **CC BY-NC-SA 4.0**. Die vollständigen Hinweise und Bedingungen finden sich in [LICENSE](../LICENSE) und [licenses/](../licenses/).
 
 **Inhaltshinweis:** Latria enthält Themen für Erwachsene, darunter sexuelle Inhalte, Zwang, Gewalt und religiöse Konflikte.

@@ -38,6 +38,6 @@ Visita el [repositorio de GitHub](https://github.com/czxieddan/Latria) para comp
 
 ## Licencia
 
-El código y los scripts se distribuyen bajo la licencia **AHCL 1.2**. Los textos, la localización, las imágenes, el audio y el vídeo se distribuyen bajo la licencia **CC BY-SA 4.0**. Los avisos y condiciones completos se encuentran en [LICENSE](../LICENSE) y [licenses/](../licenses/).
+El código y los scripts se distribuyen bajo la licencia **AHCL 1.2**. Los textos, la localización, las imágenes, el audio y el vídeo se distribuyen bajo la licencia **CC BY-NC-SA 4.0**. Los avisos y condiciones completos se encuentran en [LICENSE](../LICENSE) y [licenses/](../licenses/).
 
 **Nota sobre el contenido:** Latria incluye temas para adultos, como contenido sexual, coacción, violencia y conflictos religiosos.
