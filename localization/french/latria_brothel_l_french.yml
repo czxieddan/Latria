@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "Le $latria_brothel_government$ est une [government_form|E]. Son [ruler|E] tient un [domicile|E] et s’acquitte d’[obligations|E] envers un [merchant_patron|E] possessionné.\n\nLa maison tire ses revenus et son nom des [guests|E] ; plus elle grandit, plus sa clientèle s’élève. Au quotidien, elle est tenue par le [GetCourtPositionType('latria_brothel_keeper_court_position').GetName]."
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "Lupanar"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"

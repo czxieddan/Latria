@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "$latria_brothel_government$是一种[government_form|E]。其[ruler|E]持有一处[domicile|E]，并与一位已领地的[merchant_patron|E]维持[obligations|E]。\n\n妓院的进项与声名取自[guests|E]，规模越大，来往的客人越显贵。日常事务交由[GetCourtPositionType('latria_brothel_keeper_court_position').GetName]打理。"
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "妓院"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"

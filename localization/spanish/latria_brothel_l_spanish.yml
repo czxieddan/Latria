@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "La $latria_brothel_government$ es una [government_form|E]. Su [ruler|E] posee un [domicile|E] y mantiene [obligations|E] con un [merchant_patron|E] con tierras.\n\nLa casa saca su renta y su nombre de los [guests|E]; cuanto más crece, más encumbrada es su clientela. En el día a día la lleva el [GetCourtPositionType('latria_brothel_keeper_court_position').GetName]."
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "Burdel"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"

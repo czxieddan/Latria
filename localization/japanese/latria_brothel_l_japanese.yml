@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "$latria_brothel_government$は[government_form|E]のひとつである。その[ruler|E]は[domicile|E]を構え、土地を持つ[merchant_patron|E]に対して[obligations|E]を負う。\n\n宿の収入も名も[guests|E]から得るもので、規模が大きいほど訪れる客も格が上がる。日々の差配は[GetCourtPositionType('latria_brothel_keeper_court_position').GetName]が担う。"
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "娼館"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"

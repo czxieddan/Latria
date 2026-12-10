@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "«$latria_brothel_government$» — это [government_form|E]. Его [ruler|E] владеет [domicile|E] и несёт [obligations|E] перед наделённым землёй [merchant_patron|E].\n\nДом берёт доход и имя от [guests|E]: чем он больше, тем знатнее его гости. В повседневных делах им правит [GetCourtPositionType('latria_brothel_keeper_court_position').GetName]."
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "Бордель"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"

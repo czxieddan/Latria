@@ -11,6 +11,8 @@
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"
  game_concept_latria_brothel_government_desc: "$latria_brothel_government$은(는) 하나의 [government_form|E]입니다. 그 [ruler|E]는 [domicile|E]을 거느리고, 땅을 가진 [merchant_patron|E]에게 [obligations|E]를 지며 삽니다.\n\n집은 [guests|E]에게서 수입과 이름을 얻으며, 규모가 클수록 찾아오는 손님도 높아집니다. 일상은 [GetCourtPositionType('latria_brothel_keeper_court_position').GetName]이 맡습니다."
+ game_concept_latria_brothel_keeper: "$latria_brothel_keeper_court_position$"
+ game_concept_latria_brothel_keeper_desc: "$latria_brothel_keeper_court_position_desc$"
 
  latria_brothel_house_domicile_type: "창관"
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
