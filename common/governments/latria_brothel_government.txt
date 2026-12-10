@@ -3,6 +3,7 @@
 latria_brothel_government = {
 	government_rules = {
 		court_generate_spouses = no
+		council = no
 		create_cadet_branches = yes
 		rulers_should_have_dynasty = yes
 		landless_playable = yes
