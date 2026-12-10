@@ -97,7 +97,6 @@ latria_redeem_courtesan_interaction = {
 	send_option = {
 		flag = latria_redeem_use_hook
 		localization = latria_redeem_use_hook
-		icon = "gfx/interface/icons/character_interactions/hook_icon.dds"
 		is_valid = {
 			trigger_if = {
 				limit = { scope:recipient = { government_has_flag = latria_government_is_brothel } }
