@@ -150,7 +150,7 @@ latria_brothel_patron_licence = {
 			subject_opinion = 10
 
 			subject_modifier = {
-				monthly_gold = 0.5
+				monthly_income = 0.5
 				monthly_piety = -0.25
 			}
 			liege_modifier = {
