@@ -1,0 +1,22 @@
+﻿# Buying a worker out of a brothel: trade-track progress checks.
+# Has the character climbed at least this far along either trade track?
+latria_redemption_target_reached = {
+	OR = {
+		AND = {
+			has_trait = latria_courtesan
+			has_trait_xp = {
+				trait = latria_courtesan
+				track = latria_courtesan
+				value >= $TIER$
+			}
+		}
+		AND = {
+			has_trait = latria_performer
+			has_trait_xp = {
+				trait = latria_performer
+				track = latria_performer
+				value >= $TIER$
+			}
+		}
+	}
+}

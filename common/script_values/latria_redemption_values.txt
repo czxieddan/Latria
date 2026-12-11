@@ -16,28 +16,6 @@ latria_redemption_offer = {
 	}
 }
 
-# Has the target climbed at least this far along either trade track?
-latria_redemption_target_reached = {
-	OR = {
-		AND = {
-			has_trait = latria_courtesan
-			has_trait_xp = {
-				trait = latria_courtesan
-				track = latria_courtesan
-				value >= $TIER$
-			}
-		}
-		AND = {
-			has_trait = latria_performer
-			has_trait_xp = {
-				trait = latria_performer
-				track = latria_performer
-				value >= $TIER$
-			}
-		}
-	}
-}
-
 # What the purse adds to the answer.
 latria_redemption_offer_bonus = {
 	if = {
