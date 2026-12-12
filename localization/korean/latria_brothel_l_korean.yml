@@ -49,6 +49,8 @@
  latria_brothel_size_confirmation_button_text: "창관 확장"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
  has_latria_brothel_size_cooldown: "최근 창관 규모를 바꾸셨습니다\n  @alert_icon!#alert_trial [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )] 후에 다시 바꿀 수 있습니다#!"
+ NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
+ not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
  latria_brothel_building_main_01: "현관"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"

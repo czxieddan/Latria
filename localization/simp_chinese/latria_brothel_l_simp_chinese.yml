@@ -49,6 +49,8 @@
  latria_brothel_size_confirmation_button_text: "扩建妓院"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
  has_latria_brothel_size_cooldown: "你近期改过妓院规模\n  @alert_icon!#alert_trial [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]以后才能再改#!"
+ NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
+ not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
  latria_brothel_building_main_01: "门厅"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"

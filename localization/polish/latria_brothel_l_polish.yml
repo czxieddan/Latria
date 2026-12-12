@@ -49,6 +49,8 @@
  latria_brothel_size_confirmation_button_text: "Rozbuduj dom publiczny"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
  has_latria_brothel_size_cooldown: "Niedawno zmieniono wielkość domu publicznego\n  @alert_icon!#alert_trial Ponowna zmiana będzie możliwa za [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]#!"
+ NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
+ not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
  latria_brothel_building_main_01: "Sień"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"

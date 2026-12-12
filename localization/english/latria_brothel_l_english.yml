@@ -49,6 +49,8 @@
  latria_brothel_size_confirmation_button_text: "Expand the Brothel"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
  has_latria_brothel_size_cooldown: "You have changed the size of the brothel recently\n  @alert_icon!#alert_trial It cannot be changed again for [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]#!"
+ NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
+ not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
  latria_brothel_building_main_01: "Entry Hall"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"
