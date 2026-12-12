@@ -30,4 +30,4 @@ Latria wciąż się rozwija, kierując się długofalową wizją średniowieczne
 
 Zapraszamy autorów, tłumaczy, artystów, twórców skryptów i graczy do wspólnego kształtowania przyszłości projektu. Dziel się pomysłami, zgłaszaj problemy lub wnoś swój wkład w [url=https://github.com/czxieddan/Latria]repozytorium GitHub[/url].
 
-[b]Uwaga dotycząca treści:[/b] Ten mod zawiera motywy dla dorosłych, w tym treści seksualne, przymus, przemoc i konflikty religijne.
+[b]Uwaga dotycząca treści:[/b] Ten mod zawiera teksty z lekkimi podtekstami seksualnymi, przymusowe lub wiążące się z przemocą interakcje seksualne między dorosłymi oraz obrazy przedstawiające nagie ludzkie ciała; zasoby graficzne zawierają obrazy wygenerowane przez AI, poddane manualnej postprodukcji, a teksty i kod zawierają treści wygenerowane przez AI.

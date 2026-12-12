@@ -40,4 +40,4 @@ Rendez-vous sur le [dépôt GitHub](https://github.com/czxieddan/Latria) pour pa
 
 Le code et les scripts sont sous licence **AHCL 1.2**. Les textes, la localisation, les images, les contenus audio et vidéo sont sous licence **CC BY-NC-SA 4.0**. Les mentions et les conditions complètes figurent dans [LICENSE](../LICENSE) et [licenses/](../licenses/).
 
-**Note sur le contenu :** Latria comporte des thèmes pour adultes, dont des contenus sexuels, de la coercition, de la violence et des conflits religieux.
+**Note sur le contenu :** Latria contient des textes à connotation sexuelle légère, des interactions sexuelles entre adultes avec coercition ou violence et des peintures représentant des corps humains nus ; les ressources graphiques comprennent des images générées par IA retravaillées manuellement, et les textes et le code comprennent du contenu généré par IA.

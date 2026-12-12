@@ -30,4 +30,4 @@ Latria sigue creciendo en torno a una visión a largo plazo de un mundo medieval
 
 Escritores, traductores, artistas, creadores de scripts y jugadores están invitados a dar forma a lo que vendrá. Comparte ideas, informa de problemas o contribuye en el [url=https://github.com/czxieddan/Latria]repositorio de GitHub[/url].
 
-[b]Nota sobre el contenido:[/b] Este mod incluye temas para adultos, como contenido sexual, coacción, violencia y conflictos religiosos.
+[b]Nota sobre el contenido:[/b] Este mod incluye textos con leves insinuaciones sexuales, interacciones sexuales entre adultos con coerción o violencia y pinturas que representan cuerpos humanos desnudos; los recursos gráficos incluyen imágenes generadas por IA con posprocesado manual, y los textos y el código incluyen contenido generado por IA.
