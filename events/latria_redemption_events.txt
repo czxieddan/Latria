@@ -20,7 +20,10 @@ latria_redemption.0100 = {
 	option = {
 		name = latria_redemption.0100.a
 		latria_redemption_complete_effect = yes
-		ai_chance = { base = latria_redemption_keeper_acceptance }
+		ai_chance = {
+			base = 0
+			modifier = { add = latria_redemption_keeper_acceptance }
+		}
 	}
 
 	# Keep the worker; the payer is turned away.
