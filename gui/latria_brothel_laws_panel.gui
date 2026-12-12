@@ -1,5 +1,6 @@
 # Independent overlay: no vanilla widgets or law button types are replaced.
 # The opaque underlay hides the original rows; the skin matches realm windows.
+# Button artwork types are defined in gui/latria_brothel_law_buttons.gui.
 template latria_brothel_panel_background {
 	background = {
 		texture = "gfx/interface/colors/white.dds"
@@ -22,58 +23,6 @@ template latria_brothel_panel_background {
 }
 
 types LatriaBrothelLawsTop {
-	type latria_brothel_size_law_button = icon_button_decorative {
-		datacontext = "[GuiLaw.GetLaw]"
-		size = { 78 80 }
-		alwaystransparent = "[GuiLaw.IsEnacted]"
-		down = "[GuiLaw.IsEnacted]"
-		onclick = "[GuiLaw.Enact]"
-		enabled = "[And( Or( GuiLaw.CanEnact, GuiLaw.IsEnacted ), GetPlayer.IsPlayer )]"
-		tooltipwidget = { pass_law_tooltip = {} }
-		using = tooltip_sw
-		tooltip_offset = { 40 0 }
-
-		icon_button_decorative = {
-			block "latria_brothel_law_decoration_size" { size = { 72 72 } }
-			parentanchor = center
-			alwaystransparent = yes
-		}
-
-		text_single = {
-			parentanchor = center
-			position = { 0 -2 }
-			text = "MY_REALM_WINDOW_LAW_LEVEL"
-			using = Font_Size_Big
-			default_format = "#high"
-			align = center|nobaseline
-			alwaystransparent = yes
-		}
-	}
-
-	type latria_brothel_size_law_cell = widget {
-		size = { 100 130 }
-		datacontext = "[GuiLaw.GetLaw]"
-		alwaystransparent = yes
-
-		latria_brothel_size_law_button = {
-			parentanchor = hcenter
-			widgetanchor = hcenter
-			position = { 0 4 }
-			size = { 90 90 }
-			blockoverride "latria_brothel_law_decoration_size" { size = { 84 84 } }
-		}
-
-		text_single = {
-			parentanchor = hcenter
-			widgetanchor = hcenter
-			position = { 0 102 }
-			min_width = 94
-			max_width = 94
-			text = "[Law.GetNameNoTooltip]"
-			align = center|nobaseline
-			alwaystransparent = yes
-		}
-	}
 
 	type latria_brothel_size_effects = widget {
 		size = { 460 96 }

@@ -49,3 +49,11 @@ latria_former_courtesan gfx/interface/icons/traits/latria_former_courtesan.dds f
 latria_former_performer gfx/interface/icons/traits/latria_former_performer.dds former minstrel trait icon
 latria_night_with_courtesan gfx/interface/icons/character_interactions/latria_night_with_courtesan.dds paid night interaction and event icon
 latria_redeem_courtesan gfx/interface/icons/character_interactions/latria_redeem_courtesan.dds redemption interaction and event icon
+latria_brothel_size_small gfx/interface/icons/laws/latria_brothel_size_small.dds brothel size level 1 law icon
+latria_brothel_size_medium gfx/interface/icons/laws/latria_brothel_size_medium.dds brothel size level 2 law icon
+latria_brothel_size_large gfx/interface/icons/laws/latria_brothel_size_large.dds brothel size level 3 law icon
+latria_brothel_size_huge gfx/interface/icons/laws/latria_brothel_size_huge.dds brothel size level 4 law icon
+latria_brothel_size_kingdom gfx/interface/icons/laws/latria_brothel_size_kingdom.dds brothel size level 5 law icon
+latria_brothel_size_unavailable gfx/interface/buttons/latria_brothel_size_unavailable.dds unavailable brothel size law background atlas, five 300x300 frames
+latria_brothel_size_available gfx/interface/buttons/latria_brothel_size_available.dds available brothel size law background atlas, five 300x300 frames
+latria_brothel_size_enacted gfx/interface/buttons/latria_brothel_size_enacted.dds enacted brothel size law background atlas, five 300x300 frames

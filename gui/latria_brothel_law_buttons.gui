@@ -1,0 +1,95 @@
+# Render artwork outside the disabled click target, so enacted icons stay colored.
+template latria_brothel_size_law_background {
+	size = { 100% 100% }
+	framesize = { 300 300 }
+	frame = "[IntToFrameIndex( Law.GetIndexInLawGroup )]"
+	alwaystransparent = yes
+}
+
+types LatriaBrothelLawButtons {
+	type latria_brothel_size_law_button = widget {
+		datacontext = "[GuiLaw.GetLaw]"
+		size = { 78 80 }
+		alwaystransparent = no
+		filter_mouse = all
+		tooltipwidget = { pass_law_tooltip = {} }
+		using = tooltip_sw
+		tooltip_offset = { 40 0 }
+
+		icon = {
+			using = latria_brothel_size_law_background
+			visible = "[GuiLaw.IsEnacted]"
+			texture = "gfx/interface/buttons/latria_brothel_size_enacted.dds"
+		}
+		icon = {
+			using = latria_brothel_size_law_background
+			visible = "[And( Not( GuiLaw.IsEnacted ), GuiLaw.CanEnact )]"
+			texture = "gfx/interface/buttons/latria_brothel_size_available.dds"
+		}
+		icon = {
+			using = latria_brothel_size_law_background
+			visible = "[And( Not( GuiLaw.IsEnacted ), Not( GuiLaw.CanEnact ) )]"
+			texture = "gfx/interface/buttons/latria_brothel_size_unavailable.dds"
+		}
+
+		icon = {
+			block "latria_brothel_law_icon_size" { size = { 72 72 } }
+			parentanchor = center
+			texture = "[Law.GetIcon]"
+			enabled = "[Or( GuiLaw.IsEnacted, GuiLaw.CanEnact )]"
+			alwaystransparent = yes
+		}
+
+		# The silhouette overlay brightens the background and icon together.
+		icon = {
+			name = "latria_brothel_law_hover"
+			using = latria_brothel_size_law_background
+			texture = "[Select_CString( GuiLaw.IsEnacted, 'gfx/interface/buttons/latria_brothel_size_enacted.dds', Select_CString( GuiLaw.CanEnact, 'gfx/interface/buttons/latria_brothel_size_available.dds', 'gfx/interface/buttons/latria_brothel_size_unavailable.dds' ) )]"
+			modify_texture = { texture = "gfx/interface/colors/white.dds" blend_mode = add }
+			alpha = 0
+			state = { name = latria_brothel_law_hover_in duration = 0.08 alpha = 0.1 }
+			state = { name = latria_brothel_law_hover_out duration = 0.08 alpha = 0 }
+		}
+
+		button = {
+			size = { 100% 100% }
+			texture = "gfx/interface/colors/alpha_black.dds"
+			effectname = "NoHighlight"
+			filter_mouse = all
+			enabled = "[And3( GetPlayer.IsPlayer, GuiLaw.CanEnact, Not( GuiLaw.IsEnacted ) )]"
+			onclick = "[GuiLaw.Enact]"
+		}
+		# Hierarchy events also fire when the pointer is over the child click target.
+		state = {
+			name = _mouse_hierarchy_enter
+			on_start = "[PdxGuiWidget.FindChild( 'latria_brothel_law_hover' ).TriggerAnimation( 'latria_brothel_law_hover_in' )]"
+		}
+		state = {
+			name = _mouse_hierarchy_leave
+			on_start = "[PdxGuiWidget.FindChild( 'latria_brothel_law_hover' ).TriggerAnimation( 'latria_brothel_law_hover_out' )]"
+		}
+	}
+
+	type latria_brothel_size_law_cell = widget {
+		size = { 100 130 }
+		datacontext = "[GuiLaw.GetLaw]"
+		alwaystransparent = yes
+		latria_brothel_size_law_button = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 4 }
+			size = { 90 90 }
+			blockoverride "latria_brothel_law_icon_size" { size = { 84 84 } }
+		}
+		text_single = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 102 }
+			min_width = 94
+			max_width = 94
+			text = "[Law.GetNameNoTooltip]"
+			align = center|nobaseline
+			alwaystransparent = yes
+		}
+	}
+}
