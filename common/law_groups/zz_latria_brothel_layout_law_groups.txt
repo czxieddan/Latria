@@ -1,0 +1,21 @@
+﻿# These player-only rows reserve space under the independent laws panel.
+# Load after the actual size group so the succession cards stay below them.
+latria_brothel_layout_spacer_1 = {
+	required_government_flag = { latria_government_is_brothel }
+	default = latria_brothel_layout_spacer_1_law
+	flag = realm_law
+	flag = realm_law_no_number
+	flag = latria_brothel_layout_spacer
+	can_have_group = { is_ai = no }
+	can_change_law_group = { always = no }
+}
+
+latria_brothel_layout_spacer_2 = {
+	required_government_flag = { latria_government_is_brothel }
+	default = latria_brothel_layout_spacer_2_law
+	flag = realm_law
+	flag = realm_law_no_number
+	flag = latria_brothel_layout_spacer
+	can_have_group = { is_ai = no }
+	can_change_law_group = { always = no }
+}

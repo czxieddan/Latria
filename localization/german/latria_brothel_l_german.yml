@@ -52,6 +52,13 @@
  NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
  not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
+ latria_brothel_layout_spacer_1: "I"
+ latria_brothel_layout_spacer_1_law: "I"
+ latria_brothel_layout_spacer_1_law_effects: "$latria_brothel_size_small_effects$"
+ latria_brothel_layout_spacer_2: "II"
+ latria_brothel_layout_spacer_2_law: "II"
+ latria_brothel_layout_spacer_2_law_effects: "$latria_brothel_size_small_effects$"
+
  latria_brothel_building_main_01: "Eingangshalle"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"
  latria_brothel_building_main_02: "Großer Saal"

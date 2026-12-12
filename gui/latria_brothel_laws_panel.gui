@@ -1,0 +1,237 @@
+# Independent overlay: no vanilla widgets or law button types are replaced.
+# The opaque underlay hides the original rows; the skin matches realm windows.
+template latria_brothel_panel_background {
+	background = {
+		texture = "gfx/interface/colors/white.dds"
+		color = { 0.14 0.15 0.17 1 }
+		alpha = 1
+	}
+
+	icon = {
+		size = { 100% 100% }
+		texture = "gfx/interface/skinned/tile_window_background_no_edge.dds"
+		spriteType = Corneredtiled
+		spriteborder = { 18 0 }
+		texture_density = 2
+		alwaystransparent = yes
+		modify_texture = {
+			texture = "gfx/interface/component_overlay/overlay_effect.dds"
+			blend_mode = overlay
+		}
+	}
+}
+
+types LatriaBrothelLawsTop {
+	type latria_brothel_size_law_button = icon_button_decorative {
+		datacontext = "[GuiLaw.GetLaw]"
+		size = { 78 80 }
+		alwaystransparent = "[GuiLaw.IsEnacted]"
+		down = "[GuiLaw.IsEnacted]"
+		onclick = "[GuiLaw.Enact]"
+		enabled = "[And( Or( GuiLaw.CanEnact, GuiLaw.IsEnacted ), GetPlayer.IsPlayer )]"
+		tooltipwidget = { pass_law_tooltip = {} }
+		using = tooltip_sw
+		tooltip_offset = { 40 0 }
+
+		icon_button_decorative = {
+			block "latria_brothel_law_decoration_size" { size = { 72 72 } }
+			parentanchor = center
+			alwaystransparent = yes
+		}
+
+		text_single = {
+			parentanchor = center
+			position = { 0 -2 }
+			text = "MY_REALM_WINDOW_LAW_LEVEL"
+			using = Font_Size_Big
+			default_format = "#high"
+			align = center|nobaseline
+			alwaystransparent = yes
+		}
+	}
+
+	type latria_brothel_size_law_cell = widget {
+		size = { 100 130 }
+		datacontext = "[GuiLaw.GetLaw]"
+		alwaystransparent = yes
+
+		latria_brothel_size_law_button = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 4 }
+			size = { 90 90 }
+			blockoverride "latria_brothel_law_decoration_size" { size = { 84 84 } }
+		}
+
+		text_single = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 102 }
+			min_width = 94
+			max_width = 94
+			text = "[Law.GetNameNoTooltip]"
+			align = center|nobaseline
+			alwaystransparent = yes
+		}
+	}
+
+	type latria_brothel_size_effects = widget {
+		size = { 460 96 }
+		datacontext = "[GuiLawGroup.GetCurrentLevel.GetLaw]"
+		alwaystransparent = yes
+		background = { using = Background_Area }
+		text_multi = {
+			position = { 16 10 }
+			size = { 428 76 }
+			text = "[Law.GetEffectDescription]"
+			alwaystransparent = yes
+		}
+	}
+
+	type latria_brothel_size_panel = widget {
+		# 80 + two 113px vanilla rows + 28px for the title now inside the panel.
+		size = { 500 334 }
+		datacontext = "[GuiLawGroup.GetLawGroup]"
+		alwaystransparent = no
+		filter_mouse = all
+		using = latria_brothel_panel_background
+
+		text_label_center = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 10 }
+			min_width = 460
+			max_width = 460
+			using = Font_Size_Medium
+			datacontext = "[GuiLawGroup.GetCurrentLevel.GetLaw]"
+			text = "MY_REALM_WINDOW_LAW_NAME_AND_LEVEL"
+			alwaystransparent = yes
+		}
+
+		fixedgridbox = {
+			name = "latria_brothel_size_items"
+			parentanchor = top|hcenter
+			widgetanchor = top|hcenter
+			position = { 0 65 }
+			addcolumn = 100
+			addrow = 130
+			setitemsizefromcell = yes
+			datamodel_wrap = 5
+			flipdirection = yes
+			layoutanchor = bottomleft
+			datamodel = "[GuiLawGroup.GetLaws]"
+			item = { latria_brothel_size_law_cell = {} }
+		}
+
+		icon = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 202 }
+			size = { 460 2 }
+			texture = "gfx/interface/component_tiles/tile_divider_01.dds"
+			spriteType = Corneredtiled
+			spriteborder = { 0 0 }
+			alwaystransparent = yes
+		}
+
+		latria_brothel_size_effects = {
+			parentanchor = hcenter
+			widgetanchor = hcenter
+			position = { 0 216 }
+		}
+	}
+
+	type latria_brothel_size_panel_compact = widget {
+		# Keep the old footprint until both layout rows actually exist in the GUI.
+		size = { 390 80 }
+		datacontext = "[GuiLawGroup.GetLawGroup]"
+		alwaystransparent = no
+		filter_mouse = all
+		using = latria_brothel_panel_background
+		fixedgridbox = {
+			parentanchor = top|left
+			addcolumn = 78
+			addrow = 80
+			setitemsizefromcell = yes
+			datamodel_wrap = 5
+			flipdirection = yes
+			layoutanchor = bottomleft
+			datamodel = "[GuiLawGroup.GetLaws]"
+			item = { latria_brothel_size_law_button = {} }
+		}
+	}
+}
+
+widget = {
+	name = "latria_brothel_laws_panel_root"
+	datacontext = "[AccessMyRealmWindow]"
+	datacontext = "[GetPlayer]"
+	size = { 100% 100% }
+	# Realm windows are layer 3; HUD is 4; domicile and other floating windows are 6+.
+	layer = hud_layer
+	alwaystransparent = yes
+	allow_outside = yes
+	visible_at_creation = no
+	alpha = 0
+	using = Window_Position_MainTab_Hide
+	visible = "[And3( And( GetPlayer.IsValid, GetPlayer.IsPlayer ), And( Not( IsPauseMenuShown ), IsDefaultGUIMode ), IsGameViewOpen( 'my_realm' ) )]"
+
+	# Animate with the realm window, not whenever its laws tab changes.
+	state = {
+		name = _show
+		using = Animation_FadeIn_Quick
+		using = Window_Position_MainTab
+	}
+	state = {
+		name = _hide
+		using = Animation_FadeOut_Quick
+		using = Window_Position_MainTab_Hide
+	}
+
+	# Count only rows the vanilla realm window would actually display.
+	flowcontainer = {
+		name = "latria_brothel_layout_spacers"
+		alwaystransparent = yes
+		ignoreinvisible = yes
+		datamodel = "[MyRealmWindow.GetRealmLaws]"
+		item = {
+			widget = {
+				size = { 0 0 }
+				alwaystransparent = yes
+				visible = "[And( GuiLawGroup.GetLawGroup.HasFlag( 'latria_brothel_layout_spacer' ), GuiLawGroup.IsAvailable )]"
+			}
+		}
+	}
+
+	flowcontainer = {
+		parentanchor = top|right
+		widgetanchor = top|right
+		position = { -83 280 }
+		alwaystransparent = yes
+		ignoreinvisible = yes
+		wrap_count = 1
+		visible = "[And( GetVariableSystem.HasValue( 'bookmark', 'laws' ), EqualTo_int32( PdxGuiWidget.AccessParent.FindChild( 'latria_brothel_layout_spacers' ).CountVisibleChildren, '(int32)2' ) )]"
+		datamodel = "[MyRealmWindow.GetRealmLaws]"
+		item = {
+			latria_brothel_size_panel = {
+				visible = "[And( GuiLawGroup.GetLawGroup.HasFlag( 'latria_brothel_size' ), GuiLawGroup.IsAvailable )]"
+			}
+		}
+	}
+
+	flowcontainer = {
+		parentanchor = top|right
+		widgetanchor = top|right
+		position = { -138 308 }
+		alwaystransparent = yes
+		ignoreinvisible = yes
+		wrap_count = 1
+		visible = "[And( GetVariableSystem.HasValue( 'bookmark', 'laws' ), Not( EqualTo_int32( PdxGuiWidget.AccessParent.FindChild( 'latria_brothel_layout_spacers' ).CountVisibleChildren, '(int32)2' ) ) )]"
+		datamodel = "[MyRealmWindow.GetRealmLaws]"
+		item = {
+			latria_brothel_size_panel_compact = {
+				visible = "[And( GuiLawGroup.GetLawGroup.HasFlag( 'latria_brothel_size' ), GuiLawGroup.IsAvailable )]"
+			}
+		}
+	}
+}

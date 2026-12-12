@@ -1,0 +1,26 @@
+﻿# Layout-only defaults: no effects, costs, enactment or AI choice.
+latria_brothel_layout_spacer_1_law = {
+	law_group_type = latria_brothel_layout_spacer_1
+	index = 0
+	can_pass = { always = no }
+	can_keep = {
+		government_has_flag = latria_government_is_brothel
+		is_ai = no
+	}
+	modifier = {}
+	requires_approve = { always = no }
+	ai_will_do = { value = 0 }
+}
+
+latria_brothel_layout_spacer_2_law = {
+	law_group_type = latria_brothel_layout_spacer_2
+	index = 0
+	can_pass = { always = no }
+	can_keep = {
+		government_has_flag = latria_government_is_brothel
+		is_ai = no
+	}
+	modifier = {}
+	requires_approve = { always = no }
+	ai_will_do = { value = 0 }
+}
