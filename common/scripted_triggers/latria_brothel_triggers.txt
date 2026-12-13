@@ -24,6 +24,39 @@ latria_brothel_is_kingdom = {
 	has_realm_law = latria_brothel_size_kingdom
 }
 
+# Default laws may still count as present; reject this tier and every higher tier.
+latria_brothel_can_expand_to_medium = {
+	has_realm_law = latria_brothel_size_small
+	NOR = {
+		has_realm_law = latria_brothel_size_medium
+		has_realm_law = latria_brothel_size_large
+		has_realm_law = latria_brothel_size_huge
+		has_realm_law = latria_brothel_size_kingdom
+	}
+}
+
+latria_brothel_can_expand_to_large = {
+	has_realm_law = latria_brothel_size_medium
+	NOR = {
+		has_realm_law = latria_brothel_size_large
+		has_realm_law = latria_brothel_size_huge
+		has_realm_law = latria_brothel_size_kingdom
+	}
+}
+
+latria_brothel_can_expand_to_huge = {
+	has_realm_law = latria_brothel_size_large
+	NOR = {
+		has_realm_law = latria_brothel_size_huge
+		has_realm_law = latria_brothel_size_kingdom
+	}
+}
+
+latria_brothel_can_expand_to_kingdom = {
+	has_realm_law = latria_brothel_size_huge
+	NOT = { has_realm_law = latria_brothel_size_kingdom }
+}
+
 # Is this character part of a brothel house, as owner or retainer?
 latria_is_brothel_folk = {
 	OR = {

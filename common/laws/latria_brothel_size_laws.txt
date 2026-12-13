@@ -18,6 +18,9 @@ latria_brothel_size_small = {
 	confirmation_title = latria_brothel_size_confirmation_title
 	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
+	# The default tier is assigned by the law group, never selected as a downgrade.
+	can_pass = { always = no }
+
 	can_keep = { government_has_flag = latria_government_is_brothel }
 
 	modifier = {
@@ -35,7 +38,7 @@ latria_brothel_size_medium = {
 	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
-		has_realm_law = latria_brothel_size_small
+		latria_brothel_can_expand_to_medium = yes
 		custom_description = {
 			subject = root
 			text = has_latria_brothel_size_cooldown
@@ -92,7 +95,7 @@ latria_brothel_size_large = {
 	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
-		has_realm_law = latria_brothel_size_medium
+		latria_brothel_can_expand_to_large = yes
 		custom_description = {
 			subject = root
 			text = has_latria_brothel_size_cooldown
@@ -150,7 +153,7 @@ latria_brothel_size_huge = {
 	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
-		has_realm_law = latria_brothel_size_large
+		latria_brothel_can_expand_to_huge = yes
 		custom_description = {
 			subject = root
 			text = has_latria_brothel_size_cooldown
@@ -213,7 +216,7 @@ latria_brothel_size_kingdom = {
 	confirmation_button_text = latria_brothel_size_confirmation_button_text
 
 	can_pass = {
-		has_realm_law = latria_brothel_size_huge
+		latria_brothel_can_expand_to_kingdom = yes
 		custom_description = {
 			subject = root
 			text = has_latria_brothel_size_cooldown
