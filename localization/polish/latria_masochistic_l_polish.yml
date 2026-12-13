@@ -1,0 +1,4 @@
+﻿l_polish:
+ trait_latria_masochistic: "Postać masochistyczna"
+ trait_latria_masochistic_desc: "Niewiele rzeczy przynosi tej postaci tyle radości, co jej własne cierpienie."
+ trait_latria_masochistic_character_desc: "Niewiele jest rzeczy, z których [ROOT.GetCharacter.GetFirstNameNoTooltip] czerpie tyle radości, co z własnego cierpienia."

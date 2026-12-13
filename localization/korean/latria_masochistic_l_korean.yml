@@ -1,0 +1,4 @@
+﻿l_korean:
+ trait_latria_masochistic: "피학적인"
+ trait_latria_masochistic_desc: "자신의 고통만큼 해당 인물을 기쁘게 하는 일은 없습니다."
+ trait_latria_masochistic_character_desc: "자신의 고통만큼 [ROOT.GetCharacter.GetFirstNameNoTooltip](을)를 기쁘게 하는 일은 없습니다."

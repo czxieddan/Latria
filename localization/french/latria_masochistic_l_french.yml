@@ -1,0 +1,4 @@
+﻿l_french:
+ trait_latria_masochistic: "Masochiste"
+ trait_latria_masochistic_desc: "Peu de choses apportent à ce personnage autant de joie que sa propre souffrance."
+ trait_latria_masochistic_character_desc: "Peu de choses apportent à [ROOT.GetCharacter.GetFirstNameNoTooltip] autant de joie que sa propre souffrance."

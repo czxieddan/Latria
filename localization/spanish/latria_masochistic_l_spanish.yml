@@ -1,0 +1,4 @@
+﻿l_spanish:
+ trait_latria_masochistic: "Masoquista"
+ trait_latria_masochistic_desc: "Pocas cosas causan más alegría a este personaje que su propio sufrimiento."
+ trait_latria_masochistic_character_desc: "Pocas cosas causan más alegría a [ROOT.GetCharacter.GetFirstNameNoTooltip] que su propio sufrimiento."

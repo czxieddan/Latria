@@ -1,0 +1,4 @@
+﻿l_russian:
+ trait_latria_masochistic: "Мазохизм"
+ trait_latria_masochistic_desc: "Мало что радует этого персонажа так, как собственные страдания."
+ trait_latria_masochistic_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] мало чему радуется так, как собственным страданиям."

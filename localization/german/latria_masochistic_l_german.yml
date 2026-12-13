@@ -1,0 +1,4 @@
+﻿l_german:
+ trait_latria_masochistic: "Masochistisch"
+ trait_latria_masochistic_desc: "Nur wenige Dinge bringen diesem Charakter so viel Freude wie das eigene Leid."
+ trait_latria_masochistic_character_desc: "Nur wenige Dinge bringen [ROOT.GetCharacter.GetFirstNameNoTooltip] so viel Freude wie das eigene Leid."

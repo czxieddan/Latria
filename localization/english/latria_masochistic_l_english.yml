@@ -1,0 +1,4 @@
+﻿l_english:
+ trait_latria_masochistic: "Masochistic"
+ trait_latria_masochistic_desc: "Few things bring this character as much joy as their own suffering."
+ trait_latria_masochistic_character_desc: "Few things bring [ROOT.GetCharacter.GetFirstNameNoTooltip] as much joy as [ROOT.GetCharacter.GetHerHis] own suffering."

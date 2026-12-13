@@ -1,0 +1,4 @@
+﻿l_japanese:
+ trait_latria_masochistic: "被虐的"
+ trait_latria_masochistic_desc: "自分の苦しみほど、この人物に喜びをもたらすものはない。"
+ trait_latria_masochistic_character_desc: "自分の苦しみほど[ROOT.GetCharacter.GetFirstNameNoTooltip]に喜びをもたらすものはない。"
