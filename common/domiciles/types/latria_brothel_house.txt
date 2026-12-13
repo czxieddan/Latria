@@ -2,9 +2,6 @@
 	# Latria: placeholder art is vanilla merchant company art; replace when brothel art lands.
 	# Only a brothel house holder gets this domicile type.
 	allowed_for_character = { government_has_flag = latria_government_is_brothel }
-	initial_buildings = {
-		latria_brothel_building_main_01
-	}
 
 	rename_window = house
 
