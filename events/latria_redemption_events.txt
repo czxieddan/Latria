@@ -31,7 +31,7 @@ latria_redemption.0100 = {
 		name = latria_redemption.0100.b
 		scope:latria_redeem_actor = {
 			send_interface_toast = {
-				type = event_toast_effect_negative
+				type = event_toast_effect_bad
 				title = latria_redemption.0100.refuse_toast
 				left_icon = scope:latria_redeem_target
 			}

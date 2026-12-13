@@ -130,7 +130,7 @@ latria_redemption_complete_effect = {
 	}
 	scope:latria_redeem_actor = {
 		send_interface_toast = {
-			type = event_toast_effect_positive
+			type = event_toast_effect_good
 			title = latria_redemption.0100.accept_toast
 			left_icon = scope:latria_redeem_target
 		}
