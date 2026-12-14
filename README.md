@@ -2,7 +2,7 @@
 
 **Flesh. Faith. Dominion.**
 
-**English** | [简体中文](docs/README_zh-CN.md) | [Français](docs/README_fr.md) | [Deutsch](docs/README_de.md) | [Español](docs/README_es.md) | [Русский](docs/README_ru.md) | [한국어](docs/README_ko.md) | [日本語](docs/README_ja.md) | [Polski](docs/README_pl.md)
+**English** | [简体中文](docs/README_zh-CN.md) | [繁體中文](docs/README_zh-TW.md) | [日本語](docs/README_ja.md) | [한국어](docs/README_ko.md) | [ภาษาไทย](docs/README_th.md) | [Bahasa Indonesia](docs/README_id.md) | [Bahasa Melayu](docs/README_ms.md) | [Български](docs/README_bg.md) | [Čeština](docs/README_cs.md) | [Dansk](docs/README_da.md) | [Deutsch](docs/README_de.md) | [Español (España)](docs/README_es-ES.md) | [Español (Latinoamérica)](docs/README_es-419.md) | [Ελληνικά](docs/README_el.md) | [Français](docs/README_fr.md) | [Italiano](docs/README_it.md) | [Magyar](docs/README_hu.md) | [Nederlands](docs/README_nl.md) | [Norsk](docs/README_no.md) | [Polski](docs/README_pl.md) | [Português (Portugal)](docs/README_pt-PT.md) | [Português (Brasil)](docs/README_pt-BR.md) | [Română](docs/README_ro.md) | [Русский](docs/README_ru.md) | [Suomi](docs/README_fi.md) | [Svenska](docs/README_sv.md) | [Türkçe](docs/README_tr.md) | [Tiếng Việt](docs/README_vi.md) | [Українська](docs/README_uk.md)
 
 Empires rise beneath sacred banners. Dynasties endure through blood and marriage. Yet a secret behind a chamber door can threaten what generations have built.
 

@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Không vương miện nào ra lệnh cho dục vọng. Không ngai vàng nào trốn khỏi phán xét.[/i]
+
+Gia tộc của bạn có một tên cần bảo vệ, những người thừa kế cần bảo đảm, và kẻ thù chờ đợi khoảnh khắc yếu đuối. Tuy nhiên, quân chủ dưới vương miện có những khát khao mà bổn phận không thể bắt im lặng.
+
+Lời tâm tình của một người tình có thể trở thành lời cáo buộc tại triều đình. Một lời thề bị phá vỡ có thể đặt quyền lực thiêng liêng vào câu hỏi. Điều bắt đầu sau cánh cửa đóng kín có thể kết thúc với quân đội dưới chân tường.
+
+[b]Latria[/b] là một bản mở rộng tình dục và lãng mạn cho [b]Crusader Kings III[/b], mang dục vọng, sự tận hiến và thống trị vào câu chuyện của triều đại bạn. Giữa khoái lạc của xác thịt và những đòi hỏi của linh hồn, một quân chủ có thể tìm thấy an ủi, cứu rỗi hoặc diệt vong.
+
+[h2]Trái tim dưới vương miện[/h2]
+
+Hôn nhân phục vụ gia tộc của bạn. Tình yêu có thể đòi hỏi bạn điều khác. Vợ chồng, người tình, lòng trung thành và phản bội trao cho đời sống riêng tư một vị trí bên cạnh tham vọng của một triều đại. Những người gần gũi nhất với bạn có thể trở thành nơi nương tựa, điểm yếu của bạn, hoặc những người nhớ lại điều các nhà biên niên sử để không viết.
+
+[h2]Cái giá của khoái lạc[/h2]
+
+Địa vị của bạn không thể giúp bạn thoát khỏi những đòi hỏi của thể xác. Dục vọng không được đáp lại đè nặng tinh thần; buông thả có thể để lại vết thương của riêng nó. Sự thỏa mãn, tiết chế và kiệt sức khiến việc theo đuổi khoái lạc trở thành một phần đời sống của quân chủ, với những hậu quả không biến mất khi cánh cửa phòng ngủ mở ra.
+
+[h2]Trước các thần và hoàng tử[/h2]
+
+Lời thề ràng buộc người mộ đạo, và bê bối chạm đến cả những ghế quyền lực cao nhất. Lương tâm, phán xét tôn giáo và quyền cai trị có thể va chạm. Một đức tin đòi hỏi phục tùng có thể phải đối mặt với thất bại của chính các lãnh đạo của nó; một quân chủ bị cáo buộc tội lỗi có thể đáp lại bằng phục tùng hoặc thách thức.
+
+[h2]Từ bí mật đến chủ quyền[/h2]
+
+Sự thân mật có thể che chở một tham vọng hoặc phơi bày nó. Bí mật trở thành đòn bẩy, cáo buộc trở thành nguyên nhân, và những cuộc đấu tranh vì đức hạnh có thể lớn lên thành những cuộc đấu tranh vì vương miện. Trong Latria, khoảng cách giữa nhục nhã riêng tư và biến động của một vương quốc có thể ngắn hơn bất kỳ quân chủ nào mong đợi.
+
+[h2]Một biên niên sử vẫn đang tiếp diễn[/h2]
+
+Latria tiếp tục phát triển quanh một tầm nhìn dài hạn về một thế giới trung cổ, nơi dục vọng, đức tin và tham vọng triều đại định hình lẫn nhau. Những câu chuyện và góc nhìn mới sẽ đưa tầm nhìn đó đi xa hơn.
+
+Nhà văn, dịch giả, nghệ sĩ, người viết kịch bản và người chơi được chào đón giúp định hình điều sắp tới. Hãy chia sẻ ý tưởng, báo cáo vấn đề hoặc đóng góp tại [url=https://github.com/czxieddan/Latria]kho lưu trữ GitHub[/url].
+
+[b]Lưu ý nội dung:[/b] Bản mod này chứa văn bản có gợi ý tình dục nhẹ, các tương tác tình dục ép buộc hoặc bạo lực giữa người trưởng thành, và tranh mô tả sự khỏa thân của con người; tài sản nghệ thuật của nó bao gồm hình ảnh do AI tạo ra với hậu xử lý thủ công, và văn bản cùng mã của nó bao gồm nội dung do AI tạo ra.

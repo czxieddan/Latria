@@ -2,7 +2,7 @@
 
 **육욕, 신앙, 왕권.**
 
-[English](../README.md) | [简体中文](README_zh-CN.md) | [Français](README_fr.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [Русский](README_ru.md) | **한국어** | [日本語](README_ja.md) | [Polski](README_pl.md)
+[English](../README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [日本語](README_ja.md) | **한국어** | [ภาษาไทย](README_th.md) | [Bahasa Indonesia](README_id.md) | [Bahasa Melayu](README_ms.md) | [Български](README_bg.md) | [Čeština](README_cs.md) | [Dansk](README_da.md) | [Deutsch](README_de.md) | [Español (España)](README_es-ES.md) | [Español (Latinoamérica)](README_es-419.md) | [Ελληνικά](README_el.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Magyar](README_hu.md) | [Nederlands](README_nl.md) | [Norsk](README_no.md) | [Polski](README_pl.md) | [Português (Portugal)](README_pt-PT.md) | [Português (Brasil)](README_pt-BR.md) | [Română](README_ro.md) | [Русский](README_ru.md) | [Suomi](README_fi.md) | [Svenska](README_sv.md) | [Türkçe](README_tr.md) | [Tiếng Việt](README_vi.md) | [Українська](README_uk.md)
 
 제국은 성스러운 깃발 아래 일어서고, 가문은 혈통과 혼인으로 명맥을 잇습니다. 그러나 침실 문 뒤에 감춰진 비밀 하나가 여러 세대에 걸쳐 쌓아 올린 기반을 위협할 수도 있습니다.
 

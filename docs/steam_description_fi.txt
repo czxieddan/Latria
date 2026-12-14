@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Mikään kruunu ei komentaa halua. Mikään valtaistuin ei pakene tuomiota.[/i]
+
+Suvullasi on puolustettava nimi, turvattavat perilliset ja viholliset odottamassa heikkouden hetkeä. Silti kruunun alla olevalla hallitsijalla on kaipauksia, joita velvollisuus ei voi vaientaa.
+
+Rakkastajan luottamus voi muuttua hovin syyttelyksi. Rikottu vala voi kyseenalaistaa pyhän auktoriteetin. Mikä alkaa suljetun oven takana voi päättyä armeijoihin muurien alla.
+
+[b]Latria[/b] on seksuaalinen ja romanttinen laajennus [b]Crusader Kings III[/b]:lle, joka tuo halun, omistautumisen ja hallinnan dynastiasi tarinaan. Lihan nautintojen ja sielun vaatimusten välissä hallitsija voi löytää lohdun, pelastuksen tai perikadon.
+
+[h2]Sydän kruunun alla[/h2]
+
+Avioliitto palvelee sukuasi. Rakkaus voi pyytää sinulta jotakin muuta. Aviopuolisot, rakastajat, uskollisuus ja petos antavat yksityiselämälle paikan dynastian kunnianhimon rinnalla. Ne, jotka ovat sinulle lähimpiä, voivat tulla turvapaikaksesi, heikkoudeksesi tai ihmisiksi, jotka muistavat, mitä kronikoitsijat jättävät kirjoittamatta.
+
+[h2]Nautinnon hinta[/h2]
+
+Arvosi ei voi säästää sinua kehon vaatimuksilta. Vastaamaton halu painaa sielua; antautuminen voi jättää omat haavansa. Tyydytys, pidättäytyminen ja uupumus tekevät nautinnon tavoittelusta osan hallitsijan elämää, seurauksineen, jotka eivät katoa, kun kammion ovi avautuu.
+
+[h2]Jumalien ja ruhtinaiden edessä[/h2]
+
+Valat sitovat hurskaita, ja skandaali ulottuu jopa korkeimmille auktoriteetin istuimille. Omatunto, uskonnollinen tuomio ja oikeus hallita voivat törmätä. Usko, joka vaatii tottelevaisuutta, voi kohdata johtajiensa omat virheet; synnistä syytetty hallitsija voi vastata alistumisella tai uhmalla.
+
+[h2]Salaisuuksista suvereniteettiin[/h2]
+
+Läheisyys voi suojata kunnianhimoa tai paljastaa sen. Salaisuuksista tulee vipu, syytteistä tulee syitä, ja hyveen kamppailut voivat kasvaa kruunujen kamppailuiksi. Latriassa yksityisen häpeän ja valtakunnan mullistuksen välinen etäisyys voi olla lyhyempi kuin mikään hallitsija odottaa.
+
+[h2]Vielä kehittyvä kronikka[/h2]
+
+Latria jatkaa kasvuaan pitkän aikavälin vision ympärillä: keskiaikainen maailma, jossa halu, usko ja dynastinen kunnianhimo muovaavat toisiaan. Uudet tarinat ja näkökulmat vievät tuota visiota edelleen.
+
+Kirjoittajat, kääntäjät, taiteilijat, käsikirjoittajat ja pelaajat ovat tervetulleita auttamaan muovaamaan sitä, mikä tulee seuraavaksi. Jaa ideoita, ilmoita ongelmista tai osallistu [url=https://github.com/czxieddan/Latria]GitHub-tietovarastossa[/url].
+
+[b]Sisältöhuomautus:[/b] Tämä mod sisältää lievää seksuaalista vihjailua sisältävää tekstiä, pakottavaa tai väkivaltaista seksuaalista vuorovaikutusta aikuisten välillä sekä alastomuutta kuvaavia maalauksia; sen taideaineistoihin kuuluvat AI:n luomat kuvat manuaalisella jälkikäsittelyllä, ja sen teksti ja koodi sisältävät AI:n luomaa sisältöä.

@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Nessuna corona comanda il desiderio. Nessun trono sfugge al giudizio.[/i]
+
+La tua casata ha un nome da difendere, eredi da assicurare e nemici in attesa di un momento di debolezza. Eppure il sovrano sotto la corona ha aneliti che il dovere non può tacere.
+
+La confidenza di un amante può diventare un'accusa a corte. Un voto infranto può mettere in discussione l'autorità sacra. Ciò che inizia dietro una porta chiusa può finire con eserciti sotto le mura.
+
+[b]Latria[/b] è un'espansione sessuale e romantica per [b]Crusader Kings III[/b], che porta desiderio, devozione e dominio nella storia della tua dinastia. Tra i piaceri della carne e le pretese dell'anima, un sovrano può trovare sollievo, salvezza o rovina.
+
+[h2]Il cuore sotto la corona[/h2]
+
+Il matrimonio serve la tua casata. L'amore può chiederti altro. Coniugi, amanti, lealtà e tradimento danno alla vita privata un posto accanto alle ambizioni di una dinastia. Coloro che ti sono più vicini possono diventare il tuo rifugio, la tua debolezza o le persone che ricordano ciò che i cronisti lasciano non scritto.
+
+[h2]Il prezzo del piacere[/h2]
+
+Il tuo rango non può risparmiarti le esigenze del corpo. Il desiderio insoddisfatto pesa sullo spirito; l'indulgenza può lasciare le proprie ferite. Soddisfazione, moderazione ed esaurimento rendono la ricerca del piacere parte della vita di un sovrano, con conseguenze che non svaniscono quando la porta della camera si apre.
+
+[h2]Davanti a dei e principi[/h2]
+
+I voti legano i devoti e lo scandalo raggiunge anche le più alte sedi di autorità. Coscienza, giudizio religioso e diritto di governare possono scontrarsi. Una fede che esige obbedienza può trovarsi di fronte ai fallimenti dei suoi stessi leader; un sovrano accusato di peccato può rispondere con sottomissione o sfida.
+
+[h2]Dai segreti alla sovranità[/h2]
+
+L'intimità può proteggere un'ambizione o esporla. I segreti diventano leve, le accuse diventano cause e le lotte per la virtù possono crescere fino a diventare lotte per le corone. In Latria, la distanza tra la disgrazia privata e lo sconvolgimento di un reame può essere più breve di quanto qualsiasi sovrano si aspetti.
+
+[h2]Una cronaca che si sta ancora dispiegando[/h2]
+
+Latria continua a crescere attorno a una visione di lungo periodo di un mondo medievale in cui desiderio, fede e ambizione dinastica si plasmano a vicenda. Nuove storie e prospettive porteranno quella visione più avanti.
+
+Scrittori, traduttori, artisti, scriptisti e giocatori sono benvenuti ad aiutare a plasmare ciò che verrà. Condividi idee, segnala problemi o contribuisci al [url=https://github.com/czxieddan/Latria]repository di GitHub[/url].
+
+[b]Nota sui contenuti:[/b] Questa mod contiene testi con lievi allusioni sessuali, interazioni sessuali tra adulti coercitive o violente e dipinti che raffigurano nudità umana; i suoi asset artistici includono immagini generate da AI con post-elaborazione manuale e i suoi testi e codice includono contenuti generati da AI.

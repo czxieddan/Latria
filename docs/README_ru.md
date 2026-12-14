@@ -2,7 +2,7 @@
 
 **Плоть. Вера. Власть.**
 
-[English](../README.md) | [简体中文](README_zh-CN.md) | [Français](README_fr.md) | [Deutsch](README_de.md) | [Español](README_es.md) | **Русский** | [한국어](README_ko.md) | [日本語](README_ja.md) | [Polski](README_pl.md)
+[English](../README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [ภาษาไทย](README_th.md) | [Bahasa Indonesia](README_id.md) | [Bahasa Melayu](README_ms.md) | [Български](README_bg.md) | [Čeština](README_cs.md) | [Dansk](README_da.md) | [Deutsch](README_de.md) | [Español (España)](README_es-ES.md) | [Español (Latinoamérica)](README_es-419.md) | [Ελληνικά](README_el.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Magyar](README_hu.md) | [Nederlands](README_nl.md) | [Norsk](README_no.md) | [Polski](README_pl.md) | [Português (Portugal)](README_pt-PT.md) | [Português (Brasil)](README_pt-BR.md) | [Română](README_ro.md) | **Русский** | [Suomi](README_fi.md) | [Svenska](README_sv.md) | [Türkçe](README_tr.md) | [Tiếng Việt](README_vi.md) | [Українська](README_uk.md)
 
 Империи возвышаются под священными знамёнами. Династии живут благодаря кровным и брачным узам. Но тайна за дверью опочивальни способна поставить под угрозу то, что создавали поколения.
 

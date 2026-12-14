@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Žádná koruna nevelí touze. Žádný trůn neuniká soudu.[/i]
+
+Váš dům má jméno, které je třeba hájit, dědice, které je třeba zajistit, a nepřátele čekající na chvíli slabosti. Přesto má vládce pod korunou touhy, které povinnost nemůže umlčet.
+
+Důvěrnost milence se může stát obviněním u dvora. Porušený slib může zpochybnit posvátnou autoritu. Co začíná za zavřenými dveřmi, může skončit armádami pod hradbami.
+
+[b]Latria[/b] je sexuální a romantické rozšíření pro [b]Crusader Kings III[/b], které přináší touhu, oddanost a nadvládu do příběhu vaší dynastie. Mezi tělesnými potěšeními a nároky duše může vládce najít útěchu, spasení nebo záhubu.
+
+[h2]Srdce pod korunou[/h2]
+
+Manželství slouží vašemu domu. Láska od vás může vyžadovat něco jiného. Manželé, milenci, loajalita a zrada dávají soukromému životu místo vedle ambicí dynastie. Ti vám nejbližší se mohou stát vaším útočištěm, vaší slabostí nebo lidmi, kteří si pamatují, co kronikáři nechávají nezapsané.
+
+[h2]Cena potěšení[/h2]
+
+Vaše hodnost vás neuchrání před nároky těla. Neodpovězená touha tíží ducha; požitkářství může zanechat vlastní rány. Uspokojení, zdrženlivost a vyčerpání činí z honby za potěšením součást života vládce, s důsledky, které nezmizí, když se dveře komnaty otevřou.
+
+[h2]Před bohy a knížaty[/h2]
+
+Sliby poutají zbožné a skandál dosáhne i nejvyšších míst moci. Svědomí, náboženský soud a právo vládnout se mohou střetnout. Víra, která vyžaduje poslušnost, může čelit selháním svých vlastních vůdců; vládce obviněný z hříchu může odpovědět poddaností nebo vzdorem.
+
+[h2]Od tajemství k suverenitě[/h2]
+
+Intimita může ambici chránit nebo ji odhalit. Tajemství se stávají pákou, obvinění se stávají příčinami a boje o ctnost mohou vyrůst v boje o koruny. V Latrii může být vzdálenost mezi soukromou hanbou a otřesy království kratší, než kterýkoli vládce očekává.
+
+[h2]Stále se rozvíjející kronika[/h2]
+
+Latria nadále roste kolem dlouhodobé vize středověkého světa, v němž se touha, víra a dynastické ambice vzájemně utvářejí. Nové příběhy a pohledy tuto vizi ponesou dál.
+
+Spisovatelé, překladatelé, výtvarníci, skripteři a hráči jsou vítáni, aby pomohli utvářet to, co přijde. Sdílejte nápady, nahlašujte problémy nebo přispívejte v [url=https://github.com/czxieddan/Latria]repozitáři na GitHubu[/url].
+
+[b]Poznámka k obsahu:[/b] Tento mod obsahuje text s mírnými sexuálními narážkami, nátlakové nebo násilné sexuální interakce mezi dospělými a obrazy zobrazující nahá lidská těla; jeho výtvarná aktiva zahrnují AI-generované obrázky s ručním postzpracováním a jeho text a kód zahrnují obsah generovaný AI.

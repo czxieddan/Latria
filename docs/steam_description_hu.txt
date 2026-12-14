@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Egyetlen korona sem parancsol a vágynak. Egyetlen trón sem menekül az ítélet elől.[/i]
+
+Házadnak van egy neve, amelyet meg kell védeni, örökösei, akiket biztosítani kell, és ellenségei, akik a gyengeség pillanatára várnak. Mégis a korona alatti uralkodónak vannak vágyai, amelyeket a kötelesség nem tud elhallgattatni.
+
+Egy szerelmes bizalma a bíróság vádjává válhat. Egy megtört fogadalom megkérdőjelezheti a szent tekintélyt. Ami egy zárt ajtó mögött kezdődik, az véget érhet hadseregekkel a falak alatt.
+
+A [b]Latria[/b] egy szexuális és romantikus bővítmény a [b]Crusader Kings III[/b] számára, amely vágyat, áhítatot és uralmat hoz dinasztiád történetébe. A test örömei és a lélek követelései között egy uralkodó vigaszt, megváltást vagy pusztulást találhat.
+
+[h2]A szív a korona alatt[/h2]
+
+A házasság a házadat szolgálja. A szerelem mást kérhet tőled. Házastársak, szerelmesek, hűség és árulás adnak helyet a magánéletnek egy dinasztia törekvései mellett. A hozzád legközelebb állók menedékeddé, gyengeségeddé válhatnak, vagy azokká az emberekké, akik emlékeznek arra, amit a krónikások íratlanul hagynak.
+
+[h2]Az élvezet ára[/h2]
+
+Rangod nem kímélhet meg a test követeléseitől. A viszonzatlan vágy súlya a lelket nyomja; a tobzódás saját sebeit hagyhatja. Az elégedettség, a visszafogottság és a kimerültség az élvezet keresését az uralkodó életének részévé teszi, olyan következményekkel, amelyek nem tűnnek el, amikor a kamraajtó kinyílik.
+
+[h2]Istenek és fejedelmek előtt[/h2]
+
+A fogadalmak megkötik a jámborokat, és a botrány még a legmagasabb tekintélyi székeket is eléri. A lelkiismeret, a vallási ítélet és az uralkodás joga ütközhet. Egy hit, amely engedelmességet követel, szembesülhet saját vezetői hibáival; egy bűnnel megvádolt uralkodó engedelmességgel vagy daccal válaszolhat.
+
+[h2]A titkoktól a szuverenitásig[/h2]
+
+Az intimitás menedékelhet egy becsvágyat, vagy feltárhatja azt. A titkok befolyássá, a vádak okokká válnak, és az erényért folytatott küzdelmek koronákért folytatott küzdelmekké nőhetnek. A Latriában a magánszégyen és egy birodalom felfordulása közötti távolság rövidebb lehet, mint bármely uralkodó várná.
+
+[h2]Egy még kibontakozó krónika[/h2]
+
+A Latria tovább növekszik egy hosszú távú látomás mentén, amely egy olyan középkori világról szól, amelyben a vágy, a hit és a dinasztikus becsvágy alakítják egymást. Új történetek és nézőpontok viszik tovább ezt a látomást.
+
+Írókat, fordítókat, művészeket, szkriptírókat és játékosokat szívesen látunk, hogy segítsenek alakítani a következőt. Ossza meg ötleteit, jelentse problémáit, vagy járuljon hozzá a [url=https://github.com/czxieddan/Latria]GitHub-tárházban[/url].
+
+[b]Tartalmi megjegyzés:[/b] Ez a mod enyhe szexuális utalást tartalmazó szövegeket, felnőttek közötti kényszerítő vagy erőszakos szexuális interakciókat, valamint emberi meztelenséget ábrázoló festményeket tartalmaz; művészeti eszközei kézi utófeldolgozással készült AI-generált képeket tartalmaznak, szövegei és kódja pedig AI-generált tartalmat.

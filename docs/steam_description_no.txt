@@ -1,0 +1,33 @@
+[h1]Latria[/h1]
+
+[i]Ingen krone befaler begjær. Ingen trone unnslipper dom.[/i]
+
+Huset ditt har et navn å forsvare, arvinger å sikre og fiender som venter på et øyeblikk av svakhet. Likevel har suverenen under kronen lengsler plikt ikke kan bringe til taushet.
+
+En elskers tillit kan bli en anklage ved hoffet. Et brutt løfte kan sette hellig autoritet i spørsmål. Det som begynner bak en lukket dør kan ende med hærer under murene.
+
+[b]Latria[/b] er en seksuell og romantisk utvidelse for [b]Crusader Kings III[/b], som bringer begjær, hengivenhet og herredømme inn i historien om dynastiet ditt. Mellom kjøttets gleder og sjelens krav kan en hersker finne trøst, frelse eller ruin.
+
+[h2]Hjertet under kronen[/h2]
+
+Ekteskap tjener huset ditt. Kjærlighet kan kreve noe annet av deg. Ektefeller, elskere, lojalitet og svik gir privatlivet en plass ved siden av et dynastis ambisjoner. De som står deg nærmest kan bli tilflukten din, svakheten din eller menneskene som husker det krønikeskriverne lar stå uskrevet.
+
+[h2]Nytelsens pris[/h2]
+
+Rangen din kan ikke spare deg for kroppens krav. Ubesvart begjær tynger ånden; utsvevelse kan etterlate sine egne sår. Tilfredsstillelse, tilbakeholdenhet og utmattelse gjør jakten på nytelse til en del av en herskers liv, med konsekvenser som ikke forsvinner når kammerdøren åpnes.
+
+[h2]Før guder og fyrster[/h2]
+
+Løfter binder de fromme, og skandale når selv de høyeste setene for autoritet. Samvittighet, religiøs dom og retten til å herske kan kollidere. En tro som krever lydighet kan møte sine egne lederes feil; en hersker anklaget for synd kan svare med underkastelse eller trass.
+
+[h2]Fra hemmeligheter til suverenitet[/h2]
+
+Intimitet kan beskytte en ambisjon eller avdekke den. Hemmeligheter blir til pressmiddel, anklager blir til årsaker, og kamper om dyd kan vokse til kamper om kroner. I Latria kan avstanden mellom privat skam og et rikes omveltning være kortere enn noen suveren forventer.
+
+[h2]En krønike som fortsatt utfolder seg[/h2]
+
+Latria fortsetter å vokse rundt en langsiktig visjon om en middelalderverden der begjær, tro og dynastisk ambisjon former hverandre. Nye historier og perspektiver vil føre visjonen videre.
+
+Forfattere, oversettere, kunstnere, scriptforfattere og spillere er velkomne til å hjelpe med å forme det som kommer. Del ideer, rapporter problemer eller bidra i [url=https://github.com/czxieddan/Latria]GitHub-repositoriet[/url].
+
+[b]Innholdsmerknad:[/b] Denne moden inneholder tekst med mild seksuell antydning, tvangsmessige eller voldelige seksuelle interaksjoner mellom voksne og malerier som skildrer naken menneskekropp; kunstaktivaene inkluderer AI-genererte bilder med manuell etterbehandling, og teksten og koden inkluderer AI-generert innhold.

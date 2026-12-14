@@ -2,7 +2,7 @@
 
 **肉欲、信仰与王权。**
 
-[English](../README.md) | **简体中文** | [Français](README_fr.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [Русский](README_ru.md) | [한국어](README_ko.md) | [日本語](README_ja.md) | [Polski](README_pl.md)
+[English](../README.md) | **简体中文** | [繁體中文](README_zh-TW.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [ภาษาไทย](README_th.md) | [Bahasa Indonesia](README_id.md) | [Bahasa Melayu](README_ms.md) | [Български](README_bg.md) | [Čeština](README_cs.md) | [Dansk](README_da.md) | [Deutsch](README_de.md) | [Español (España)](README_es-ES.md) | [Español (Latinoamérica)](README_es-419.md) | [Ελληνικά](README_el.md) | [Français](README_fr.md) | [Italiano](README_it.md) | [Magyar](README_hu.md) | [Nederlands](README_nl.md) | [Norsk](README_no.md) | [Polski](README_pl.md) | [Português (Portugal)](README_pt-PT.md) | [Português (Brasil)](README_pt-BR.md) | [Română](README_ro.md) | [Русский](README_ru.md) | [Suomi](README_fi.md) | [Svenska](README_sv.md) | [Türkçe](README_tr.md) | [Tiếng Việt](README_vi.md) | [Українська](README_uk.md)
 
 帝国在神圣的旗帜下崛起，王朝凭借血脉与婚姻延续。然而，一扇寝宫门后的秘密，也可能动摇数代人建立的基业。
 
