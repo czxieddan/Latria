@@ -8,8 +8,9 @@
 	general_opinion = -10
 	courtly_opinion = 10
 
-	diplomacy = 2
-	intrigue = 2
+	diplomacy = 3
+	intrigue = 3
+	owned_scheme_secrecy_add = 10
 
 	dread_baseline_add = -10
 	stress_loss_mult = 0.2
