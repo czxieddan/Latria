@@ -1,0 +1,5 @@
+﻿l_english:
+ latria_guardian_discipline.0001.t: "Neglected Studies"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName] has left [ward.GetHerHis] studies undone again. I explained the lessons once. I will not explain them twice."
+ latria_guardian_discipline.0001.a: "Beat [ward.GetTitledFirstNameNoTooltip] until the lesson sticks."
+ latria_guardian_discipline.0001.b: "Keep my temper in check."

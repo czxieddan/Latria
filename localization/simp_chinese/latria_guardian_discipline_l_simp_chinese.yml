@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ latria_guardian_discipline.0001.t: "荒废的功课"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName]又没做完功课。我已经讲过一遍，不会再讲第二遍。"
+ latria_guardian_discipline.0001.a: "动手打[ward.GetTitledFirstNameNoTooltip]。"
+ latria_guardian_discipline.0001.b: "忍住不动手。"

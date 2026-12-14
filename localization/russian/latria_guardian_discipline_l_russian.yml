@@ -1,0 +1,5 @@
+﻿l_russian:
+ latria_guardian_discipline.0001.t: "Запущенные занятия"
+ latria_guardian_discipline.0001.desc: "Уроки [ward.GetTitledFirstNamePossessive] снова не сделаны. Я уже разъяснил урок один раз. Разъяснять второй раз не стану."
+ latria_guardian_discipline.0001.a: "Отшлёпать [ward.GetTitledFirstNameNoTooltip]."
+ latria_guardian_discipline.0001.b: "Сдержать свой гнев."

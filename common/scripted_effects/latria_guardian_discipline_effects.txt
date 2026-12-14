@@ -1,0 +1,45 @@
+﻿# Beating option: the guardian sheds minor stress, the ward takes minor stress and rolls each outcome on its own.
+latria_guardian_discipline_beat = {
+	add_stress = minor_stress_impact_loss
+	scope:ward = {
+		latria_guardian_discipline_ward_outcome = yes
+	}
+}
+
+latria_guardian_discipline_ward_outcome = {
+	latria_guardian_discipline_ward_learns = yes
+	latria_guardian_discipline_ward_stressed = yes
+	latria_guardian_discipline_ward_becomes_masochistic = yes
+	latria_guardian_discipline_ward_is_wounded = yes
+}
+
+latria_guardian_discipline_ward_learns = {
+	random = {
+		chance = 35
+		add_learning_skill = 1
+	}
+}
+
+latria_guardian_discipline_ward_becomes_masochistic = {
+	if = {
+		limit = {
+			NOT = { has_trait = latria_masochistic }
+			NOT = { has_trait = sadistic }
+		}
+		random = {
+			chance = 20
+			add_trait = latria_masochistic
+		}
+	}
+}
+
+latria_guardian_discipline_ward_is_wounded = {
+	random = {
+		chance = 15
+		increase_wounds_effect = { REASON = beaten }
+	}
+}
+
+latria_guardian_discipline_ward_stressed = {
+	add_stress = minor_stress_impact_gain
+}

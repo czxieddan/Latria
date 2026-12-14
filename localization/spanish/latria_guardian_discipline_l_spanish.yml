@@ -1,0 +1,5 @@
+﻿l_spanish:
+ latria_guardian_discipline.0001.t: "Estudios descuidados"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName] ha vuelto a dejar sin hacer [ward.GetHerHis] estudios. Ya le expliqué la lección una vez. No la explicaré dos veces."
+ latria_guardian_discipline.0001.a: "Golpear a [ward.GetTitledFirstNameNoTooltip] hasta que aprenda la lección."
+ latria_guardian_discipline.0001.b: "Contener mi temperamento."

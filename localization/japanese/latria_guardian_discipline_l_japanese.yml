@@ -1,0 +1,5 @@
+﻿l_japanese:
+ latria_guardian_discipline.0001.t: "おろそかになった学業"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName]はまた勉強を終わらせていない。授業は一度説明した。もう一度説明はしない。"
+ latria_guardian_discipline.0001.a: "[ward.GetTitledFirstNameNoTooltip]を叩いて、教訓を覚えさせる。"
+ latria_guardian_discipline.0001.b: "怒りを抑える。"

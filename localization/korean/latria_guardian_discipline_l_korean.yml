@@ -1,0 +1,5 @@
+﻿l_korean:
+ latria_guardian_discipline.0001.t: "소홀해진 학업"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName]은(는) 또 공부를 끝내지 않았다. 한 번은 가르쳐 주었다. 두 번 가르치지는 않겠다."
+ latria_guardian_discipline.0001.a: "[ward.GetTitledFirstNameNoTooltip]을(를) 때려 교훈을 가르치겠다."
+ latria_guardian_discipline.0001.b: "화를 참겠다."

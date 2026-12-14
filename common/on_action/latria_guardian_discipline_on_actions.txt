@@ -1,0 +1,29 @@
+﻿# Yearly chance for a sadistic guardian to lose patience over a ward's neglected studies.
+# Base chance is low; the guardian's current stress scales it up steeply (up to +40 at maximum stress).
+latria_guardian_discipline_yearly_pulse = {
+	trigger = {
+		is_alive = yes
+		is_ai = no
+		latria_can_be_sadistic_guardian = yes
+		NOT = { has_character_flag = latria_guardian_discipline_recent }
+	}
+	effect = {
+		random = {
+			chance = 4
+			compare_modifier = {
+				trigger = { stress >= 1 }
+				value = stress
+				multiplier = {
+					value = 40
+					divide = max_stress_gain_threshold
+				}
+			}
+			trigger_event = latria_guardian_discipline.0001
+		}
+	}
+}
+
+# Hook the pulse onto the vanilla yearly everyone pulse (on_actions lists merge across definitions).
+random_yearly_everyone_pulse = {
+	on_actions = { latria_guardian_discipline_yearly_pulse }
+}

@@ -1,0 +1,16 @@
+﻿# Sadistic guardian with a child ward. Standalone random event, not part of any flavor system.
+latria_can_be_sadistic_guardian = {
+	has_trait = sadistic
+	is_alive = yes
+	any_relation = {
+		type = ward
+		latria_guardian_discipline_ward = yes
+	}
+}
+
+# The ward must be a living child who has not already turned masochistic.
+latria_guardian_discipline_ward = {
+	is_alive = yes
+	is_adult = no
+	NOT = { has_trait = latria_masochistic }
+}

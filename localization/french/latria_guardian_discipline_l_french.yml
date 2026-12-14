@@ -1,0 +1,5 @@
+﻿l_french:
+ latria_guardian_discipline.0001.t: "Des études négligées"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName] a encore laissé [ward.GetHerHis] études inachevées. Je lui ai expliqué la leçon une fois. Je ne l'expliquerai pas deux fois."
+ latria_guardian_discipline.0001.a: "Donner une leçon à [ward.GetTitledFirstNameNoTooltip]."
+ latria_guardian_discipline.0001.b: "Contenir ma colère."

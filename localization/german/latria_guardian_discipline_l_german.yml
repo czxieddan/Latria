@@ -1,0 +1,5 @@
+﻿l_german:
+ latria_guardian_discipline.0001.t: "Vernachlässigte Studien"
+ latria_guardian_discipline.0001.desc: "[ward.GetTitledFirstName] hat [ward.GetHerHis] Studien schon wieder nicht erledigt. Ich habe die Lektion einmal erklärt. Ein zweites Mal werde ich sie nicht erklären."
+ latria_guardian_discipline.0001.a: "[ward.GetTitledFirstNameNoTooltip] verprügeln, bis die Lektion sitzt."
+ latria_guardian_discipline.0001.b: "Mein Temperament zügeln."

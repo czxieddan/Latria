@@ -1,0 +1,5 @@
+﻿l_polish:
+ latria_guardian_discipline.0001.t: "Zaniedbane studia"
+ latria_guardian_discipline.0001.desc: "Nauka [ward.GetTitledFirstNamePossessive] znów pozostała niedokończona. Wyjaśniłem lekcję raz. Drugi raz wyjaśniać nie będę."
+ latria_guardian_discipline.0001.a: "Zbić [ward.GetTitledFirstNameNoTooltip]."
+ latria_guardian_discipline.0001.b: "Panować nad gniewem."

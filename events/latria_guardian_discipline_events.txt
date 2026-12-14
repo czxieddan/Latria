@@ -1,0 +1,46 @@
+﻿namespace = latria_guardian_discipline
+
+latria_guardian_discipline.0001 = {
+	type = character_event
+	title = latria_guardian_discipline.0001.t
+	desc = latria_guardian_discipline.0001.desc
+	theme = education
+
+	left_portrait = {
+		character = root
+		animation = anger
+	}
+	right_portrait = {
+		character = scope:ward
+		animation = fear
+	}
+
+	trigger = {
+		latria_can_be_sadistic_guardian = yes
+	}
+
+	immediate = {
+		add_character_flag = {
+			flag = latria_guardian_discipline_recent
+			days = 365
+		}
+		random_relation = {
+			type = ward
+			limit = { latria_guardian_discipline_ward = yes }
+			save_scope_as = ward
+		}
+	}
+
+	option = {
+		name = latria_guardian_discipline.0001.a
+		latria_guardian_discipline_beat = yes
+	}
+
+	option = {
+		name = latria_guardian_discipline.0001.b
+		add_stress = medium_stress_impact_gain
+		ai_chance = {
+			base = 0
+		}
+	}
+}
