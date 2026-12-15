@@ -9,6 +9,10 @@ latria_brothel_government = {
 		landless_playable = yes
 		allow_out_of_realm_inheritance = yes
 		use_as_base_on_landed = yes
+		# Treasury purse for night and redemption takings and courtesan salaries.
+		# Landless with no tax base, so no monthly_treasury_from_vassals conversion
+		# and gold costs stay gold: replace_gold_cost_by_treasury stays off.
+		treasury = yes
 		can_have_vassal_suzerain = yes
 		profit_trade_routes = no
 		distribution_trade_routes = no
@@ -53,6 +57,7 @@ latria_brothel_government = {
 	flags = {
 		cannot_be_vassal_or_liege
 		latria_government_is_brothel
+		government_has_treasury
 		government_uses_landless_lifestyle_perks
 	}
 
@@ -62,5 +67,6 @@ latria_brothel_government = {
 
 	build_queue_reserve_categories = {
 		gold
+		treasury
 	}
 }
