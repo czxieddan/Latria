@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1440.a: "Break the silence and confess how thin the vow has worn."
  latria_sexual_frustration_flavor.1440.b: "Press to the cold stone and keep the fast through the night."
  latria_sexual_frustration_flavor.1440.c: "Open the devotions and let a wiser voice guide me back."
+
+ latria_sexual_frustration_flavor.1441.t: "The Bloody Cloth"
+ latria_sexual_frustration_flavor.1441.desc: "Tonight the flowered knife traces deeper. Putting it down, my hand jerks, and a red ring spreads at the old scar's edge, and blood pales the water in the basin I was brought.\n\nThe attendant comes in with the water, sees the cloth in the basin, and asks what is wrong with my hand. I say I cut myself and send them out. At the door they look back once, and I pull my sleeve down and press it.\n\nThe wanting has not scattered after the blood. It waits for me to wind the cloth, waits for me to sit back by the bed. I push the box farther away and sit without moving, and only at dawn undo the cloth to change it."
+ latria_sexual_frustration_flavor.1441.a: "Push the flowered knife farther away and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1441.b: "Say plainly about the wound and have clean cloth brought to bind it."
+ latria_sexual_frustration_flavor.1441.c: "Sit watching the sky whiten, reckoning how many days this wound can stay hidden."
+
+ latria_sexual_frustration_flavor.1442.t: "The Hanging Robe"
+ latria_sexual_frustration_flavor.1442.desc: "Dressing today, my robe hangs loose and slips half an inch off my shoulder. The attendant steadying me pauses with a hand under it. I pretend not to see, pull the front tight. In the glass my cheekbones stand out and my eye sockets are deep.\n\nIn the corridor someone talks low, and I hear my own name. I go in and shut the door, and the wanting comes just the same, standing in this emptied body of mine and refusing to leave.\n\nI try to eat more. I lift the bowl and set it down. At night the glass shows the same person, and I draw the curtain, tighten my belt, and sit out the deepening hours."
+ latria_sexual_frustration_flavor.1442.a: "Pull my clothes tight before the glass and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1442.b: "Have food brought, and turn in early tonight."
+ latria_sexual_frustration_flavor.1442.c: "Sit by the lamp measuring the clothes, thinking how many days I can last."
+
+ latria_sexual_frustration_flavor.1443.t: "The Name Cried Out"
+ latria_sexual_frustration_flavor.1443.desc: "In the night the heat reaches its height and I cry out the name I must not cry. The night watch answers through the door. I cover my mouth and cough until I am hollow with it.\n\nThat one withdraws. The heat has not gone. The bedding is wet, and turning, my clothes stick to my back, cool a moment, hot the next. The wanting in the heat cries louder than I do.\n\nBefore dawn the heat lets down a little. Wrapped up, I sit waiting for the watch to change, hoping that one does not remember what was heard in the night. Hoping it, my hand stays at my throat."
+ latria_sexual_frustration_flavor.1443.a: "While the heat is down, go to my chamber and finish with the wanting."
+ latria_sexual_frustration_flavor.1443.b: "Change out of the wet clothes, lie down, and rest under a cool coverlet tonight."
+ latria_sexual_frustration_flavor.1443.c: "Sit wrapped at the window until light, then call someone in."
+
+ latria_sexual_frustration_flavor.1444.t: "A Smell That Will Not Hide"
+ latria_sexual_frustration_flavor.1444.desc: "The binding can no longer hold that place. The smell leaks first, filling the room, and I open the window and it follows my clothes.\n\nThe healer holds my wrist and insists on seeing. I stand unmoving, and at last nod him to look. He looks a long time and sends for a decoction to be brewed. I stand by the door with my hand on the binding, listening to the water sounding in the pot.\n\nThe wanting has not scattered in the medicine smell. It stands in the corner watching me. I shut the window tight and wait for the medicine to be brewed. When it is brought in, I still have not sat down."
+ latria_sexual_frustration_flavor.1444.a: "Let him brew the medicine and finish with the wanting before sleep."
+ latria_sexual_frustration_flavor.1444.b: "Agree to the healer's treatment and hide nothing tonight."
+ latria_sexual_frustration_flavor.1444.c: "Sit by the door until the medicine is brewed, thinking of the road this word will travel."
+
+ latria_sexual_frustration_flavor.1445.t: "The Swallowed Words"
+ latria_sexual_frustration_flavor.1445.desc: "The healer asks where it troubles me. I stand in the doorway with my hand on the medicine packet in my sleeve. The words reach my tongue and I swallow them back, and say only that yesterday's road tired me, that I am worn out.\n\nHe writes a prescription. I take it and nod. Out in the corridor, the wanting follows me the whole way, not one step behind.\n\nAt night I read the prescription three times. The medicine is to be taken for days. I fold it and press it under the inkstone. Tomorrow, perhaps. Tomorrow at the doorway, it will likely be just the same."
+ latria_sexual_frustration_flavor.1445.a: "Go to my chamber, brew the medicine, and finish with the wanting before sleep."
+ latria_sexual_frustration_flavor.1445.b: "Put the prescription away and rest through the pain tonight."
+ latria_sexual_frustration_flavor.1445.c: "Sit by the lamp reading the prescription again, thinking of tomorrow's words."

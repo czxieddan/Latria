@@ -279,5 +279,50 @@
 			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1240 } }
 			latria_fire_flavor_event = { EVENT = 1240 }
 		}
+		1 = {
+			trigger = {
+				has_trait = latria_masochistic
+				latria_can_roll_flavor_event = { EVENT = 1241 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1241 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1241 } }
+			latria_fire_flavor_event = { EVENT = 1241 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_hidden_rot
+				latria_can_roll_flavor_event = { EVENT = 1242 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1242 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1242 } }
+			latria_fire_flavor_event = { EVENT = 1242 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_wanton_bloom
+				latria_can_roll_flavor_event = { EVENT = 1243 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1243 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1243 } }
+			latria_fire_flavor_event = { EVENT = 1243 }
+		}
+		1 = {
+			trigger = {
+				latria_has_venereal_disease = yes
+				latria_can_roll_flavor_event = { EVENT = 1244 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1244 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1244 } }
+			latria_fire_flavor_event = { EVENT = 1244 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_bone_fire
+				latria_can_roll_flavor_event = { EVENT = 1245 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1245 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1245 } }
+			latria_fire_flavor_event = { EVENT = 1245 }
+		}
 	}
 }

@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1440.a: "沈黙を破り、誓いがどれほど薄れたか告げよう。"
  latria_sexual_frustration_flavor.1440.b: "冷たい石に押しつけ、夜を徹して断食を守ろう。"
  latria_sexual_frustration_flavor.1440.c: "信心書を開き、賢い声に導き戻されよう。"
+
+ latria_sexual_frustration_flavor.1441.t: "血の布"
+ latria_sexual_frustration_flavor.1441.desc: "今夜、花刀はさらに深く描いた。刀を収めるとき手が震え、古痕の縁に赤い環が広がり、血が持ってこられた水盆を薄紅に染める。\n\n侍者が水を持って入り、盆の中の布を見て、私の手はどうしたのかと問う。私は傷したと答え、出ていくよう言う。その者が戸口で一度振り返り、私は袖を下ろして押さえる。\n\n血を見た後も渇きは散らない。私が布を巻くのを待ち、床辺に坐り直すのを待つ。私は匣を遠くへ押し、動かずに坐り、夜明けになって初めて布を解いて換える。"
+ latria_sexual_frustration_flavor.1441.a: "花刀を遠くへ押しやり、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1441.b: "傷処を言い切って、清潔な布を持ってこさせ包帯する。"
+ latria_sexual_frustration_flavor.1441.c: "空が白むのを見て坐り、この傷を何日隠せるか数える。"
+
+ latria_sexual_frustration_flavor.1442.t: "揺れる袍"
+ latria_sexual_frustration_flavor.1442.desc: "今日衣を着ると袍が揺れ、肩から半寸滑り落ちる。扶ける侍者の手がその下で止まる。私は見ないふりをして衣襟を締める。鏡の中では頬骨が凸し、眼窩が深い。\n\n回廊で誰かが低く囁き、私は自分の名を聞いた。部屋に戻り戸を閉めると、その渇きはいつものように襲い、この空になった身の中に立ち、去ることを拒む。\n\n私はもっと食事を摂ろうと試みる。碗を持ち上げて置く。夜、鏡は同じ人物を映し、私は簾を下ろし、帯を締め、深くなっていく時を坐って耐える。"
+ latria_sexual_frustration_flavor.1442.a: "鏡の中の人物に向かい衣を締め直し、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1442.b: "食事を用意させ、今夜は早く休む。"
+ latria_sexual_frustration_flavor.1442.c: "灯の下に坐って衣を測り、後何日保つか思う。"
+
+ latria_sexual_frustration_flavor.1443.t: "喊んだ名"
+ latria_sexual_frustration_flavor.1443.desc: "夜、熱が極に達し、私は喊んではならない名を喊んだ。夜番の者が戸外で応じる。私は口を覆い、咳込む。咳で我が身が虚ろになるまで。\n\nその者は退く。熱はまだ退いていない。寝具は湿り、身を返すと衣が背に貼り付き、一時冷たく、次の瞬間熱い。その渇きは熱の中で私よりも大きく喊ぶ。\n\n夜明け前に熱が少し退く。衣を羽織り坐り、夜番の交代を待ち、夜に聞いたことをその者が覚えていないことを願う。願いながら、手は喉に置かれたままである。"
+ latria_sexual_frustration_flavor.1443.a: "熱の退く間に自室で、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1443.b: "濡れた衣を換え横になり、今夜は冷たい被の下で休む。"
+ latria_sexual_frustration_flavor.1443.c: "衣を羽織り窓辺に坐り、天が明けてから人を呼ぶ。"
+
+ latria_sexual_frustration_flavor.1444.t: "隠れぬ匂い"
+ latria_sexual_frustration_flavor.1444.desc: "布ではその所をもう保てない。匂いが先に漏れ、部屋いっぱいに広がり、私が窓を開けても衣に従う。\n\n医者は私の手首を押さえ、見せよと堅く言う。私は動かず立ち、最後に頷いて見せる。彼は長く見て、煎薬を作らせる。私は戸辺に立ち、布に手を置き、鍋の中で水の鳴る音を聞く。\n\n薬の匂いの中でもその渇きは散らず、隅に立って私を見ている。私は窓を厳しく閉め、煎薬ができるのを待つ。運び込まれたとき、私はまだ坐っていなかった。"
+ latria_sexual_frustration_flavor.1444.a: "煎薬を作らせ、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1444.b: "医者の治療を受け入れ、今夜はもう隠さない。"
+ latria_sexual_frustration_flavor.1444.c: "戸辺に坐って煎薬を待ち、この事が伝わっていく道を思う。"
+
+ latria_sexual_frustration_flavor.1445.t: "飲み込んだ言葉"
+ latria_sexual_frustration_flavor.1445.desc: "医者がどこが悪いかと問う。私は戸口に立ち、袖の中の薬包に手を置く。言葉は舌辺まで来て、私はそれを飲み込み、昨日歩き過ぎて疲れたとだけ言う。\n\n彼は処方を書く。私は受け取って頷く。回廊に出ても、その渇きは一歩も遅れず私に従う。\n\n夜、私は処方を三度読み直す。薬は数日飲み続けねばならない。私は処方を折り、硯の下に押さえる。明日、と。明日戸口に至っても、おそらく同じだろう。"
+ latria_sexual_frustration_flavor.1445.a: "自室に戻り薬を煎じ、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1445.b: "処方をしまい、今夜は痛みを堪えて休む。"
+ latria_sexual_frustration_flavor.1445.c: "灯の下に坐って処方を再読し、明日の言葉を思う。"

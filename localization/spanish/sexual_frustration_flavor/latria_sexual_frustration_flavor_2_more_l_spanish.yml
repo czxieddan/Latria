@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "Alzarme y dejar que la ley antigua nombre lo que siento."
  latria_sexual_frustration_flavor.1140.b: "Arrodillarme y dejar que el cilicio haga su trabajo."
  latria_sexual_frustration_flavor.1140.c: "Seguir la enseñanza del padre verso a verso."
+
+ latria_sexual_frustration_flavor.1141.t: "La hoja roma"
+ latria_sexual_frustration_flavor.1141.desc: "El cuchillo grabado está romo. La hoja se arrastra sobre las viejas marcas, desgarra al pasar, y brotan perlas de sangre que corren entre mis dedos. La vela vacila; aprieto un paño al instante y escucho tras la puerta.\n\nLos pasos pasan y se alejan. El deseo retrocede dentro del dolor, pero cuando mi mano se detiene, espera en el mismo lugar. Limpio la hoja en el paño. El filo se ha vuelto. Otra pasada solo dolerá más.\n\nLa sangre se detiene cuando aún es temprano. Ciño el paño con fuerza, empujo el cuchillo al fondo de su caja, bajo la manga y mantengo los dedos apretados contra el antebrazo, sin atreverme a presionar."
+ latria_sexual_frustration_flavor.1141.a: "Guardar el cuchillo romo y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1141.b: "Ceñir la herida con fuerza, tenderme vestido y dar por terminada la noche."
+ latria_sexual_frustration_flavor.1141.c: "Mirar el corte desgarrado a la luz moribunda de la vela y pensar cuándo curará."
+
+ latria_sexual_frustration_flavor.1142.t: "Bajo el cuello"
+ latria_sexual_frustration_flavor.1142.desc: "Sentada en el banquete, la llaga bajo mi cuello roza la tela y se calienta cuanto más tiempo estoy sentado. Tardo medio latido en girar la cabeza para escuchar, temiendo que el cuello se desvíe y muestre esa mancha roja.\n\nMe excuso al tocador. El pasillo está vacío. Ante un espejo de bronce abro el cuello un dedo y miro. El borde de la llaga está rojo y duele al tacto. El polvo aplicado escuece un rato, y el deseo no se dispersa por ello.\n\nDe vuelta en la mesa alguien pregunta adónde fui. Digo que a tomar el aire. Al sentarme, el lugar vuelve a tirar, y enderezo la espalda y levanto mi copa para cubrirlo."
+ latria_sexual_frustration_flavor.1142.a: "Dejar la mesa, ir a mi cámara, vendar la llaga y acabar con el deseo antes de dormir."
+ latria_sexual_frustration_flavor.1142.b: "Pedir perdón a la compañía y dejar la mesa temprano por mi cámara."
+ latria_sexual_frustration_flavor.1142.c: "Sentarme en el pasillo al viento y cambiar unas palabras con quien salga."
+
+ latria_sexual_frustration_flavor.1143.t: "Sudor nocturno"
+ latria_sexual_frustration_flavor.1143.desc: "Me despierto de noche acalorado, la ropa de cama húmeda bajo mí y el sudor espeso en la habitación. La garganta está seca como arena. Busco el agua a tientas en la oscuridad, derramo media copa en el dorso de mi mano, fría.\n\nMi asistente pregunta tras la puerta si debe llamar al curandero. Digo que no: despertar la casa solo me costaría el sueño. Al volver a acostarme sigue el calor, y la almohada está húmeda gírela como la gire. El deseo también despierta en el calor, y sube con el sudor.\n\nHacia la primera luz el calor afloja un poco. Aparto la manta mojada y me siento contra el cabecero, esperando a que mi ropa se seque un poco antes de levantarme."
+ latria_sexual_frustration_flavor.1143.a: "Antes de plena luz, ir a mi cámara y acabar con el deseo."
+ latria_sexual_frustration_flavor.1143.b: "Cambiarme la ropa mojada, acostarme y no pensar en nada más esta noche."
+ latria_sexual_frustration_flavor.1143.c: "Envolverme y sentarme a la ventana, dejando que el viento de la mañana se lleve algo del calor."
+
+ latria_sexual_frustration_flavor.1144.t: "El nombre errado"
+ latria_sexual_frustration_flavor.1144.desc: "En el banquete, tras la tercera ronda, alguien menciona ese nombre y respondo demasiado rápido. El equivocado —el que murmuro en mi cabeza— sale de mi boca. La mesa se queda quieta un instante. Riendo lo resuelvo y digo que es una broma.\n\nDe vuelta en mi cámara el nombre aún gira en mi lengua. No puedo copiar mi libro. Las letras se tuercen y las tacho. De día me mantengo firme, de noche se nota.\n\nMañana volveremos a sentarnos juntos. Me trago el nombre hasta que me duele la garganta, y solo queda sentarme al borde, esperando el amanecer."
+ latria_sexual_frustration_flavor.1144.a: "Decir el nombre con claridad y acabar con el deseo."
+ latria_sexual_frustration_flavor.1144.b: "Pedir perdón en la mesa, culpar al vino y retirarme temprano."
+ latria_sexual_frustration_flavor.1144.c: "Sentarme a hablar con algunos rostros conocidos y apartar la charla de ese nombre."
+
+ latria_sexual_frustration_flavor.1145.t: "Vapores de medicina"
+ latria_sexual_frustration_flavor.1145.desc: "Los vapores del baño de humo llenan media habitación. Estar sentado está mal y estar de pie está mal. El agua caliente me corta la respiración, y me aferro al borde de madera mientras el vapor me bate la cara. El curandero dice que hay que hacerlo días seguidos. Acepto, pago y le pido que no lo diga.\n\nDe camino a casa el deseo no se ha dispersado. Pesa más bajo los vapores. Mi ropa lleva el olor, y tomo el camino largo de vuelta a la casa, temiendo que alguien lo huela en mí.\n\nAntes de dormir voy a mirar otra vez el paquete de medicina. Las monedas están gastadas y las palabras nunca dichas. Mañana hay que volver. Me quedo un rato en el quicio antes de entrar."
+ latria_sexual_frustration_flavor.1145.a: "Ir a mi cámara, usar la medicina y acabar con el deseo antes de dormir."
+ latria_sexual_frustration_flavor.1145.b: "Guardar el paquete y acostarme temprano esta noche."
+ latria_sexual_frustration_flavor.1145.c: "Sentarme en el pasillo al viento hasta que el olor de la medicina salga de la habitación."

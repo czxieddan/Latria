@@ -862,3 +862,78 @@ latria_sexual_frustration_flavor.1140 = {
 	option = { name = latria_sexual_frustration_flavor.1140.b latria_flavor_resist = yes latria_flavor_faith_restraint_consequences = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
 	option = { name = latria_sexual_frustration_flavor.1140.c latria_flavor_reflect = yes latria_flavor_guided_study = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
 }
+
+latria_sexual_frustration_flavor.1141 = {
+	type = character_event
+	title = latria_sexual_frustration_flavor.1141.t
+	desc = latria_sexual_frustration_flavor.1141.desc
+	theme = seduction
+	override_icon = { reference = "gfx/interface/icons/latria_sexual_frustration_flavor.dds" }
+	override_background = { reference = bedchamber }
+	left_portrait = { character = root animation = worry outfit_tags = { nightgown } }
+	# gate: has_trait = latria_masochistic
+	immediate = { latria_capture_flavor_severity = { LEVEL = 2 } }
+	option = { name = latria_sexual_frustration_flavor.1141.a latria_flavor_release = yes latria_flavor_trait_release_consequences = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_release } } }
+	option = { name = latria_sexual_frustration_flavor.1141.b latria_flavor_resist = yes latria_flavor_private_restraint = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
+	option = { name = latria_sexual_frustration_flavor.1141.c latria_flavor_reflect = yes latria_flavor_comfort = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+}
+
+latria_sexual_frustration_flavor.1142 = {
+	type = character_event
+	title = latria_sexual_frustration_flavor.1142.t
+	desc = latria_sexual_frustration_flavor.1142.desc
+	theme = party
+	override_icon = { reference = "gfx/interface/icons/latria_sexual_frustration_flavor.dds" }
+	override_background = { reference = feast }
+	left_portrait = { character = root animation = worry }
+	# gate: has_trait = latria_bayberry_pox
+	immediate = { latria_capture_flavor_severity = { LEVEL = 2 } }
+	option = { name = latria_sexual_frustration_flavor.1142.a latria_flavor_release = yes latria_flavor_private_indulgence = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_release } } }
+	option = { name = latria_sexual_frustration_flavor.1142.b latria_flavor_resist = yes latria_flavor_courteous_withdrawal = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
+	option = { name = latria_sexual_frustration_flavor.1142.c latria_flavor_reflect = yes latria_flavor_good_company = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+}
+
+latria_sexual_frustration_flavor.1143 = {
+	type = character_event
+	title = latria_sexual_frustration_flavor.1143.t
+	desc = latria_sexual_frustration_flavor.1143.desc
+	theme = seduction
+	override_icon = { reference = "gfx/interface/icons/latria_sexual_frustration_flavor.dds" }
+	override_background = { reference = bedchamber }
+	left_portrait = { character = root animation = sadness outfit_tags = { nightgown } }
+	# gate: has_trait = latria_bone_fire
+	immediate = { latria_capture_flavor_severity = { LEVEL = 2 } }
+	option = { name = latria_sexual_frustration_flavor.1143.a latria_flavor_release = yes latria_flavor_private_indulgence = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_release } } }
+	option = { name = latria_sexual_frustration_flavor.1143.b latria_flavor_resist = yes latria_flavor_restful_restraint = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
+	option = { name = latria_sexual_frustration_flavor.1143.c latria_flavor_reflect = yes latria_flavor_comfort = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+}
+
+latria_sexual_frustration_flavor.1144 = {
+	type = character_event
+	title = latria_sexual_frustration_flavor.1144.t
+	desc = latria_sexual_frustration_flavor.1144.desc
+	theme = party
+	override_icon = { reference = "gfx/interface/icons/latria_sexual_frustration_flavor.dds" }
+	override_background = { reference = feast }
+	left_portrait = { character = root animation = personality_amused }
+	# gate: has_trait = latria_wanton_madness
+	immediate = { latria_capture_flavor_severity = { LEVEL = 2 } }
+	option = { name = latria_sexual_frustration_flavor.1144.a latria_flavor_release = yes latria_flavor_honest_confession = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_release } } }
+	option = { name = latria_sexual_frustration_flavor.1144.b latria_flavor_resist = yes latria_flavor_courteous_withdrawal = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
+	option = { name = latria_sexual_frustration_flavor.1144.c latria_flavor_reflect = yes latria_flavor_good_company = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+}
+
+latria_sexual_frustration_flavor.1145 = {
+	type = character_event
+	title = latria_sexual_frustration_flavor.1145.t
+	desc = latria_sexual_frustration_flavor.1145.desc
+	theme = seduction
+	override_icon = { reference = "gfx/interface/icons/latria_sexual_frustration_flavor.dds" }
+	override_background = { reference = bedchamber }
+	left_portrait = { character = root animation = worry }
+	# gate: latria_has_venereal_disease = yes
+	immediate = { latria_capture_flavor_severity = { LEVEL = 2 } }
+	option = { name = latria_sexual_frustration_flavor.1145.a latria_flavor_release = yes latria_flavor_private_indulgence = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_release } } }
+	option = { name = latria_sexual_frustration_flavor.1145.b latria_flavor_resist = yes latria_flavor_private_restraint = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_resist } } }
+	option = { name = latria_sexual_frustration_flavor.1145.c latria_flavor_reflect = yes latria_flavor_comfort = yes ai_chance = { base = 0 modifier = { add = latria_ai_flavor_reflect } } }
+}

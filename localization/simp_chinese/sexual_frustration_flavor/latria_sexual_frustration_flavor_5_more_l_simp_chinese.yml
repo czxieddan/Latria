@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1440.a: "打破沉默，坦了这誓磨得有多薄。"
  latria_sexual_frustration_flavor.1440.b: "贴着冷石，把斋戒守过这一夜。"
  latria_sexual_frustration_flavor.1440.c: "翻开经文，让一个更清明的声音引我回去。"
+
+ latria_sexual_frustration_flavor.1441.t: "见血的布"
+ latria_sexual_frustration_flavor.1441.desc: "今夜改花刀描得更深了。收刀时手一抖，旧痕边上红了一圈，血把端来的水盆染了淡红。\n\n侍从端水进来，看见盆里的布条，问我手怎么了。我说划伤了，叫人出去。出门时回头看了一眼，我把袖子拉下来按住。\n\n那份渴念在见血之后也没散，它等着我缠好布条，等着我坐回床边。我把匣子推远些，坐着没动，天亮了才把布条解下来换。"
+ latria_sexual_frustration_flavor.1441.a: "把花刀推远，回房了结这份渴念。"
+ latria_sexual_frustration_flavor.1441.b: "说清伤处，叫人换了干净布条包扎。"
+ latria_sexual_frustration_flavor.1441.c: "坐着看天色发白，想这伤口瞒得过几日。"
+
+ latria_sexual_frustration_flavor.1442.t: "晃荡的袍子"
+ latria_sexual_frustration_flavor.1442.desc: "今日穿衣时袍子晃荡着，从肩上滑下去半寸。侍者扶我时手停了停，我当没看见，把衣襟拉紧。镜子里颧骨凸着，眼窝深着。\n\n廊下有人低声议论，我听见了自己的名字。回房关上门，那份渴念照样找上来，在这副空下来的身子里站着，不肯出去。\n\n我试着多吃些饭，端起碗放下。夜里照镜子还是那个人，我把帘子拉上，系紧腰带，坐着熬到更深。"
+ latria_sexual_frustration_flavor.1442.a: "对着镜中人把衣裳收紧，回房了结渴念。"
+ latria_sexual_frustration_flavor.1442.b: "叫人备下饭食，今夜早些歇下。"
+ latria_sexual_frustration_flavor.1442.c: "在灯下坐着量衣裳，想还能撑几日。"
+
+ latria_sexual_frustration_flavor.1443.t: "喊出的名字"
+ latria_sexual_frustration_flavor.1443.desc: "夜里热到了极处，我喊出了不该喊的名字。守夜的人在门外应了声，我捂住嘴，咳了起来，咳得整个人发虚。\n\n那人退了出去。热还没退，褥子湿了，我翻身时衣裳贴在背上凉一阵烫一阵。那份渴念在热里喊得比我还响。\n\n天亮前热退下去些。我披衣坐着，等守夜的人换班，盼着那人不记得夜里听见了什么。盼着的时候，手还按着喉咙。"
+ latria_sexual_frustration_flavor.1443.a: "趁热退时回房，了结了这份渴念。"
+ latria_sexual_frustration_flavor.1443.b: "换下湿衣躺好，今夜守着凉被歇下。"
+ latria_sexual_frustration_flavor.1443.c: "披衣坐在窗前，等天亮了再唤人进来。"
+
+ latria_sexual_frustration_flavor.1444.t: "瞒不住的气味"
+ latria_sexual_frustration_flavor.1444.desc: "布条缠不住那处了。气味先漏出来，满屋子都是，我推开窗，那味还跟着衣裳走。\n\n医者按住我的手腕，非要看。我站着没动，最后松了手，布条解开一角。那人看了很久，叫人去煎药。我站在门边，手按着布条，听见锅里的水响。\n\n那份渴念在药味里也没散，站在墙角看着我。我把窗关严些，等药煎好，端进来时我还没坐下。"
+ latria_sexual_frustration_flavor.1444.a: "叫人把药煎了，了结了这份渴念再睡。"
+ latria_sexual_frustration_flavor.1444.b: "应下医者的诊治，今夜不再瞒着。"
+ latria_sexual_frustration_flavor.1444.c: "坐在门边等药煎好，想这事传出去的路。"
+
+ latria_sexual_frustration_flavor.1445.t: "咽回去的话"
+ latria_sexual_frustration_flavor.1445.desc: "医者问我哪里不适，我站在门口，手按着袖里的药包。话到舌边，又咽了回去，只说昨日走得多了，乏得很。\n\n医者开了方子，我接过来点点头。出了门，药方攥在手心，那份渴念跟着我穿过回廊，一步也没落下。\n\n夜里我把方子看了三遍。药要连吃几日，我把方子折起来压在砚台下，明日再说。明日到了门口，大概还是这样。"
+ latria_sexual_frustration_flavor.1445.a: "回房把药煎上，了结了这份渴念再睡。"
+ latria_sexual_frustration_flavor.1445.b: "把方子收好，今夜忍着疼歇下。"
+ latria_sexual_frustration_flavor.1445.c: "坐在灯下把方子再看一遍，想明日的话。"

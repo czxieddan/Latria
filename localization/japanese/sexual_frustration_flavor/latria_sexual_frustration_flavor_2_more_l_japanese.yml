@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "抜け出して、一人で切先を逃がそう。"
  latria_sexual_frustration_flavor.1140.b: "長く跪き、毛にその働きをさせよう。"
  latria_sexual_frustration_flavor.1140.c: "本文を乞い、院長の目の下で読もう。"
+
+ latria_sexual_frustration_flavor.1141.t: "鈍い刃"
+ latria_sexual_frustration_flavor.1141.desc: "彫刻の小刀は鈍っている。刃は古い痕の上で渋く引きずり、通るたび引き裂く痛みがあり、血の粒が指の間を伝う。灯が揺れ、私はすぐに布で押さえ、戸の外に耳を澄ます。\n\n足音が通り過ぎ、遠ざかる。渇きは痛みの中で引くが、手を止めると同じ所で待っている。私は布で刃を拭う。刃先はこぼれている。もう一筋引けばさらに痛むだけだ。\n\n血が止まる頃にはまだ早い。私は布をきつく巻き、刀を匣の底へ押し込み、袖を下ろし、小腕に指を押し当て、力を入れることを恐れる。"
+ latria_sexual_frustration_flavor.1141.a: "鈍った刀をしまい、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1141.b: "傷をきつく巻き、衣のまま横になり、今夜はここまでとする。"
+ latria_sexual_frustration_flavor.1141.c: "消えゆく灯に引き裂かれた傷口を見て、いつ癒えるか考える。"
+
+ latria_sexual_frustration_flavor.1142.t: "襟の下"
+ latria_sexual_frustration_flavor.1142.desc: "宴に坐っている間、襟の下の瘡が衣擦れし、坐るほど熱くなる。人の話を聞くために頭を回すのが半拍遅れる。襟がずれてあの赤い部分を見られるのが怖いからだ。\n\n着替えを口実に席を離れる。回廊に人はいない。青銅の鏡の前で襟を一指分開いて見る。瘡の縁は赤く、触れれば痛い。薬粉を撒けばしばし痛むが、渇きはそれで散らない。\n\n席に戻ると、どこへ行ったのかと問われ、空気を吸いに行ったと答える。坐ると再びその所が引き、私は背筋を伸ばし杯を持ち上げて誤魔化す。"
+ latria_sexual_frustration_flavor.1142.a: "席を離れ自室に戻り瘡を手当てし、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1142.b: "衆に罪を請い、早く席を離れて自室に戻る。"
+ latria_sexual_frustration_flavor.1142.c: "回廊に坐って風に当たり、出てきた者と雑談する。"
+
+ latria_sexual_frustration_flavor.1143.t: "夜の潮熱"
+ latria_sexual_frustration_flavor.1143.desc: "夜中に熱で目覚め、寝具は湿り、部屋中汗の匂いがする。喉は砂のように乾く。暗がりで水を探り、半盃を手の甲にこぼす。冷たい。\n\n侍者が戸外から医者を呼ぶか問う。起こせば眠りを失うだけだと私は断る。横に戻っても熱く、枕はどの面を返しても湿っている。その渇きも熱の中で目覚め、汗と共に外へ湧く。\n\n空が白み始める頃、熱は少し退く。湿った被を押しのけ、床頭にもたれて坐り、衣がある程度乾くまで起き上がらない。"
+ latria_sexual_frustration_flavor.1143.a: "夜明け前に自室へ戻り、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1143.b: "濡れた衣を換え横になり、今夜は他に何も考えない。"
+ latria_sexual_frustration_flavor.1143.c: "衣を羽織り窓辺に坐り、朝の風に熱を少し運び去らせる。"
+
+ latria_sexual_frustration_flavor.1144.t: "誤った呼び名"
+ latria_sexual_frustration_flavor.1144.desc: "宴も三巡目、誰かがその名を口にしたとき、私は早すぎる返事をしてしまった。心の中で呟いている誤った名が口から出た。卓上が一瞬静まり、私は笑ってごまかし、冗談だと言う。\n\n自室に戻っても、その名は舌の上で回る。書物を写すことができない。文字は歪み、私はそれを塗り潰す。昼は平静を装えるが、夜には形が露れる。\n\n明日も同席せねばならない。その名を飲み込むと喉が痛むほどで、残るのは坐立不穏に夜明けを待つだけだ。"
+ latria_sexual_frustration_flavor.1144.a: "その名を言い切って、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1144.b: "席の者に罪を請い、酒のせいにして早めに退く。"
+ latria_sexual_frustration_flavor.1144.c: "相識の者と坐って話し、その名から話題を逸らす。"
+
+ latria_sexual_frustration_flavor.1145.t: "薬の匂い"
+ latria_sexual_frustration_flavor.1145.desc: "蒸しの薬気が部屋の半分を満たす。坐っていても立っていても落ち着かない。熱い薬水で息を呑み、木の縁を掴んで立ち、水蒸気が顔に当たる。医者は数日続けて洗うよう言い、私は承諾し、金をはらい、口外しないよう頼む。\n\n帰り道でも渇きは散らず、薬気の中でかえって重くなる。衣に薬の匂いが付き、誰かに嗅ぎつけられることを恐れて遠回りして帰る。\n\n寝る前、もう一度薬の包みを見に行く。金は払ったが、言葉は言えなかった。明日また来ねばならない。私は戸口にしばし立ち、それから入る。"
+ latria_sexual_frustration_flavor.1145.a: "自室に戻り薬を使い、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1145.b: "薬包をしまい、今夜は早く休む。"
+ latria_sexual_frustration_flavor.1145.c: "回廊に坐って風に当たり、部屋の薬気が散るまで待つ。"

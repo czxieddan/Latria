@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "Pójść do swojej izby i skończyć z tęsknotą."
  latria_sexual_frustration_flavor.1040.b: "Trwać w czuwaniu i pozwolić kamieniowi mnie mieć."
  latria_sexual_frustration_flavor.1040.c: "Leżeć w ciemności i pozwolić pociesze mnie znaleźć."
+
+ latria_sexual_frustration_flavor.1041.t: "Stare znaki"
+ latria_sexual_frustration_flavor.1041.desc: "Późno w nocy, gdy cały dom śpi, zamykam drzwi i wyjmuję mały rytowany nożyk. Ostrze ma grawerunki i nie jest ostre, a ja prowadzę je powoli wzdłuż starych blizn na przedramieniu. Pierwsze pociągnięcie wydobywa tylko kroplę krwi; przyciskam ją, a oddech mi się uspokaja.\n\nŻądza cichnie na chwilę w bólu. Świeca drży. Podciągam rękaw i patrzę, jak stare znaki stają się głębsze jeden po drugim. Ktoś przechodzi na zewnątrz, więc chowam nóż za siebie i czekam, aż kroki oddalą się, nim przejdę dalej.\n\nWycieram krew, owijam płótno, opuszczam rękaw. Jutro trzeba będzie stawić się przed ludźmi. Siedzę na brzegu łóżka, aż ręka przestanie drżeć, i dopiero wtedy się kładę."
+ latria_sexual_frustration_flavor.1041.a: "Schować rytowany nożyk do pudełka i zakończyć żądzę w mojej komnacie."
+ latria_sexual_frustration_flavor.1041.b: "Owinąć płótno, położyć się wcześnie i nie dotykać więcej noża."
+ latria_sexual_frustration_flavor.1041.c: "Przy świetle lampy oglądać stare znaki i myśleć, z którego roku jest każdy z nich."
+
+ latria_sexual_frustration_flavor.1042.t: "Bielizna"
+ latria_sexual_frustration_flavor.1042.desc: "Dziś rano wstaję, a bielizna ociera się tam i piecze jak oparzenie. Boli też, gdy siadam, i stoję chwilę, trzymając się brzegu stołu, nim zawiążę pasek.\n\nU uzdrowiciela mówię tylko, że boli mnie kręgosłup i nogi są zmęczone. Wracam z maścią schowaną w rękawie, dłoń spoconą nad monetami. Ktoś woła mnie na korytarzu. Odpowiadam, ale nie odważam się na długi krok.\n\nŻądza nie podąża za bólem z pokoju. W nocy, gdy leżę, ból wciąż tam jest, i przewracam się, wciskając róg kołdry pod siebie."
+ latria_sexual_frustration_flavor.1042.a: "Pójść do mojej komnaty, nałożyć maść i zakończyć żądzę przed snem."
+ latria_sexual_frustration_flavor.1042.b: "Schować maść w rękawie i przejść się po ogrodzie po chłód."
+ latria_sexual_frustration_flavor.1042.c: "Siedzieć na korytarzu, aż ból minie, i myśleć, której nocy go sprowadził."
+
+ latria_sexual_frustration_flavor.1043.t: "Twarz w lustrze"
+ latria_sexual_frustration_flavor.1043.desc: "Ubierając się przed lustrem, patrzę najpierw na twarz, potem na włosy. Cera żółknie z dnia na dzień, puder nie kryje cienia na kościach policzkowych, a ubrania wiszą luźno o palec w talii. Ktoś mówi, że widać po mnie spadek ciała. Uśmiecham się ponad to i nic nie mówię.\n\nW nocy żądza wcale nie jest mniejsza, lecz za dnia szybciej się męczę. Przy czesaniu boli mnie ramię, i zmieniam rękę i idę dalej. Postać w lustrze patrzy na mnie, i zaciągam zasłonę.\n\nUbrania trzeba jeszcze zwęzić. Biorąc szycie, przypominam sobie, jak dobrze ta szata leżała w zeszłym roku. Ręka zatrzymuje się, potem znów znajduje igłę."
+ latria_sexual_frustration_flavor.1043.a: "Zaciągnąć ubrania przed lustrem i zakończyć żądzę w mojej komnacie."
+ latria_sexual_frustration_flavor.1043.b: "Kazać przynieść więcej jedzenia i położyć się wcześnie dziś wieczór."
+ latria_sexual_frustration_flavor.1043.c: "Obrócić lustro twarzą do ściany i leżeć bez rozbierania się, myśląc o dawnym wyglądzie."
+
+ latria_sexual_frustration_flavor.1044.t: "Ciaśniej owinąć"
+ latria_sexual_frustration_flavor.1044.desc: "Głęboki, nabrzmiały ból, i nie odważam się na długi krok przy chodzeniu. Przed wyjściem owijam dwie warstwy płótna więcej, bojąc się, że przy długim siedzeniu przesiąknie i poplami ubranie. Uzdrowiciel pyta, a ja mówię tylko, że stara rana się zaostrzyła.\n\nPrzy stole długo nie wytrzymuję. Po dwóch rundach wina żegnam się, uśmiecham do rąk, które chciałyby mnie powstrzymać przy framudze, i mówię, że droga jeszcze daleka. Na korytarzu ból wnika jeszcze cal głębiej, i opieram się o filar, aż zdołam iść prosto."
+ latria_sexual_frustration_flavor.1044.a: "Pożegnać się, pójść do komnaty, położyć lekarstwo i zakończyć żądzę."
+ latria_sexual_frustration_flavor.1044.b: "Przeprosić przy stole i odejść cichą drogą."
+ latria_sexual_frustration_flavor.1044.c: "Pójść do komnaty po książkę i czytać powoli przez ból."
+
+ latria_sexual_frustration_flavor.1045.t: "Cisza w bólu"
+ latria_sexual_frustration_flavor.1045.desc: "Kiedy kładę maść, wstrzymuję oddech. Rozprowadza się, a ból skręca róg w głębi. Gdy ten ból mija, żądza cichnie na chwilę, i siedzę przy ścianie z dłonią wciąż na kolanie.\n\nTego nie da się wyrazić słowami. Ból i ta żądza są poplątane, i nie umiem nic odpowiedzieć, gdy pytają. Uzdrowiciel bierze mnie za bojącego się zioła i każe mi odpocząć. Potakuję.\n\nDrzwi są zamknięte, a zapach lekarstwa zostaje w pokoju. Cisza odchodzi wolniej, niż przyszła. Podnoszę dłoń z kolana, potem przyciskam ją z powrotem."
+ latria_sexual_frustration_flavor.1045.a: "Schować maść i zakończyć żądzę w mojej komnacie."
+ latria_sexual_frustration_flavor.1045.b: "Owinąć płótno, położyć się na odpoczynek i zostawić maść na dziś wieczór."
+ latria_sexual_frustration_flavor.1045.c: "Siedzieć przy ścianie chwilę i pozwolić ciszy potrwać jeszcze odrobinę."

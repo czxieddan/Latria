@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "Aller à ma chambre et en finir avec le désir."
  latria_sexual_frustration_flavor.1040.b: "Garder la veille et laisser la pierre me prendre."
  latria_sexual_frustration_flavor.1040.c: "Rester dans le noir et laisser le réconfort me trouver."
+
+ latria_sexual_frustration_flavor.1041.t: "Les anciennes marques"
+ latria_sexual_frustration_flavor.1041.desc: "Tard dans la nuit, la maison endormie, je ferme la porte et je prends le petit couteau gravé. La lame est peu tranchante. Je la promène lentement sur les anciennes cicatrices de mon avant-bras. Le premier passage ne fait venir qu'une perle de sang ; je la presse et ma respiration se calme.\n\nLe désir se tait un moment dans la douleur. La chandelle vacille. Je retrousse ma manche et je regarde les anciennes marques se creuxr une à une. Quelqu'un passe dehors ; je cache le couteau derrière moi et j'attends que les pas s'éloignent pour continuer.\n\nJ'essuie le sang, je serre le linge, je rabaisse la manche. Demain il y a des gens à voir. Assis au bord du lit, j'attends que ma main cesse de trembler avant de me coucher."
+ latria_sexual_frustration_flavor.1041.a: "Ranger le couteau gravé dans son écrin et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1041.b: "Serrer le linge, me coucher tôt et ne plus toucher au couteau."
+ latria_sexual_frustration_flavor.1041.c: "Regarder les anciennes marques à la lampe et penser à l'année de chacune."
+
+ latria_sexual_frustration_flavor.1042.t: "Le linge"
+ latria_sexual_frustration_flavor.1042.desc: "Ce matin en me levant, le linge de corps frotte là et pique comme une brûlure. Assis, cela tire aussi, et je reste un moment à tenir le bord de la table avant de pouvoir nouer ma ceinture.\n\nChez le guérisseur, je dis seulment que le dos me fait mal et que les jambes sont fatigués. J'en reviens avec l'onguent caché dans ma manche, la paume moite sur les pièces. Quelqu'un m'appelle dans le couloir ; je réponds, sans oser un grand pas.\n\nLe désir ne suit pas la douleur hors de la pièce. La nuit, couché, la douleur est encore là, et je me tourne en pressant la couverture sous moi."
+ latria_sexual_frustration_flavor.1042.a: "Aller à ma chambre, mettre l'onguent et en finir avec le désir avant de dormir."
+ latria_sexual_frustration_flavor.1042.b: "Cacher l'onguent dans ma manche et marcher au jardin pour le frais."
+ latria_sexual_frustration_flavor.1042.c: "M'asseoir dans le couloir jusqu'à ce que la douleur passe, en pensant à quelle nuit l'a apportée."
+
+ latria_sexual_frustration_flavor.1043.t: "Le visage dans la glace"
+ latria_sexual_frustration_flavor.1043.desc: "En m'habillant devant la glace, je regarde le visage avant la coiffure. Mon teint jaunit jour après jour, la poudre ne couvre pas l'ombre aux pommettes, et mes vêtements pendent larges d'un doigt à la taille. On dit que j'ai maigri ; je souris et ne réponds rien.\n\nLa nuit, le désir n'est pas moindre, mais le jour je me fatigue la première. Le bras me fait mal à me coiffer ; je change de main et je continue. La figure dans la glace me regarde ; je tire le rideau.\n\nIl faut encore reprendre les vêtements. En prenant l'aiguille, je me souviens comme cette robe allait bien l'an dernier. Ma main s'arrête, puis retrouve l'aiguille."
+ latria_sexual_frustration_flavor.1043.a: "Serrer les vêtements devant la glace et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1043.b: "Faire apporter plus de nourriture et me coucher tôt ce soir."
+ latria_sexual_frustration_flavor.1043.c: "Tourner la glace contre le mur et m'allonger habillé, en pensant à mon air d'avant."
+
+ latria_sexual_frustration_flavor.1044.t: "Serrer davantage"
+ latria_sexual_frustration_flavor.1044.desc: "Une douleur gonflée au fond de moi, et je n'ose pas un grand pas en marchant. Avant de sortir, je serre deux couches de linge en plus, de peur que cela ne suinte en restant assis longtemps et ne tache mes habits. Le guérisseur demande ; je dis seulment qu'une vieille blessure s'est rouverte.\n\nJe ne tiens pas longtemps à table. Après deux tours de vin, je prends congé, je souris aux mains qui voudraient me retenir près du chambranle, et je dis que la route est encore longue. Dans le couloir, la douleur gagne un pouce plus profond, et je m'appuie à un pilier jusqu'à marcher droit.\n\nLa nuit, le désir remonte et s'arrête près de la douleur. Il ne part pas, il ne se dissipe pas. Je serre le bandage davantage."
+ latria_sexual_frustration_flavor.1044.a: "Prendre congé, aller à ma chambre, mettre le médicament et en finir avec le désir."
+ latria_sexual_frustration_flavor.1044.b: "M'excuser auprès de la table et partir par le chemin tranquille."
+ latria_sexual_frustration_flavor.1044.c: "Aller chercher un livre dans ma chambre et lire lentement dans la douleur."
+
+ latria_sexual_frustration_flavor.1045.t: "Le calme dans la douleur"
+ latria_sexual_frustration_flavor.1045.desc: "Quand l'onguent s'étale, je retiens mon souffle. Il s'étend et la douleur tourne un coin au fond. Cette douleur passée, le désir se tait un moment, et je reste assis contre le mur, la main encore sur le genou.\n\nCela ne se dit pas. La douleur et ce désir sont mêlés, et je ne saurais rien répondre si l'on demandait. Le guérisseur me prend pour craignant l'herbe et me dit de me reposer. J'acquiesce.\n\nLa porte est fermée et l'odeur du médicament reste dans la pièce. Le calme part plus lentement qu'il n'est venu. Je lève la main de mon genou, puis je la repose dessus."
+ latria_sexual_frustration_flavor.1045.a: "Ranger l'onguent et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1045.b: "Serrer le linge, m'allonger pour me reposer et laisser l'onguent ce soir."
+ latria_sexual_frustration_flavor.1045.c: "Rester assis contre le mur un moment et laisser le calme durer un peu plus."

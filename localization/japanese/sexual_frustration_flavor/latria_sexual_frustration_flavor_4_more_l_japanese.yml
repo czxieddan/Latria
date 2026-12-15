@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1340.a: "抜け出して、一人で切先を逃がそう。"
  latria_sexual_frustration_flavor.1340.b: "長く跪き、毛にその働きをさせよう。"
  latria_sexual_frustration_flavor.1340.c: "本文を乞い、院長の目の下で読もう。"
+
+ latria_sexual_frustration_flavor.1341.t: "滑った刃"
+ latria_sexual_frustration_flavor.1341.desc: "今夜、刀が滑った。花刀は古い痕を描かず滑り落ち、新しい傷口を開いた。血が湧き、手で覆うと指の間から下へ流れる。二層の布を巻いても二層目まで染み込んだ。\n\n痛みで真っ直ぐ坐れない。夜、傷処は熱を持ち、私は布を押さえ戸外の更鼓を聞く。人を呼ぶことは決してできない。刀は匣の中にあり、問われても答えられない。\n\n夜明け前に血は止まる。袖を下ろすとその所を擦り、私は息を呑み、布を一穴きつく結び、侍者が入るのを坐って待つ。"
+ latria_sexual_frustration_flavor.1341.a: "刀を匣の底に収め、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1341.b: "傷処をきつく巻き衣のまま横になり、夜明けまで見守って包帯を換える。"
+ latria_sexual_frustration_flavor.1341.c: "空が白むまで坐り、この傷口が何日で閉じるか数える。"
+
+ latria_sexual_frustration_flavor.1342.t: "頸の赤い瘡"
+ latria_sexual_frustration_flavor.1342.desc: "今日襟が一度ずれ、頸側の赤い瘡が外に露れた。席で誰かが一息長く見て、散席のとき回廊で私の首について言う声が聞こえた。\n\n蚊に刺されたと口実し、襟を立てて隠す。薬粉は袖に携え、車に乗るなり撒く。痛みで首を伸ばす。その渇きは痛みにも退かず、噂と共に巡る。\n\n夜、青銅の鏡に向かうと赤はまだ赤い。私は襟を最上の穴まで留め、横になる頃には首が固く、身を返すことができない。"
+ latria_sexual_frustration_flavor.1342.a: "自室に戻り瘡を手当てし、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1342.b: "席の者に罪を請い、城に入る前に帰府して隠す。"
+ latria_sexual_frustration_flavor.1342.c: "相識の者と坐って話し、頸口を厳しく隠す。"
+
+ latria_sexual_frustration_flavor.1343.t: "木に倚って立つ"
+ latria_sexual_frustration_flavor.1343.desc: "半日の道を歩く頃には、奥の痛みが波のように内へ鑽る。車が止まると、私は木を掴んで長く立ち、脚は力が入らず額に汗が浮く。\n\n隊の者が扶けに来る。私は手を振り、立っていればよいと言う。歩くとき大きく足を出せず、一歩ずつ移る。布は衣の中で貼り付き、長く歩けば湿り、染み出すのが怖い。\n\n夜に休む頃も、その渇きは痛みの中に塞がり去らない。私は木に寄りかかり、水嚢を持ち上げてまた置き、最後には布をきつく巻き直すだけだ。"
+ latria_sexual_frustration_flavor.1343.a: "隊が休む間に帳へ行き、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1343.b: "痛みを堪えて隊に追いつき、今日の道を終わらせる。"
+ latria_sexual_frustration_flavor.1343.c: "道端に坐って荷を整え、隊が十分休むまで待ってから進む。"
+
+ latria_sexual_frustration_flavor.1344.t: "間違った字"
+ latria_sexual_frustration_flavor.1344.desc: "真夜中を過ぎて写す中、文字が途中で行を誤った。その名を経文の中に書いてしまっていたのだ。書き終わって初めて気づき、すぐに爪で削ぐ。紙面は削った所が毛羽立つ。\n\n墨の跡はまだそこにある。その一頁を折って冊子の後ろに挟む。明日提出すれば隠しきれないだろう。手がひどく震え、私は筆を置き、案前に坐って自分の脈を聞く。\n\n静かな夜にはその渇きが最も去りたがらない。私は灯を明るくし、頭から書き直し、夜明けまで写し続ける。手は墨だらけだ。"
+ latria_sexual_frustration_flavor.1344.a: "書き誤った一頁を言い、その渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1344.b: "案前に守り経頁を書き終える。誤りは明日に回す。"
+ latria_sexual_frustration_flavor.1344.c: "冊子を閉じて坐り思い、静まってから続きを写す。"
+
+ latria_sexual_frustration_flavor.1345.t: "どちらの痛み"
+ latria_sexual_frustration_flavor.1345.desc: "刀傷の痛みと奥の痛みが一処に混ざり合い、一時どちらが痛むのか分からなくなる。坐ると両方が引く。私は小腕を押さえ、次に腰側を押さえ、どちらも離すことができない。\n\n以前は痛みで渇きを抑えることが効いた。今は二つの痛みが絡み合い、抑えもせず、分けることもできない。薬膏は袖の中で溶け、私は取り出して戻す。人に見られるのが怖いからだ。\n\n夜更け、私は壁に寄りかかり坐る。その渇きは二つの痛みの間に立ち、どちらへも行かない。私は布をきつく結び、蝋燭が耐えられなくなるまで坐ってから横になる。"
+ latria_sexual_frustration_flavor.1345.a: "薬膏を塗り、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1345.b: "二処の布を巻き、衣のまま横になり、今夜は休む。"
+ latria_sexual_frustration_flavor.1345.c: "壁に寄りかかり痛みの退くを待ち、明日どう隠すか思う。"

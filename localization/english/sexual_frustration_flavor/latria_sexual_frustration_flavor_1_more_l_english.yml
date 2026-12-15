@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "Go to my chamber and be done with the wanting."
  latria_sexual_frustration_flavor.1040.b: "Keep the vigil and let the stone have me."
  latria_sexual_frustration_flavor.1040.c: "Lie in the dark and let the comfort find me."
+
+ latria_sexual_frustration_flavor.1041.t: "Old Marks"
+ latria_sexual_frustration_flavor.1041.desc: "Late at night, when the house has gone to bed, I shut the door and take out the little flowered knife. The blade has engraving on it and is not keen, and I trace it slowly along the old scars on my forearm. The first pass raises only a bead of blood, and I press it down and my breathing slows.\n\nThe wanting goes quiet for a while inside the pain. The candle wavers. I push my sleeve up and watch the old marks deepen one by one. Someone passes outside, and I draw the knife behind me and wait until the steps are gone before I go on.\n\nI wipe the blood away, wind the cloth on, and pull the sleeve down. There are people to face tomorrow. I sit on the edge of the bed until my hand stops shaking, then lie down."
+ latria_sexual_frustration_flavor.1041.a: "Put the flowered knife away in its box and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1041.b: "Wind the cloth tight, turn in early, and leave the knife alone."
+ latria_sexual_frustration_flavor.1041.c: "Look at the old marks by lamplight and think of the year each one came from."
+
+ latria_sexual_frustration_flavor.1042.t: "The Linen"
+ latria_sexual_frustration_flavor.1042.desc: "I get up this morning and my underlinen rubs there and it stings like a burn. It pulls when I sit, too, and I stand holding the table edge a while before I can tie my belt.\n\nAt the healer's I say only that my back aches and my legs are tired. I come away with the salve tucked in my sleeve, my palm sweating over the coins. Someone calls to me in the corridor. I answer, but I do not dare a long stride.\n\nThe wanting does not follow the pain out of the room. When I lie down at night the pain is still there, and I turn over and press the coverlet down under me."
+ latria_sexual_frustration_flavor.1042.a: "Go to my chamber, put the salve on, and be done with the wanting before sleep."
+ latria_sexual_frustration_flavor.1042.b: "Tuck the salve in my sleeve and walk the garden for cool air."
+ latria_sexual_frustration_flavor.1042.c: "Sit in the corridor until the pain passes and think of which night brought it."
+
+ latria_sexual_frustration_flavor.1043.t: "The Face in the Glass"
+ latria_sexual_frustration_flavor.1043.desc: "Dressing before the mirror, I look at the face before the hair. My color has yellowed day by day, powder will not cover the shadow at my cheekbones, and my clothes hang a finger loose at the waist. Someone says I have thinned. I smile past it and say nothing.\n\nAt night the wanting is not lessened at all, but by day I tire first. My arm aches combing my hair and I change hands and go on. The figure in the glass watches me, and I draw the curtain across.\n\nThe clothes still need taking in. When I pick up the needlework I remember how this gown fit last year. My hand stops, then finds the needle again."
+ latria_sexual_frustration_flavor.1043.a: "Tighten the clothes before the glass and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1043.b: "Have extra food brought in and turn in early tonight."
+ latria_sexual_frustration_flavor.1043.c: "Turn the mirror to the wall and lie down dressed, thinking of how I looked before."
+
+ latria_sexual_frustration_flavor.1044.t: "Bound Tighter"
+ latria_sexual_frustration_flavor.1044.desc: "There is a swelling pain deep in me, and I do not dare a long stride when I walk. Before I go out I wind on two extra layers of cloth, afraid it will seep sitting long and stain my clothes. The healer asks, and I say only that an old hurt has flared.\n\nI do not sit long at table. After two rounds of wine I take my leave, smile at the hands that would keep me by the doorframe, and say the road is still far. In the corridor the pain works another inch deeper, and I lean on a pillar until I can walk steady.\n\nAt night the wanting climbs back and stops beside the pain. It does not go, and it does not scatter. I draw the binding tighter."
+ latria_sexual_frustration_flavor.1044.a: "Take my leave, go to my chamber, put the medicine on, and finish with the wanting."
+ latria_sexual_frustration_flavor.1044.b: "Apologize to the table and leave by the quiet way."
+ latria_sexual_frustration_flavor.1044.c: "Fetch a book in my chamber and read slowly through the pain."
+
+ latria_sexual_frustration_flavor.1045.t: "Quiet in the Pain"
+ latria_sexual_frustration_flavor.1045.desc: "When the salve goes on I catch my breath. It spreads and the pain turns a corner deep inside. Once that pain has passed, the wanting goes quiet for a moment, and I sit against the wall with my hand still on my knee.\n\nThere is no putting this into words. The pain and that wanting are tangled together, and I could answer nothing if I were asked. The healer takes me for fearing the herb and tells me to rest. I nod.\n\nThe door is shut and the smell of the medicine stays in the room. The quiet leaves slower than it came. I lift my hand from my knee, then press it back down."
+ latria_sexual_frustration_flavor.1045.a: "Put the salve away and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1045.b: "Wind the cloth on, lie down to rest, and leave the salve alone tonight."
+ latria_sexual_frustration_flavor.1045.c: "Sit against the wall a while and let the quiet stay a little longer."

@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1440.a: "Rompre le silence et confesser combien le vœu s'est usé mince."
  latria_sexual_frustration_flavor.1440.b: "Presser la pierre froide et garder le jeûne la nuit durant."
  latria_sexual_frustration_flavor.1440.c: "Ouvrir les dévotions et laisser une voix plus sage me ramener."
+
+ latria_sexual_frustration_flavor.1441.t: "Le linge sanglant"
+ latria_sexual_frustration_flavor.1441.desc: "Cette nuit le couteau gravé retrace plus profond. En le reposant, ma main se secoue, et un cercle rouge s'étend au bord de l'ancienne cicatrice, et le sang pâlit l'eau du bassin qu'on m'a apporté.\n\nLe suivant entre avec l'eau, voit le linge dans le bassin, et demande ce qu'a ma main. Je dis que je me suis coupée et je le renvoie. À la porte, il regarde une fois en arrière, et je rabaisse ma manche en pressant.\n\nLe désir ne s'est pas dissipé après le sang. Il attend que je serre le linge, attend que je me rasseye près du lit. Je pousse l'écrin plus loin et je reste assis sans bouger, et seulment à l'aube je défais le linge pour le changer."
+ latria_sexual_frustration_flavor.1441.a: "Pousser le couteau gravé plus loin et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1441.b: "Dire nettement la plaie et faire apporter un linge propre pour la panser."
+ latria_sexual_frustration_flavor.1441.c: "Rester assis à regarder le ciel blanchir, comptant les jours où cette plaie peut rester cachée."
+
+ latria_sexual_frustration_flavor.1442.t: "La robe qui pend"
+ latria_sexual_frustration_flavor.1442.desc: "Aujourd'hui, en m'habillant, ma robe pend lâche et glisse d'un demi-pouce de mon épaule. Le servant qui me soutient s'arrête la main dessous. Je fais semblant de ne pas voir, je serre le devant. Dans la glace, mes pommettes saillent et mes orbites sont profondes.\n\nDans le couloir, quelqu'un parle bas, et j'entends mon nom. Je rentre et je ferme la porte, et le désir vient tout pareil, debout dans ce corps vidé de moi et refusant de partir.\n\nJ'essaie de manger davantage. Je soulève le bol et je le repose. La nuit, la glace montre la même personne, et je tire le rideau, je serre ma ceinture, et je reste assis à passer les heures qui s'approfondissent."
+ latria_sexual_frustration_flavor.1442.a: "Serrer mes vêtements devant la glace et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1442.b: "Faire apporter de la nourriture, et me coucher tôt ce soir."
+ latria_sexual_frustration_flavor.1442.c: "M'asseoir sous la lampe à mesurer les vêtements, en pensant combien de jours je tiendrai."
+
+ latria_sexual_frustration_flavor.1443.t: "Le nom crié"
+ latria_sexual_frustration_flavor.1443.desc: "La nuit, la chaleur au comble, je crie le nom qu'il ne faut pas crier. Le guet répond derrière la porte. Je me couvre la bouche et je tousse jusqu'à en être creux.\n\nCette personne se retire. La chaleur n'est pas partie. Les draps sont mouillés, et en me tournant mes habits collent à mon dos, frais un instant, chauds le suivant. Le désir dans la chaleur crie plus fort que moi.\n\nAvant l'aube, la chaleur baisse un peu. Enveloppée, je reste assis à attendre la relève du guet, espérant que cette personne ne se souvienne pas de ce qui s'est entendu la nuit. L'espérant, ma main reste à ma gorge."
+ latria_sexual_frustration_flavor.1443.a: "Tandis que la chaleur baisse, aller à ma chambre et en finir avec le désir."
+ latria_sexual_frustration_flavor.1443.b: "Changer d'habits mouillés, m'allonger, et me reposer sous une couverture fraîche cette nuit."
+ latria_sexual_frustration_flavor.1443.c: "M'asseoir enveloppé à la fenêtre jusqu'au jour, puis appeler quelqu'un."
+
+ latria_sexual_frustration_flavor.1444.t: "Une odeur qui ne se cache pas"
+ latria_sexual_frustration_flavor.1444.desc: "Le bandage ne peut plus tenir cet endroit. L'odeur s'échappe la première, remplissant la pièce, et j'ouvre la fenêtre et elle suit mes habits.\n\nLe guérisseur me tient le poignet et insiste pour voir. Je me tiens sans bouger, et à la fin j'acquiesce pour qu'il regarde. Il regarde longtemps et envoie faire une décoction. Je me tiens près de la porte, la main sur le bandage, écoutant l'eau sonner dans le pot.\n\nLe désir ne s'est pas dissipé dans l'odeur du remède. Il se tient dans le coin à me regarder. Je ferme la fenêtre hermétiquement et j'attends la décoction. Quand on l'apporte, je ne suis toujours pas assis."
+ latria_sexual_frustration_flavor.1444.a: "Le laisser faire la décoction et en finir avec le désir avant de dormir."
+ latria_sexual_frustration_flavor.1444.b: "Accepter le traitement du guérisseur et ne plus rien cacher cette nuit."
+ latria_sexual_frustration_flavor.1444.c: "M'asseoir près de la porte jusqu'à la décoction, en pensant au chemin de cette parole."
+
+ latria_sexual_frustration_flavor.1445.t: "Les mots ravalés"
+ latria_sexual_frustration_flavor.1445.desc: "Le guérisseur demande où cela me trouble. Je me tiens dans l'embrasure, la main sur le paquet de remède dans ma manche. Les mots atteignent ma langue et je les ravale, et je dis seulment que la route d'hier m'a fatigué, que je suis las.\n\nIl écrit une ordonnance. Je la prends et j'acquiesce. Dehors dans le couloir, le désir me suit tout le long, pas un pas derrière.\n\nLa nuit, je lis l'ordonnance trois fois. Le remède doit se prendre plusieurs jours. Je la plie et la glisse sous l'encrier. Demain, peut-être. Demain à la porte, ce sera vraisemblablement pareil."
+ latria_sexual_frustration_flavor.1445.a: "Aller à ma chambre, faire la décoction et en finir avec le désir avant de dormir."
+ latria_sexual_frustration_flavor.1445.b: "Ranger l'ordonnance et me reposer dans la douleur cette nuit."
+ latria_sexual_frustration_flavor.1445.c: "M'asseoir sous la lampe à relire l'ordonnance, en pensant aux mots de demain."

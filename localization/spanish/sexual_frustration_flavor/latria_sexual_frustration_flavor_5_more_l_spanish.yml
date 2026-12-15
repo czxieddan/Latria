@@ -180,3 +180,33 @@
  latria_sexual_frustration_flavor.1440.a: "Romper el silencio y confesar cuán gastado está el voto."
  latria_sexual_frustration_flavor.1440.b: "Apretarme a la piedra fría y guardar el ayuno toda la noche."
  latria_sexual_frustration_flavor.1440.c: "Abrir las devociones y dejar que una voz más sabia me guíe de vuelta."
+
+ latria_sexual_frustration_flavor.1441.t: "El paño ensangrentado"
+ latria_sexual_frustration_flavor.1441.desc: "Esta noche el cuchillo grabado repasa más hondo. Al dejarlo, la mano me tiembla, y un aro rojo se extiende al borde de la vieja cicatriz, y la sangre tiñe de rosa pálido el agua de la palangana que me trajeron.\n\nEl asistente entra con el agua, ve el paño en la palangana y pregunta qué le pasa a mi mano. Digo que me corté y lo mando fuera. En la puerta mira una vez atrás, y yo bajo la manga y aprieto.\n\nEl deseo no se ha dispersado tras la sangre. Espera a que ciña el paño, espera a que me siente de nuevo junto a la cama. Empujo la caja más lejos y me quedo sentado sin moverme, y solo al amanecer deshago el paño para cambiarlo."
+ latria_sexual_frustration_flavor.1441.a: "Apartar más el cuchillo grabado y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1441.b: "Decir con claridad la herida y hacer traer un paño limpio para vendarla."
+ latria_sexual_frustration_flavor.1441.c: "Sentarme mirando blanquear el cielo, calculando cuántos días puede ocultarse esta herida."
+
+ latria_sexual_frustration_flavor.1442.t: "El manto colgante"
+ latria_sexual_frustration_flavor.1442.desc: "Hoy al vestirme el manto cuelga flojo y resbala media pulgada de mi hombro. El asistente que me sostiene se detiene con la mano debajo. Finjo no ver, aprieto el frente. En el espejo mis pómulos sobresalen y mis cuencas están hondas.\n\nEn el pasillo alguien habla bajo, y oigo mi propio nombre. Entro y cierro la puerta, y el deseo viene igual, de pie en este cuerpo vacío mío y negándose a marchar.\n\nIntento comer más. Levanto el cuenco y lo bajo. De noche el espejo muestra a la misma persona, y corro la cortina, aprieto mi cinturón y me quedo sentado aguantando las horas que se ahondan."
+ latria_sexual_frustration_flavor.1442.a: "Ajustar mi ropa ante el espejo y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1442.b: "Hacer traer comida y acostarme temprano esta noche."
+ latria_sexual_frustration_flavor.1442.c: "Sentarme a la lámpara midiendo la ropa, pensando cuántos días resistiré."
+
+ latria_sexual_frustration_flavor.1443.t: "El nombre gritado"
+ latria_sexual_frustration_flavor.1443.desc: "De noche el calor llega a su cima y grito el nombre que no debo gritar. La guardia nocturna responde tras la puerta. Me cubro la boca y toso hasta quedar hueco.\n\nEsa persona se retira. El calor no se ha ido. La ropa de cama está mojada, y al girar mi ropa se pega a mi espalda, un instante fría, al siguiente caliente. El deseo en el calor grita más fuerte que yo.\n\nAntes del amanecer el calor afloja un poco. Envuelta, me quedo sentado esperando el relevo de la guardia, deseando que esa persona no recuerde lo oído en la noche. Deseándolo, la mano permanece en mi garganta."
+ latria_sexual_frustration_flavor.1443.a: "Mientras el calor afloja, ir a mi cámara y acabar con el deseo."
+ latria_sexual_frustration_flavor.1443.b: "Cambiarme la ropa mojada, acostarme y descansar bajo una manta fresca esta noche."
+ latria_sexual_frustration_flavor.1443.c: "Sentarme envuelto a la ventana hasta la luz, y entonces llamar a alguien."
+
+ latria_sexual_frustration_flavor.1444.t: "Un olor que no se oculta"
+ latria_sexual_frustration_flavor.1444.desc: "El vendaje ya no puede sostener ese lugar. El olor se filtra primero, llenando la habitación, y abro la ventana y sigue a mi ropa.\n\nEl curandero sujeta mi muñeca y exige ver. Me quedo inmóvil de pie, y al fin asiento para que mire. Mira largo rato y manda a cocer una decocción. Me quedo junto a la puerta, la mano en el vendaje, escuchando sonar el agua en la olla.\n\nEl deseo no se ha dispersado en el olor de la medicina. Se mantiene en el rincón mirándome. Cierro la ventana hermética y espero a que la decocción esté lista. Cuando la traen, aún no me he sentado."
+ latria_sexual_frustration_flavor.1444.a: "Dejar que cueza la medicina y acabar con el deseo antes de dormir."
+ latria_sexual_frustration_flavor.1444.b: "Aceptar el tratamiento del curandero y no ocultar nada esta noche."
+ latria_sexual_frustration_flavor.1444.c: "Sentarme junto a la puerta hasta que la medicina esté cocida, pensando en el camino que seguirá esta palabra."
+
+ latria_sexual_frustration_flavor.1445.t: "Las palabras tragadas"
+ latria_sexual_frustration_flavor.1445.desc: "El curandero pregunta dónde me molesta. Me quedo en el quicio con la mano en el paquete de medicina en la manga. Las palabras llegan a mi lengua y las trago, y solo digo que el camino de ayer me cansó, que estoy rendido.\n\nEscribe una receta. La tomo y asiento. Fuera en el pasillo, el deseo me sigue todo el camino, ni un paso detrás.\n\nDe noche leo la receta tres veces. La medicina hay que tomarla varios días. La doblo y la aprieto bajo el tintero. Mañana, quizá. Mañana en la puerta, probablemente será igual."
+ latria_sexual_frustration_flavor.1445.a: "Ir a mi cámara, cocer la medicina y acabar con el deseo antes de dormir."
+ latria_sexual_frustration_flavor.1445.b: "Guardar la receta y descansar a través del dolor esta noche."
+ latria_sexual_frustration_flavor.1445.c: "Sentarme a la lámpara releyendo la receta, pensando en las palabras de mañana."

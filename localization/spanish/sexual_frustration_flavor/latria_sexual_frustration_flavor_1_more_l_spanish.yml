@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "Ir a mi cámara y acabar con el querer."
  latria_sexual_frustration_flavor.1040.b: "Mantener la vigilia y dejar que la piedra me tenga."
  latria_sexual_frustration_flavor.1040.c: "Quedarme en lo oscuro y dejar que el consuelo me encuentre."
+
+ latria_sexual_frustration_flavor.1041.t: "Viejas marcas"
+ latria_sexual_frustration_flavor.1041.desc: "Tarde en la noche, con la casa dormida, cierro la puerta y tomo el pequeño cuchillo grabado. La hoja tiene grabados y no está afilada, y la paso despacio sobre las viejas cicatrices de mi antebrazo. La primera pasada solo hace brotar una perla de sangre; la aprieto y mi respiración se calma.\n\nEl deseo se calla un rato dentro del dolor. La vela vacila. Subo la manga y veo cómo las viejas marcas se ahondan una a una. Alguien pasa fuera, y yo escondo el cuchillo tras de mí y espero a que los pasos se alejen para seguir.\n\nLimpio la sangre, ciño el paño y bajo la manga. Mañana hay gente que ver. Me siento al borde de la cama hasta que la mano deja de temblar, y entonces me acuesto."
+ latria_sexual_frustration_flavor.1041.a: "Guardar el cuchillo grabado en su caja y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1041.b: "Ceñir bien el paño, acostarme temprano y no tocar más el cuchillo."
+ latria_sexual_frustration_flavor.1041.c: "Mirar las viejas marcas a la luz de la lámpara y pensar en el año de cada una."
+
+ latria_sexual_frustration_flavor.1042.t: "La ropa interior"
+ latria_sexual_frustration_flavor.1042.desc: "Esta mañana al levantarme, la ropa interior me roza allí y escuece como una quemadura. Al sentarme también tira, y me quedo un rato aferrado al borde de la mesa antes de poder anudarme el cinturón.\n\nEn casa del curandero solo digo que me duele la espalda y que tengo las piernas cansados. Vuelvo con el ungüento guardado en la manga, la palma sudorosa sobre las monedas. Alguien me llama en el pasillo. Respondo, pero no me atrevo a dar un paso largo.\n\nEl deseo no sigue al dolor fuera de la habitación. De noche, acostado, el dolor sigue ahí, y me doy la vuelta apretando la manta bajo mí."
+ latria_sexual_frustration_flavor.1042.a: "Ir a mi cámara, aplicarme el ungüento y acabar con el deseo antes de dormir."
+ latria_sexual_frustration_flavor.1042.b: "Guardar el ungüento en la manga e ir al jardín a buscar el fresco."
+ latria_sexual_frustration_flavor.1042.c: "Sentarme en el pasillo hasta que pase el dolor y pensar en qué noche lo trajo."
+
+ latria_sexual_frustration_flavor.1043.t: "El rostro en el espejo"
+ latria_sexual_frustration_flavor.1043.desc: "Al vestirme ante el espejo, miro primero la cara y luego el pelo. Mi color amarillea día a día, el polvo no cubre la sombra de los pómulos y mi ropa cuelga un dedo floja en la cintura. Alguien dice que he adelgazado. Sonrío por encima y no digo nada.\n\nDe noche el deseo no es menor, pero de día me canso antes. Me duele el brazo al peinarme y cambio de mano y sigo. La figura en el espejo me mira, y corro la cortina.\n\nLa ropa aún hay que estrecharla. Al tomar la costura recuerdo lo bien que me quedaba este vestido el año pasado. La mano se detiene, y luego encuentra la aguja otra vez."
+ latria_sexual_frustration_flavor.1043.a: "Ajustar la ropa ante el espejo y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1043.b: "Hacer traer más comida y acostarme temprano esta noche."
+ latria_sexual_frustration_flavor.1043.c: "Girar el espejo hacia la pared y tenderme vestido, pensando en mi aspecto de antes."
+
+ latria_sexual_frustration_flavor.1044.t: "Atar más fuerte"
+ latria_sexual_frustration_flavor.1044.desc: "Hay un dolor hinchado en lo hondo, y al andar no me atrevo a un paso largo. Antes de salir me ciño dos capas más de paño, temiendo que se filtre al estar sentado rato y manche mi ropa. El curandero pregunta, y solo digo que una vieja herida se ha inflamado.\n\nNo aguanto mucho en la mesa. Tras dos rondas de vino me despido, sonrío a las manos que me retienen junto al marco y digo que el camino aún es largo. En el pasillo el dolor avanza otra pulgada hacia dentro, y me apoyo en un pilar hasta poder andar firme.\n\nDe noche el deseo vuelve a subir y se detiene junto al dolor. No se va, no se dispersa. Aprieto más el vendaje."
+ latria_sexual_frustration_flavor.1044.a: "Despedirme, ir a mi cámara, ponerme la medicina y acabar con el deseo."
+ latria_sexual_frustration_flavor.1044.b: "Pedir perdón en la mesa y marcharme por el camino tranquilo."
+ latria_sexual_frustration_flavor.1044.c: "Ir a mi cámara por un libro y leer despacio a través del dolor."
+
+ latria_sexual_frustration_flavor.1045.t: "Quieto en el dolor"
+ latria_sexual_frustration_flavor.1045.desc: "Cuando se extiende el ungüento, contengo el aliento. Se reparte y el dolor gira una esquina en lo profundo. Pasado ese dolor, el deseo se queda quieto un momento, y me siento contra la pared con la mano aún en la rodilla.\n\nEsto no se puede decir. El dolor y ese deseo están enredados, y no podría responder nada si me preguntaran. El curandero me toma por temerosa de la hierba y me dice que descanse. Asiento.\n\nLa puerta está cerrada y el olor de la medicina permanece en la habitación. La quietud se va más despacio de lo que vino. Levanto la mano de la rodilla, y luego la aprieto de nuevo."
+ latria_sexual_frustration_flavor.1045.a: "Guardar el ungüento y acabar con el deseo en mi cámara."
+ latria_sexual_frustration_flavor.1045.b: "Cíñerme el paño, tenderme a descansar y dejar el ungüento esta noche."
+ latria_sexual_frustration_flavor.1045.c: "Sentarme contra la pared un rato y dejar que la quietud dure un poco más."

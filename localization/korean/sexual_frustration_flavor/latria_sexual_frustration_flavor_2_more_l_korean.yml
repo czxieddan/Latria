@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "일어나 옛 법에 내가 느끼는 것을 이름 붙이게 한다."
  latria_sexual_frustration_flavor.1140.b: "무릎 꿇고 털옷이 제 일을 하게 둔다."
  latria_sexual_frustration_flavor.1140.c: "교부의 가르침을 한 줄씩 따라간다."
+
+ latria_sexual_frustration_flavor.1141.t: "무딘 날"
+ latria_sexual_frustration_flavor.1141.desc: "꽃칼이 무뎌졌다. 날이 오래된 자국 위에서 삐걱거리며 끌려 지나가고, 피 방울이 맺혀 손가락 사이로 흐른다. 촛불이 흔들려 나는 곧 천으로 누르고 문밖 소리에 귀를 기울인다.\n\n발소리가 지나가 멀어진다. 갈망은 통증 속에서 물러나지만, 손을 멈추면 같은 자리에 기다리고 있다. 나는 천에 날을 닦는다. 날이 말렸다. 한 번 더 그으면 더 아플 뿐이다.\n\n피가 멎을 때는 아직 이르다. 나는 천을 단단히 감고, 칼을 상자 바닥에 밀어 넣고, 소매를 내리고, 손가락을 팔뚝에 대고 힘을 주는 것은 감히 하지 않는다."
+ latria_sexual_frustration_flavor.1141.a: "무딘 칼을 거두고 방으로 돌아가 이 갈망을 끝낸다."
+ latria_sexual_frustration_flavor.1141.b: "상처를 단단히 감고 옷 입은 채로 누워, 오늘 밤은 이걸로 족하게 한다."
+ latria_sexual_frustration_flavor.1141.c: "죽어가는 촛불 아래 찢어진 상처를 보고, 언제 아물지 생각한다."
+
+ latria_sexual_frustration_flavor.1142.t: "옷깃 아래"
+ latria_sexual_frustration_flavor.1142.desc: "연회에 앉아 있으니 옷깃 아래 상처가 헝겊에 스쳐, 앉을수록 뜨거워진다. 사람의 말을 듣고자 고개를 돌리는 것이 반 박자 느리다. 옷깃이 어긋나 그 붉은 자리가 보일까 두렵기 때문이다.\n\n옷을 갈아입는다는 핑계로 자리를 뜬다. 복도에 사람은 없다. 청동 거울 앞에서 옷깃을 손가락 하나만큼 벌려 본다. 상처 가장자리는 붉고 닿으면 아프다. 약가루를 뿌리면 잠시 아프지만 갈망은 흩어지지 않는다.\n\n자리에 돌아오니 누군가 어디 갔느냐고 묻는다. 나는 바람을 쐬러 갔다고 말한다. 앉으니 그곳이 또 당기고, 나는 등을 곧추세우고 잔을 들어 가린다."
+ latria_sexual_frustration_flavor.1142.a: "자리를 떠나 방으로 돌아가 상처를 싸매고, 잠들기 전에 이 갈망을 끝낸다."
+ latria_sexual_frustration_flavor.1142.b: "모인 이들에게 사과하고, 일찍 자리를 떠나 방으로 돌아간다."
+ latria_sexual_frustration_flavor.1142.c: "복도에 앉아 바람을 쐬며, 나온 사람들과 잠시 이야기를 나눈다."
+
+ latria_sexual_frustration_flavor.1143.t: "밤의 열기"
+ latria_sexual_frustration_flavor.1143.desc: "밤중에 열에 깨어 잠자리는 축축하고 방 가득 땀 냄새가 난다. 목은 모래처럼 마른다. 어둠 속에서 물을 더듬어 찾고, 반 잔을 손등에 쏟는다. 차갑다.\n\n시중이 문밖에서 의원을 부를지 묻는다. 사람을 깨우면 잠만 잃는다고 나는 말한다. 다시 누워도 덥고, 베개는 어느 쪽으로 돌려도 축축하다. 갈망도 열 속에서 깨어나 땀과 함께 솟아오른다.\n\n새벽녘 열이 조금 가시고, 나는 젖은 이불을 밀어 두고 침대 머리에 기대어 앉아, 옷이 조금 마를 때까지 기다린 뒤에 일어난다."
+ latria_sexual_frustration_flavor.1143.a: "날이 밝기 전에 방으로 돌아가 이 갈망을 끝낸다."
+ latria_sexual_frustration_flavor.1143.b: "젖은 옷을 갈아입고 눕고, 오늘 밤은 다른 생각을 하지 않는다."
+ latria_sexual_frustration_flavor.1143.c: "옷을 두르고 창가에 앉아, 아침 바람이 열을 조금 가져가게 한다."
+
+ latria_sexual_frustration_flavor.1144.t: "잘못 부른 이름"
+ latria_sexual_frustration_flavor.1144.desc: "연회 중 세 번째 순이 돌 무렵, 누군가 그 이름을 말하자 나는 너무 빨리 대답한다. 머릿속으로 중얼거리던 잘못된 이름이 입에서 튀어나온다. 상이 한순간 조용해지고, 나는 웃으며 둘러대어 농담이라고 말한다.\n\n방으로 돌아와도 그 이름은 혀 위에서 돈다. 책을 베껴 쓰지 못한다. 글자는 비뚤어지고 나는 지운다. 낮에는 태연한 척하지만 밤에는 드러난다.\n\n내일도 함께 앉아야 한다. 그 이름을 목이 아플 때까지 삼키고, 남는 것은 안절부절못하며 새벽을 기다리는 것뿐이다."
+ latria_sexual_frustration_flavor.1144.a: "그 이름을 또렷이 말하고 이 갈망을 끝낸다."
+ latria_sexual_frustration_flavor.1144.b: "상에 있는 이들에게 사과하고 술 탓을 하며 일찍 물러난다."
+ latria_sexual_frustration_flavor.1144.c: "아는 사람 몇몇과 앉아 이야기하며, 화제를 그 이름에서 돌린다."
+
+ latria_sexual_frustration_flavor.1145.t: "약 기운"
+ latria_sexual_frustration_flavor.1145.desc: "훈증 목욕의 약 기운이 방 절반을 채운다. 앉는 것도 틀리고 서는 것도 틀리다. 뜨거운 약물이 숨을 막히게 하고, 나는 나무 테두리를 붙잡고 서서 김이 얼굴을 친다. 의원은 며칠을 이어서 씻어야 한다고 말한다. 나는 응낙하고 돈을 내며, 입을 다물라고 당부한다.\n\n귀가 길에도 갈망은 흩어지지 않고, 약 기운 아래서 더 무겁게 매달린다. 옷에 약 냄새가 배어, 냄새를 맡을까 두려워 먼 길로 돌아온다.\n\n잠들기 전 약 봉투를 다시 보러 간다. 돈은 쓰였지만 말은 입 밖에 내지 못했다. 내일 또 와야 한다. 나는 문턱에 잠시 서 있다가 들어간다."
+ latria_sexual_frustration_flavor.1145.a: "방으로 돌아가 약을 쓰고, 잠들기 전에 이 갈망을 끝낸다."
+ latria_sexual_frustration_flavor.1145.b: "약 봉투를 거두고, 오늘 밤은 일찍 쉰다."
+ latria_sexual_frustration_flavor.1145.c: "복도에 앉아 바람을 쐬며 방의 약 기운이 빠지기를 기다린다."

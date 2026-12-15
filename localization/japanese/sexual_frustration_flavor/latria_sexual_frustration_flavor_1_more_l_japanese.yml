@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "自室に下がり、渇望に始末をつけよう。"
  latria_sexual_frustration_flavor.1040.b: "徹夜の祈りを保ち、石に身を委ねよう。"
  latria_sexual_frustration_flavor.1040.c: "暗がりに横たわり、慰めが訪れるに任せよう。"
+
+ latria_sexual_frustration_flavor.1041.t: "古い痕"
+ latria_sexual_frustration_flavor.1041.desc: "夜更け、屋敷の者が皆寝静まってから、私は戸を閉め彫刻のある小刀を出す。刃は鈍く、小腕に残る古い傷跡をなぞるようにゆっくり引く。最初の一筋で血の粒がにじむだけ、私はそれを押さえて呼吸を落ち着ける。\n\n痛みの中、不快なほどの渇きがしばし静まる。灯が揺れる。袖をまくり、古い痕が一筋ずつ深くなるのを見る。外を誰かが通る。私は刀を背後に隠し、足音が遠ざかるまで待ってから続ける。\n\n血を拭い、布を巻き、袖を下ろす。明日も人に会わねばならない。私は床の辺りに坐り、手の震えが止まるまで待ってから横になる。"
+ latria_sexual_frustration_flavor.1041.a: "彫刻の小刀を匣にしまい、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1041.b: "布を巻き直し早く休み、今夜はもう刀に触れない。"
+ latria_sexual_frustration_flavor.1041.c: "灯の下で古い痕を見直し、それぞれ何年のものか考える。"
+
+ latria_sexual_frustration_flavor.1042.t: "衣料"
+ latria_sexual_frustration_flavor.1042.desc: "今朝起きると、肌着がそこを擦り、火傷のような痛みが走る。坐るときにも引く痛みがあり、机の端に掴まってしばし立ってから、ようやく帯を結ぶ。\n\n医者のところでは、腰が重く脚がだるいとだけ言う。薬膏を袖に隠して持ち帰り、金に触れる手のひらは汗ばんでいる。回廊で誰かが呼ぶ。私は返すが、大きく足を踏み出すことはできない。\n\n夜、横になっても痛みは去らず、私は寝返りを打ち、掛け布団の端を身の下に押し込む。その渇きは痛みと共に部屋を出ていかない。"
+ latria_sexual_frustration_flavor.1042.a: "自室に戻り薬膏を塗り、眠る前にこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1042.b: "膏薬を袖にしまい、清涼を求めて園を歩く。"
+ latria_sexual_frustration_flavor.1042.c: "回廊に坐って痛みの過ぎるのを待ち、どの夜に招いたものか考える。"
+
+ latria_sexual_frustration_flavor.1043.t: "鏡の中の顔"
+ latria_sexual_frustration_flavor.1043.desc: "鏡の前で装うとき、私は髪より顔を先に見る。顔色は日日に黄ばみ、白粉でも頬骨の影は隠れず、衣服は腰のところで一指分ゆるい。誰かが痩せたと。私は笑って受け流し、何も答えない。\n\n夜の渇きは少しも減らないが、昼は先に疲れる。櫛で髪を梳く手が痛み、私は逆の手に持ち替えて続ける。鏡の中の人物が私を見ており、私は簾を下ろす。\n\n衣はまだ絞らねばならない。針仕事を取り出すとき、去年のこの衣がぴったりだったことを思い出す。手が止まり、また針を通す。"
+ latria_sexual_frustration_flavor.1043.a: "鏡の前で衣を絞め直し、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1043.b: "食事を多めに用意させ、今夜は早く休む。"
+ latria_sexual_frustration_flavor.1043.c: "鏡を壁に背け、衣のまま横になり、昔の姿を思う。"
+
+ latria_sexual_frustration_flavor.1044.t: "きつく巻く"
+ latria_sexual_frustration_flavor.1044.desc: "奥に腫れるような痛みがあり、歩くとき大きく足を出せない。出かける前に布を二重に巻き、長く坐って染み出して衣に付くことを恐れる。医者が問うても、古傷が再発したとだけ言う。\n\n席に長くいられない。酒が二巡したところで辞し、戸枠に掴まる手を笑って受け流し、道はまだ遠いと言う。回廊で痛みがさらに奥へ一寸進み、私は柱に寄りかかってまっすぐ立てるようになってから歩く。\n\n夜、その渇きが戻り痛みの傍らに停まる。去りもせず、散りもしない。私は布をさらにきつく締める。"
+ latria_sexual_frustration_flavor.1044.a: "辞して自室に戻り薬を塗り、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1044.b: "席の者に罪を請い離れ、静かな道を通って戻る。"
+ latria_sexual_frustration_flavor.1044.c: "自室で書物を取り、痛みの中でゆっくり読み進める。"
+
+ latria_sexual_frustration_flavor.1045.t: "痛みの中の静けさ"
+ latria_sexual_frustration_flavor.1045.desc: "薬を塗るとき痛みで息を呑む。膏が広がり、痛みは奥で曲がり角を曲がる。その痛みが過ぎると渇きが一刻静まり、私は壁に寄りかかり膝に手を置いたまま坐っている。\n\nこれは言葉にできない。痛みと渇きが絡み合い、問われても答えようがない。医者は私が薬草を恐れているのだと受け取り、休むよう言い、私は頷く。\n\n戸は閉まり、薬の匂いが部屋に残る。その静けさは来たよりゆっくり消える。膝から手を離し、また押し戻す。"
+ latria_sexual_frustration_flavor.1045.a: "薬膏をしまい、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1045.b: "布を巻いて横になり休み、今夜は薬膏に触れない。"
+ latria_sexual_frustration_flavor.1045.c: "壁に寄りかかってしばし坐り、その静けさをもう一刻留める。"

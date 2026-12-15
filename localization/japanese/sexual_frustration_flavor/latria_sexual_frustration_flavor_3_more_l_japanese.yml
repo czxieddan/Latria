@@ -183,3 +183,33 @@
  latria_sexual_frustration_flavor.1240.a: "沈黙を破り、誓いがどれほど薄れたか告げよう。"
  latria_sexual_frustration_flavor.1240.b: "冷たい石に押しつけ、夜を徹して断食を守ろう。"
  latria_sexual_frustration_flavor.1240.c: "信心書を開き、賢い声に導き戻されよう。"
+
+ latria_sexual_frustration_flavor.1241.t: "裂けた古痕"
+ latria_sexual_frustration_flavor.1241.desc: "今夜、花刀で描き直すときに手が震え、古い傷跡が裂けた。血がすぐに布に染み、手首を伝う。私は押さえて痛みで坐り込む。\n\n息が一拍止まる。戸外に音はない。私は息を吐き、二層目の布を巻く。傷跡の縁は裂け、触れれば痛く、明日袖が擦れればまた痛む。\n\n渇きは痛みの中で壁際へ退くが、痛みが過ぎれば元の所にいる。私は刀を匣に収め、自分の呼吸を聞きながら、夜明け前に深く眠ることはできない。"
+ latria_sexual_frustration_flavor.1241.a: "刀をしまい、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1241.b: "布をきつく巻き衣のまま横になり、夜明けに包帯を換える。"
+ latria_sexual_frustration_flavor.1241.c: "灯の下で裂けた傷口を見て、きれいに描き直せるようになるまで何日かかるか数える。"
+
+ latria_sexual_frustration_flavor.1242.t: "三度の停車"
+ latria_sexual_frustration_flavor.1242.desc: "道の半日で、車は三度止まった。奥の痛みが内へ走る。長く坐ると針が回るようで、私は車桿を掴んで降り、道端に立ちそれが過ぎるのを待つ。\n\n供の者が車酔いかと問う。私はそうだと答える。隊はまた進み、私は布をきつく締め、痛みが車輪で一々揺さぶられる。\n\n暗くなる前に休む頃も、その渇きは痛みの傍らに塞がる。私は荷に寄りかかって坐り、平らに横になることができない。横になると痛みは深くなる。"
+ latria_sexual_frustration_flavor.1242.a: "隊が休む間に帳に戻り、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1242.b: "痛みを堪えて車に乗り直し、今日の道を終わらせる。"
+ latria_sexual_frustration_flavor.1242.c: "道端に坐って風に当たり、隊の者が柴を拾って戻るのを待つ。"
+
+ latria_sexual_frustration_flavor.1243.t: "ゆるんだ帯"
+ latria_sexual_frustration_flavor.1243.desc: "帯がまた一穴ゆるんだ。朝早く衣装を締めるとき、私は腰頭を押さえてしばし立つ。手の下は空洞で、去年合っていた袍は今は歩くたび揺れる。\n\n仕立屋が寸法を取り、痩せたのかと問う。私は衣を広く作ったのだと答える。縫い込まれるとき彼女は三度量り直し、私は笑って急かす。\n\n鏡の中の人物は頬骨が突出している。その渇きは私と共に痩せず、夜には同じように襲う。私は帯を最初の穴まで締めてから横になる。"
+ latria_sexual_frustration_flavor.1243.a: "衣を絞め直し、自室でこの渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1243.b: "台所に食事を多めに用意させ、今夜は早く休む。"
+ latria_sexual_frustration_flavor.1243.c: "古い袍を取り出して当ててみて、灯の下に坐って思う。"
+
+ latria_sexual_frustration_flavor.1244.t: "押しのけた手"
+ latria_sexual_frustration_flavor.1244.desc: "夜、同室に休むとき誰かが近づき、私は額に手を当て、今夜は頭が痛い、眠ってしまおうと言う。口を出たその声は、自分にも空虚に聞こえる。\n\nその者は退き、背を向けて眠る。私は目を開けたまま横たわる。衣料がその痛い所を擦り、渇きは暗がりの中に立ち、去らない。\n\n明日も同卓で食事し、同廊を歩かねばならない。私は被端を整え、更漏を数えて夜明けを願う。明けさえすれば、少なくとも隠れずに済む。"
+ latria_sexual_frustration_flavor.1244.a: "部屋が静まるのを待ち、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1244.b: "身を返して背を向け眠る。今夜はこうして過ぎさせる。"
+ latria_sexual_frustration_flavor.1244.c: "暗がりに横たわり、その者の呼吸が整うのを聞く。"
+
+ latria_sexual_frustration_flavor.1245.t: "咳き声"
+ latria_sexual_frustration_flavor.1245.desc: "礼拝の半ばで咳き込み、止まらなくなった。殿内の者全員が私を振り返る。柱を掴んで回廊に退き、咳が終わったとき額は汗だくだった。\n\n熱はまだ退かない。従者が医者を呼ぶか問う。私は首を振り、しばし立てばよいと言う。その渇きは熱の中でさらに盛んになる。耳が鳴り、祈りの言葉は一つも入ってこない。\n\n礼が終わっても私は回復していない。外へ出るとき足がふらつき、戸枠を掴んで振り返る。殿内からは人が散れ、風口に立っているのは私だけだ。"
+ latria_sexual_frustration_flavor.1245.a: "回廊に退いて休み、この渇きに終わりをつける。"
+ latria_sexual_frustration_flavor.1245.b: "礼拝の者に罪を請い、まず退き出てまっすぐ立つ。"
+ latria_sexual_frustration_flavor.1245.c: "風口にしばし立ち、残りの祈りを唱え終える。"

@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "起身，让古老的律法说出我所感的。"
  latria_sexual_frustration_flavor.1140.b: "跪下，让粗毛衬衣做它该做的。"
  latria_sexual_frustration_flavor.1140.c: "跟着教父的教诲，一行一行地学。"
+
+ latria_sexual_frustration_flavor.1141.t: "钝刃"
+ latria_sexual_frustration_flavor.1141.desc: "花刀钝了。刃在旧痕上涩涩地拖，划过去拉着疼，血珠冒出来，顺着指缝往下淌。烛火晃了一下，我赶紧用布按住，听门外的动静。\n\n脚步声经过，又远了。那份渴念在疼里退了退，可手停下来，它又在原地等着。我把刀在布上擦了擦，刃卷了口，再描下去只会更疼。\n\n血止住的时候天还早。我把布条缠紧，把刀塞回匣底，袖子放下来，手指按着小臂，不敢用力。"
+ latria_sexual_frustration_flavor.1141.a: "把钝刀收起，回房了结这份渴念。"
+ latria_sexual_frustration_flavor.1141.b: "缠紧伤处和衣躺下，今夜够了。"
+ latria_sexual_frustration_flavor.1141.c: "就着残烛看那道拉伤的口子，想它几时能愈。"
+
+ latria_sexual_frustration_flavor.1142.t: "领口下"
+ latria_sexual_frustration_flavor.1142.desc: "宴上坐着，衣领下那处疮口蹭着料子，越坐越烫。我转头听人说话时慢了半拍，怕领口歪过去，被人瞧见那片红。\n\n借着更衣离了席，廊下没人，我对着铜镜把领口拉开一点看。疮边红着，碰一下就疼，药粉撒上去，疼了一阵，渴念倒没散。\n\n回到席上，有人问我去了哪里，我说透气。坐下时那处又牵着疼，我把背挺直，端起杯子掩过去。"
+ latria_sexual_frustration_flavor.1142.a: "离席回房上药，了结了这份渴念再睡。"
+ latria_sexual_frustration_flavor.1142.b: "向众人告罪，早些离席回房歇下。"
+ latria_sexual_frustration_flavor.1142.c: "坐在廊下吹风，和出来的人说几句闲话。"
+
+ latria_sexual_frustration_flavor.1143.t: "夜潮热"
+ latria_sexual_frustration_flavor.1143.desc: "半夜热醒了，被褥潮了一片，满屋子都是汗味。喉咙干得发沙，我摸黑去倒水，洒了半盏在手背上，凉的。\n\n侍从在门外问要不要请医者，我说不用，惊动了人反而睡不着。躺回去还是热，枕头翻来覆去都是潮的。那份渴念在热里也醒着，跟着汗一起往外冒。\n\n天蒙蒙亮时热退了些，我把湿被推开，靠着床头坐着，等衣裳干了些再起身。"
+ latria_sexual_frustration_flavor.1143.a: "趁着天亮前回房，了结了这份渴念。"
+ latria_sexual_frustration_flavor.1143.b: "换下湿衣躺好，今夜不再想别的。"
+ latria_sexual_frustration_flavor.1143.c: "披衣坐在窗前，等晨风把热带走些。"
+
+ latria_sexual_frustration_flavor.1144.t: "错口"
+ latria_sexual_frustration_flavor.1144.desc: "席间酒过三巡，有人提起那个名字，我接得太快，把心里念叨的那个错着喊了出来。满桌静了一瞬，我笑着圆过去，说是玩笑。\n\n回到房里，那名字还在舌头上转。我抄书抄不下去，字写歪了又涂掉。白日里装得稳，夜里就露了形。\n\n明日还要同席。那名字我咽回去，咽得喉咙发疼，最后只剩坐立不安地等着天亮。"
+ latria_sexual_frustration_flavor.1144.a: "把那名字说清楚，了结了这份渴念。"
+ latria_sexual_frustration_flavor.1144.b: "向席上人告罪，说酒多了，早些退下。"
+ latria_sexual_frustration_flavor.1144.c: "和几位相熟的人坐着说话，把那名字岔开。"
+
+ latria_sexual_frustration_flavor.1145.t: "药气"
+ latria_sexual_frustration_flavor.1145.desc: "熏洗的药气满了半间屋子，坐也不是，站也不是。药水烫得我倒吸气，扶着木沿站稳，水汽扑在脸上。医者说要连着洗几日，我应了，付钱时嘱咐别声张。\n\n回去的路上渴念没散，反倒被这药气闷得更沉。衣裳上沾了药味，我绕了远路才回府，怕人闻出来。\n\n夜里临睡前我又去看那包药。药钱花了，话却没说出口，明日还要来，我站在门口站了一会儿才进去。"
+ latria_sexual_frustration_flavor.1145.a: "回房把药用上，了结了这份渴念再睡。"
+ latria_sexual_frustration_flavor.1145.b: "把药包收起，今夜早些歇下。"
+ latria_sexual_frustration_flavor.1145.c: "坐在廊下吹风，等屋里的药气散尽。"

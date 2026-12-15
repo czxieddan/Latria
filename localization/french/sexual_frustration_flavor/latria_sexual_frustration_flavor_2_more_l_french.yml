@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "Me lever et laisser l'ancienne loi nommer ce que je ressens."
  latria_sexual_frustration_flavor.1140.b: "M'agenouiller et laisser la haire faire son œuvre."
  latria_sexual_frustration_flavor.1140.c: "Suivre l'enseignement du père ligne à ligne."
+
+ latria_sexual_frustration_flavor.1141.t: "La lame émoussée"
+ latria_sexual_frustration_flavor.1141.desc: "Le couteau gravé est émoussé. La lame traîne sur les anciennes marques, déchire en passant, et des perles de sang coulent entre mes doigts. La chandelle vacille ; je presse un linge aussitôt, à l'écoute derrière la porte.\n\nDes pas passent et s'éloignent. Le désir recule dans la douleur, mais quand ma main s'arrête, il attend à la même place. J'essuie la lame sur le linge. Le fil s'est retourné. Un autre passage ne ferait que plus mal.\n\nLe sang s'arrête alors qu'il est encore tôt. Je serre le linge, je pousse le couteau au fond de son écrin, je rabaisse la manche, et je garde les doigts pressés sur l'avant-bras, sans oser appuyer."
+ latria_sexual_frustration_flavor.1141.a: "Ranger le couteau émoussé et en finir avec le désir dans ma chambre."
+ latria_sexual_frustration_flavor.1141.b: "Serrer la plaie, m'allonger habillé et tenir la nuit pour finie."
+ latria_sexual_frustration_flavor.1141.c: "Regarder la coupure déchirée à la chandelle mourante et penser à quand elle guérira."
+
+ latria_sexual_frustration_flavor.1142.t: "Sous le col"
+ latria_sexual_frustration_flavor.1142.desc: "Assis au festin, la plaie sous mon col frotte le tissu et chauffe à mesure que je reste assis. Je mets un demi-temps à tourner la tête pour écouter, de peur que le col ne glisse et ne montre cette tache rouge.\n\nJe m'excuse pour la chambre du retrait. Le couloir est vide. Devant un miroir de bronze, j'ouvre le col d'un doigt et je regarde. Le bord de la plaie est rouge et douloureux au toucher. La poudre appliquée pique un moment, et le désir ne se dissipe pas pour autant.\n\nDe retour à table, on me demande où j'étais. Je dis : prendre l'air. En m'asseyant, l'endroit tire encore, et je redresse le dos et lève ma coupe pour cacher."
+ latria_sexual_frustration_flavor.1142.a: "Quitter la table, aller à ma chambre, panser la plaie et en finir avec le désir avant de dormir."
+ latria_sexual_frustration_flavor.1142.b: "M'excuser auprès de l'assemblée et quitter la table tôt pour ma chambre."
+ latria_sexual_frustration_flavor.1142.c: "M'asseoir dans le couloir au vent et échanger quelques mots avec qui sort."
+
+ latria_sexual_frustration_flavor.1143.t: "Sueur de nuit"
+ latria_sexual_frustration_flavor.1143.desc: "Je me réveille la nuit brûlante, les draps humides sous moi et la sueur épaisse dans la pièce. La gorge sèche comme du sable. Je cherche l'eau dans le noir, je renverse la moitié d'une coupe sur le dos de ma main, froide.\n\nMon suivant demande derrière la porte s'il faut appeler le guérisseur. Je dis non : réveiller la maison ne ferait que me coûter le sommeil. Recouché, il fait encore chaud, et l'oreiller est humide de quelque côté que je le tourne. Le désir s'éveille dans la chaleur aussi, et monte avec la sueur.\n\nVers la première lumière, la chaleur baisse un peu. Je pousse la couverture mouillée et je m'assieds contre la tête du lit, attendant que mes habits sèchent un peu avant de me lever."
+ latria_sexual_frustration_flavor.1143.a: "Avant le plein jour, aller à ma chambre et en finir avec le désir."
+ latria_sexual_frustration_flavor.1143.b: "Changer d'habits mouillés, m'allonger, et ne plus penser à rien cette nuit."
+ latria_sexual_frustration_flavor.1143.c: "M'envelopper et m'asseoir à la fenêtre, laissant le vent du matin emporter un peu de la chaleur."
+
+ latria_sexual_frustration_flavor.1144.t: "Le nom fautif"
+ latria_sexual_frustration_flavor.1144.desc: "Au festin, après le troisième tour, quelqu'un prononce ce nom et je réponds trop vite. Le faux — celui que je marmotte dans ma tête — sort de ma bouche. La table se tait un instant. Je ris pour arranger et je dis que c'est une plaisanterie.\n\nRentré dans ma chambre, le nom tourne encore sur ma langue. Je ne puis copier mon livre. Les lettres se tordent et je les rature. Le jour je tiens bon, la nuit cela paraît.\n\nDemain nous serons encore assis ensemble. Je ravale le nom jusqu'à ce que la gorge me fasse mal, et il ne reste que l'attente assis, à guetter l'aube."
+ latria_sexual_frustration_flavor.1144.a: "Dire le nom nettement et en finir avec le désir."
+ latria_sexual_frustration_flavor.1144.b: "M'excuser auprès de la table, invoquer le vin, et me retirer tôt."
+ latria_sexual_frustration_flavor.1144.c: "M'asseoir à parler avec quelques visages familiers et détourner la conversation de ce nom."
+
+ latria_sexual_frustration_flavor.1145.t: "Vapeurs de remède"
+ latria_sexual_frustration_flavor.1145.desc: "Les vapeurs du bain fumigé remplissent la moitié de la pièce. Assis est faux, debout est faux. L'eau chaude me coupe le souffle, et je tiens le bord de bois pendant que la vapeur me bat le visage. Le guérisseur dit qu'il faut plusieurs jours de suite. J'acquiesce, je paie, et je lui dis de se taire.\n\nSur le chemin du retour, le désir ne s'est pas dissipé. Il pèse plus lourd sous les vapeurs. Mes habits portent l'odeur, et je prends le long chemin pour rentrer, de peur qu'on ne la sente sur moi.\n\nAvant de dormir, je vais regarder encore le paquet de remède. Les pièces sont dépensées et les mots jamais dits. Demain il faut revenir. Je reste un moment dans l'embrasure avant d'entrer."
+ latria_sexual_frustration_flavor.1145.a: "Aller à ma chambre, employer le remède et en finir avec le désir avant de dormir."
+ latria_sexual_frustration_flavor.1145.b: "Ranger le paquet et me coucher tôt ce soir."
+ latria_sexual_frustration_flavor.1145.c: "M'asseoir dans le couloir au vent jusqu'à ce que l'odeur du remède quitte la pièce."

@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1040.a: "回房去，把这份渴念了结。"
  latria_sexual_frustration_flavor.1040.b: "守着夜祷，把自己交给这石头。"
  latria_sexual_frustration_flavor.1040.c: "在黑暗里躺着，让那点慰藉找上我。"
+
+ latria_sexual_frustration_flavor.1041.t: "旧痕"
+ latria_sexual_frustration_flavor.1041.desc: "夜深了，屋里的人都歇下，我关上门，把那把花刀取出来。刀面上有刻花，刃却不快，沿着小臂上早年留下的疤慢慢描过去。第一道下去，只冒出一颗血珠，我按住它，呼吸慢下来。\n\n那份想头在疼里安静了一会儿。烛火晃了晃，我把袖子往上推，看清旧痕还在一根根回深。门外有人走过，我把刀往身后收了收，等脚步声远了，才继续。\n\n血珠擦干净，布条缠好，袖子放下来。明日还要见人，我坐在床边，等手不抖了才躺下。"
+ latria_sexual_frustration_flavor.1041.a: "把花刀收进匣里，回房了结这份渴念。"
+ latria_sexual_frustration_flavor.1041.b: "缠好布条，早些歇下，不再碰那把刀。"
+ latria_sexual_frustration_flavor.1041.c: "就着灯把旧痕看一遍，想它是哪年留下的。"
+
+ latria_sexual_frustration_flavor.1042.t: "衣料"
+ latria_sexual_frustration_flavor.1042.desc: "今早起身，贴身的衣料蹭着那里，一阵发烫似的疼。坐下的时候也牵着疼，我扶着桌沿站了一会儿，才把腰带系好。\n\n去医者那里，我只说腰酸腿乏。药膏拿到了，揣进袖里，付钱时手心全是汗。回廊上有人唤我，我应了声，脚步却不敢迈大。\n\n那份想头没有跟着疼走。夜里躺下时疼还在，我翻了个身，把被角压在身下。"
+ latria_sexual_frustration_flavor.1042.a: "回房把药膏涂上，了结了这份渴念再睡。"
+ latria_sexual_frustration_flavor.1042.b: "把膏药收进袖里，去园子里走走凉快些。"
+ latria_sexual_frustration_flavor.1042.c: "在廊下坐着等那阵疼过去，想是哪一夜招来的。"
+
+ latria_sexual_frustration_flavor.1043.t: "镜中人"
+ latria_sexual_frustration_flavor.1043.desc: "对镜理衣时，我先看的不是发髻，是脸。气色一日日黄下去，脂粉压不住颧骨的影子，衣裳在腰间松了一指。有人说我近来清减，我笑过去，没接话。\n\n夜里那份渴念一点没少，白日里却先累了。梳头时手酸，我换了只手继续。镜中的人看着我，我把帘子拉上了。\n\n衣裳还得收腰。针线拿出来时，我想起去年这身衣服合体得很，手停了停，又穿上针。"
+ latria_sexual_frustration_flavor.1043.a: "对着镜子把衣裳收紧，回房了结这份渴念。"
+ latria_sexual_frustration_flavor.1043.b: "叫人多备些饭食，今夜早些歇下。"
+ latria_sexual_frustration_flavor.1043.c: "把镜子翻过去，和衣躺着，想从前的样子。"
+
+ latria_sexual_frustration_flavor.1044.t: "缠紧些"
+ latria_sexual_frustration_flavor.1044.desc: "深处胀着疼，走路不敢迈大步。出门前我多缠了两层布，怕坐久了渗出来，沾到衣裳上。医者问起，我只说旧伤复发。\n\n席上坐得不久，酒过两巡我就告退。有人挽留，我扶着门框笑笑，说路还远。回到廊下，疼又往里走了一寸，我靠着柱子站稳才走。\n\n夜里那份想头又爬上来，在疼边上停着，不走，也不散。我把布条又紧了紧。"
+ latria_sexual_frustration_flavor.1044.a: "告退回房，把药涂上，了结这份渴念。"
+ latria_sexual_frustration_flavor.1044.b: "向席上人告罪离席，走那条僻静的路回去。"
+ latria_sexual_frustration_flavor.1044.c: "回房取书翻着，在疼里慢慢看进去。"
+
+ latria_sexual_frustration_flavor.1045.t: "疼得安静"
+ latria_sexual_frustration_flavor.1045.desc: "上药的时候疼得我吸了口气，药膏抹开，疼在深处转了个弯。那疼过去之后，渴念倒安静了片刻，我靠着墙坐着，手还按在膝盖上。\n\n这话说不出口。疼和那份想头搅在一起，谁问起来都答不上来。医者只当我怕疼，嘱咐我歇着，我点点头。\n\n门关上了，药味还在屋里。那份安静散得比来得慢，我把手从膝盖上挪开，又按了回去。"
+ latria_sexual_frustration_flavor.1045.a: "把药膏收好，回房了结这份渴念。"
+ latria_sexual_frustration_flavor.1045.b: "缠好布条躺下歇着，今夜不再碰药膏。"
+ latria_sexual_frustration_flavor.1045.c: "靠着墙坐一会儿，等那点安静多留一刻。"

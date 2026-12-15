@@ -182,3 +182,33 @@
  latria_sexual_frustration_flavor.1140.a: "Rise and let the old law name what I feel."
  latria_sexual_frustration_flavor.1140.b: "Kneel and let the hairshirt do its work."
  latria_sexual_frustration_flavor.1140.c: "Follow the father's teaching line by line."
+
+ latria_sexual_frustration_flavor.1141.t: "The Dull Edge"
+ latria_sexual_frustration_flavor.1141.desc: "The flowered knife is dull. The edge drags over the old marks, tearing as it goes, and beads of blood rise and run down between my fingers. The candle wavers and I press cloth to it at once, listening at the door.\n\nFootsteps pass and fade. The wanting draws back inside the pain, but when my hand stops it waits in the same place. I wipe the blade on the cloth. The edge has turned. Another pass will only hurt worse.\n\nThe bleeding stops while it is still early. I wind the cloth tight, push the knife to the bottom of its box, pull the sleeve down, and keep my fingers pressed to my forearm, not daring to bear on it."
+ latria_sexual_frustration_flavor.1141.a: "Put the dull knife away and finish with the wanting in my chamber."
+ latria_sexual_frustration_flavor.1141.b: "Wind the wound tight, lie down dressed, and call it enough for tonight."
+ latria_sexual_frustration_flavor.1141.c: "Look at the torn cut by the dying candle and think when it may heal."
+
+ latria_sexual_frustration_flavor.1142.t: "Under the Collar"
+ latria_sexual_frustration_flavor.1142.desc: "Sitting at the feast, the sore under my collar rubs the cloth and grows hotter the longer I sit. I am half a beat slow turning to listen, afraid the collar will slip and show that red patch.\n\nI take my leave to change under excuse of the retiring room. The corridor is empty. Before a bronze mirror I draw the collar open a finger's width and look. The sore's edge is red and hurts at a touch. Powder goes on, it stings a while, and the wanting does not scatter for it.\n\nBack at the table someone asks where I went. I say for air. Sitting down, the place pulls again, and I straighten my back and lift my cup to cover it."
+ latria_sexual_frustration_flavor.1142.a: "Leave the table, go to my chamber, dress the sore, and finish with the wanting before sleep."
+ latria_sexual_frustration_flavor.1142.b: "Apologize to the company and leave the table early for my chamber."
+ latria_sexual_frustration_flavor.1142.c: "Sit in the corridor in the wind and trade a few words with whoever comes out."
+
+ latria_sexual_frustration_flavor.1143.t: "Night Sweat"
+ latria_sexual_frustration_flavor.1143.desc: "I wake in the night hot, the bedding damp under me and sweat thick in the room. My throat is dry as sand. I feel for the water in the dark, spill half a cup on the back of my hand, cold.\n\nMy attendant asks through the door if they should fetch the healer. I say no — waking the house will only lose me sleep. Lying back down is still hot, and the pillow is damp whichever way I turn it. The wanting wakes in the heat too, and rises with the sweat.\n\nToward first light the heat lets up a little. I push the wet coverlet aside and sit against the headboard, waiting for my clothes to dry a little before I rise."
+ latria_sexual_frustration_flavor.1143.a: "Before full light, go to my chamber and finish with the wanting."
+ latria_sexual_frustration_flavor.1143.b: "Change out of the wet clothes, lie down, and think of nothing else tonight."
+ latria_sexual_frustration_flavor.1143.c: "Wrap up and sit at the window, letting the morning wind take some of the heat."
+
+ latria_sexual_frustration_flavor.1144.t: "The Wrong Name"
+ latria_sexual_frustration_flavor.1144.desc: "At the feast, after the third round, someone speaks that name and I answer too fast. The wrong one — the one I mutter in my head — comes out of my mouth. The table goes still a moment. I laugh it round and call it a jest.\n\nBack in my chamber the name still turns on my tongue. I cannot copy my book. The letters go crooked and I blot them out. In daylight I hold steady, at night it shows.\n\nTomorrow we sit together again. I swallow the name back until my throat aches, and all that is left is sitting on edge, waiting for dawn."
+ latria_sexual_frustration_flavor.1144.a: "Say the name plainly and finish with the wanting."
+ latria_sexual_frustration_flavor.1144.b: "Apologize to the table, blame the wine, and withdraw early."
+ latria_sexual_frustration_flavor.1144.c: "Sit talking with a few familiar faces and steer the talk away from that name."
+
+ latria_sexual_frustration_flavor.1145.t: "Medicine Fumes"
+ latria_sexual_frustration_flavor.1145.desc: "The fumes of the fumigation bath fill half the room. Sitting is wrong and standing is wrong. The hot water makes me catch my breath, and I hold the wooden rim steady while the steam beats my face. The healer says it must be done for days together. I agree, and pay, and tell him to keep it quiet.\n\nOn the way home the wanting has not scattered. It hangs heavier for the fumes. My clothes carry the smell, and I take the long way back to the house, afraid someone will scent it on me.\n\nBefore sleep I go and look at the packet of medicine again. The coins are spent and the words were never said. Tomorrow I must come again. I stand a while in the doorway before I go in."
+ latria_sexual_frustration_flavor.1145.a: "Go to my chamber, use the medicine, and finish with the wanting before sleep."
+ latria_sexual_frustration_flavor.1145.b: "Put the packet away and turn in early tonight."
+ latria_sexual_frustration_flavor.1145.c: "Sit in the corridor in the wind until the medicine smell leaves the room."

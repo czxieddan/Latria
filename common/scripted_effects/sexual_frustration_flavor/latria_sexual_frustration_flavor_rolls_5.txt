@@ -2,7 +2,7 @@
 	if = {
 		limit = { latria_can_receive_sexual_frustration_collapse_event = yes }
 		random_list = {
-			40 = { latria_roll_sexual_frustration_flavor_level_5_pool = yes }
+			45 = { latria_roll_sexual_frustration_flavor_level_5_pool = yes }
 			5 = { latria_roll_sexual_frustration_collapse_level_5 = yes }
 		}
 	}
@@ -308,6 +308,51 @@ latria_roll_sexual_frustration_flavor_level_5_pool = {
 			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1440 } }
 			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1440 } }
 			latria_fire_flavor_event = { EVENT = 1440 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_masochistic
+				latria_can_roll_flavor_event = { EVENT = 1441 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1441 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1441 } }
+			latria_fire_flavor_event = { EVENT = 1441 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_wanton_bloom
+				latria_can_roll_flavor_event = { EVENT = 1442 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1442 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1442 } }
+			latria_fire_flavor_event = { EVENT = 1442 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_bone_fire
+				latria_can_roll_flavor_event = { EVENT = 1443 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1443 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1443 } }
+			latria_fire_flavor_event = { EVENT = 1443 }
+		}
+		1 = {
+			trigger = {
+				has_trait = latria_hidden_rot
+				latria_can_roll_flavor_event = { EVENT = 1444 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1444 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1444 } }
+			latria_fire_flavor_event = { EVENT = 1444 }
+		}
+		1 = {
+			trigger = {
+				latria_has_venereal_disease = yes
+				latria_can_roll_flavor_event = { EVENT = 1445 }
+			}
+			modifier = { factor = 0.5 latria_flavor_recent_at = { SLOT = 0 EVENT = 1445 } }
+			modifier = { factor = 0.25 latria_flavor_recent_at = { SLOT = 1 EVENT = 1445 } }
+			latria_fire_flavor_event = { EVENT = 1445 }
 		}
 	}
 }
