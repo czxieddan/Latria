@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "Der Name ist überall bekannt, und Häuser in jedem Land beugen sich ihm."
  latria_brothel_head_kingdom: "Patriarch"
  latria_brothel_head_kingdom_female: "Patriarchin"
+ spouse_latria_brothel_holder_male: "Herr"
+ spouse_latria_brothel_holder_female: "Herrin"
  latria_brothel_succession_house: "Hauserbfolge"
  latria_brothel_succession_house_effects: "\nGemäß $latria_brothel_succession_house$ ([succession|E]) erbt Ihr ältestes Kind alle Ihre [titles|E].\n\n#weak Bei der Nachfolge gehen alle [titles|E] des verstorbenen Herrschers an seinen [player_heir|E], sein ältestes [eligible_child|E] aus dem Haus, der keine [titles|E] hält. Jüngere Kinder erhalten nichts. Der Wirt kann vorher einen Erben bestimmen.\n#!"
  latria_brothel_succession_single: "Erbfolge der Seniorenlinie"

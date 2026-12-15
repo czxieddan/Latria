@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "이름이 천하에 알려졌고, 각지의 집들이 이를 받든다."
  latria_brothel_head_kingdom: "종주"
  latria_brothel_head_kingdom_female: "종주"
+ spouse_latria_brothel_holder_male: "부군"
+ spouse_latria_brothel_holder_female: "부인"
  latria_brothel_succession_house: "가문 계승"
  latria_brothel_succession_house_effects: "\n$latria_brothel_succession_house$ [succession|E]에서는 맏자식이 모든 [titles|E]를 상속한다.\n\n#weak 계승 시 선대 통치자의 모든 [titles|E]는 집안에 속하고 [titles|E]를 보유하지 않은 가장 나이 많은 [eligible_child|E]인 [player_heir|E]에게 넘어간다. 더 어린 자식은 아무것도 받지 못한다. 주인은 미리 후계자를 지명할 수 있다.\n#!"
  latria_brothel_succession_single: "단일 혈맥 계승"

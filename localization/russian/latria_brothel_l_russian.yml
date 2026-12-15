@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "Имя известно повсюду, и дома в каждой земле склоняются перед ним."
  latria_brothel_head_kingdom: "Патриарх"
  latria_brothel_head_kingdom_female: "Матриарх"
+ spouse_latria_brothel_holder_male: "Господин"
+ spouse_latria_brothel_holder_female: "Госпожа"
  latria_brothel_succession_house: "Наследование дома"
  latria_brothel_succession_house_effects: "\nПри $latria_brothel_succession_house$ [succession|E] ваш старший ребёнок наследует все ваши [titles|E].\n\n#weak При наследовании все [titles|E] покойного правителя переходят к его [player_heir|E] — старшему [eligible_child|E], принадлежащему дому и не имеющему [titles|E]. Младшие дети ничего не получат. Хозяин может заранее назначить наследника.\n#!"
  latria_brothel_succession_single: "Наследование старшей линии"

@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "El nombre se conoce en todas partes, y las casas de cada tierra lo respetan."
  latria_brothel_head_kingdom: "Patriarca"
  latria_brothel_head_kingdom_female: "Matriarca"
+ spouse_latria_brothel_holder_male: "Señor"
+ spouse_latria_brothel_holder_female: "Señora"
  latria_brothel_succession_house: "Sucesión de la casa"
  latria_brothel_succession_house_effects: "\nCon $latria_brothel_succession_house$ [succession|E], su hijo mayor hereda todos sus [titles|E].\n\n#weak Al sucederle, todos los [titles|E] del difunto gobernante pasarán a su [player_heir|E], su [eligible_child|E] mayor perteneciente a la casa y sin [titles|E]. Los hijos menores no reciben nada. El mesonero puede designar un heredero de antemano.\n#!"
  latria_brothel_succession_single: "Sucesión de línea única"

@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "Nazwa jest znana wszędzie, a domy w każdej ziemi ją szanują."
  latria_brothel_head_kingdom: "Patriarcha"
  latria_brothel_head_kingdom_female: "Matriarcha"
+ spouse_latria_brothel_holder_male: "Pan"
+ spouse_latria_brothel_holder_female: "Pani"
  latria_brothel_succession_house: "Dziedziczenie domowe"
  latria_brothel_succession_house_effects: "\nPrzy $latria_brothel_succession_house$ [succession|E] najstarsze dziecko dziedziczy wszystkie twoje [titles|E].\n\n#weak Przy sukcesji wszystkie [titles|E] zmarłego władcy trafią do jego [player_heir|E], czyli najstarszego [eligible_child|E] należącego do domu i nieposiadającego [titles|E]. Młodsze dzieci nic nie otrzymają. Gospodarz może wcześniej wyznaczyć dziedzica.\n#!"
  latria_brothel_succession_single: "Dziedziczenie jednej linii"

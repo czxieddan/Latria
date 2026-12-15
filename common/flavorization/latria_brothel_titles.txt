@@ -121,6 +121,27 @@ latria_brothel_head_kingdom_female = {
 	}
 }
 
+# Spouse styles mirror the vanilla domicile spouse entries
+# (spouse_company_holder_*): one pair for every brothel size, ranked below
+# the smallest head style so the holder keeps the head title.
+spouse_latria_brothel_holder_male = {
+	type = character
+	gender = male
+	special = domicile
+	domicile_type = latria_brothel_house
+	priority = 29
+	governments = { latria_brothel_government }
+}
+
+spouse_latria_brothel_holder_female = {
+	type = character
+	gender = female
+	special = domicile
+	domicile_type = latria_brothel_house
+	priority = 29
+	governments = { latria_brothel_government }
+}
+
 # The domicile itself is styled as a house of pleasure.
 latria_brothel_domicile = {
 	type = domicile

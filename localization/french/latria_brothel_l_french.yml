@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "Le nom est connu partout, et les maisons de chaque pays le respectent."
  latria_brothel_head_kingdom: "Patriarche"
  latria_brothel_head_kingdom_female: "Matriarche"
+ spouse_latria_brothel_holder_male: "Maître"
+ spouse_latria_brothel_holder_female: "Maîtresse"
  latria_brothel_succession_house: "Succession de la maison"
  latria_brothel_succession_house_effects: "\nSous $latria_brothel_succession_house$ ([succession|E]), votre enfant aîné hérite de tous vos [titles|E].\n\n#weak À la succession, tous les [titles|E] du souverain décédé seront donnés à son [player_heir|E], son plus vieux [eligible_child|E] appartenant à la maison et ne détenant aucun [titles|E]. Les enfants plus jeunes ne reçoivent rien. Le tenancier peut désigner un héritier à l'avance.\n#!"
  latria_brothel_succession_single: "Succession en ligne unique"

@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "名は天下に知られ、各地の店がこれを立てる。"
  latria_brothel_head_kingdom: "宗主"
  latria_brothel_head_kingdom_female: "宗主"
+ spouse_latria_brothel_holder_male: "主人"
+ spouse_latria_brothel_holder_female: "夫人"
  latria_brothel_succession_house: "家系継承"
  latria_brothel_succession_house_effects: "\n$latria_brothel_succession_house$の[succession|E]では、最年長の子がすべての[titles|E]を継承する。\n\n#weak 継承時、先代統治者のすべての[titles|E]はその[player_heir|E]、すなわち家に属し[titles|E]を持たない最年長の[eligible_child|E]に渡る。年下の子には何も残らない。店主は事前に後継者を指名できる。\n#!"
  latria_brothel_succession_single: "単系継承"

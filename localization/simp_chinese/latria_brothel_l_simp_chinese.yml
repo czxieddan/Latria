@@ -144,6 +144,8 @@
  latria_brothel_size_kingdom_effects: "招牌响遍天下，各地的馆子都认这个名号。"
  latria_brothel_head_kingdom: "宗主"
  latria_brothel_head_kingdom_female: "宗主"
+ spouse_latria_brothel_holder_male: "先生"
+ spouse_latria_brothel_holder_female: "夫人"
  latria_brothel_succession_house: "家传承袭"
  latria_brothel_succession_house_effects: "\n在$latria_brothel_succession_house$的[succession|E]中，你最年长的孩子会继承你所有的[titles|E]。\n\n#weak 在继承中，上任统治者的所有[titles|E]都会被交给其[player_heir|E]，即其最年长的、本宅的[eligible_child|E]，且此人尚未持有[titles|E]。其他更年幼的孩子什么也得不到。店主可以预先指定接班人。\n#!"
  latria_brothel_succession_single: "单脉承袭"
