@@ -58,4 +58,5 @@ latria_brothel_size_kingdom gfx/interface/icons/laws/latria_brothel_size_kingdom
 latria_brothel_size_unavailable gfx/interface/buttons/latria_brothel_size_unavailable.dds unavailable brothel size law background atlas, five 300x300 frames
 latria_brothel_size_available gfx/interface/buttons/latria_brothel_size_available.dds available brothel size law background atlas, five 300x300 frames
 latria_brothel_size_enacted gfx/interface/buttons/latria_brothel_size_enacted.dds enacted brothel size law background atlas, five 300x300 frames
-latria_brothel_house_unity gfx/interface/icons/latria_brothel_house_unity.dds brothel house unity icon
+latria_brothel_house_unity gfx/interface/icons/latria_brothel_house_unity.dds brothel house unity UI icon
+latria_brothel_house_unity_concept gfx/interface/icons/latria_brothel_house_unity_concept.dds brothel house unity concept icon

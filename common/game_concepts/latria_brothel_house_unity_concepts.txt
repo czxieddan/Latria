@@ -1,10 +1,12 @@
-﻿# Brothel house unity concept.
+﻿# Brothel house unity concept. The concept art is separate from the flat UI
+# icon used by the unity bar in common/house_unities.
 latria_brothel_house_unity = {
-	texture = "gfx/interface/icons/latria_brothel_house_unity.dds"
+	texture = "gfx/interface/icons/latria_brothel_house_unity_concept.dds"
 	parent = house_unity
 }
 
 latria_brothel_house_unity_level = {
-	texture = "gfx/interface/icons/latria_brothel_house_unity.dds"
+	texture = "gfx/interface/icons/latria_brothel_house_unity_concept.dds"
 	parent = latria_brothel_house_unity
+	alias = { latria_brothel_house_unity_levels }
 }
