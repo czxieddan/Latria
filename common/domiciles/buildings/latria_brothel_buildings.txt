@@ -1,6 +1,7 @@
 ﻿# Latria brothel house buildings.
 # Placeholder art reuses the vanilla merchant company assets until dedicated
 # brothel art exists. House tiers follow the brothel size law.
+# Upgrades cost treasury instead of gold.
 
 # Main building: the house itself.
 latria_brothel_building_main_01 = {
@@ -35,7 +36,7 @@ latria_brothel_building_main_02 = {
 	construction_time = 365
 
 	cost = {
-		gold = 300
+		treasury = 300
 	}
 
 	character_modifier = {
@@ -73,7 +74,7 @@ latria_brothel_building_main_03 = {
 	}
 
 	cost = {
-		gold = 600
+		treasury = 600
 	}
 
 	character_modifier = {
@@ -111,7 +112,7 @@ latria_brothel_building_main_04 = {
 	}
 
 	cost = {
-		gold = 900
+		treasury = 900
 	}
 
 	character_modifier = {
@@ -153,7 +154,7 @@ latria_brothel_building_main_05 = {
 	}
 
 	cost = {
-		gold = 1200
+		treasury = 1200
 	}
 
 	character_modifier = {
@@ -199,7 +200,7 @@ latria_brothel_building_main_06 = {
 	}
 
 	cost = {
-		gold = 1600
+		treasury = 1600
 	}
 
 	character_modifier = {
