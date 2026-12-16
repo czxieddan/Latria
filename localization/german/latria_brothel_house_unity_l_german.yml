@@ -1,0 +1,22 @@
+﻿l_german:
+ latria_brothel_house_unity: "Einigkeit des Hurenwesens"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "Einigkeit"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "Einigkeit des Hurenwesens"
+
+ game_concept_latria_brothel_house_unity: "Einigkeit des Hurenwesens"
+ game_concept_latria_brothel_house_unity_desc: "Die $game_concept_latria_brothel_house_unity$ ist das Band zwischen den Häusern einer [house|E]: An einem Ende hält jedes Haus seine eigene Tür und seine eigenen Bücher, am anderen sprechen alle mit einer Stimme unter einem Schild.\n\nEs gibt fünf Stufen, jede gibt den Mitgliedern des Hauses andere Vor- und Nachteile.\n\n[house_heads|E] haben mehr Einfluss auf dieses Band als andere Mitglieder."
+ game_concept_latria_brothel_house_unity_level: "Stufe der Einigkeit des Hurenwesens"
+ game_concept_latria_brothel_house_unity_level_desc: "Die $game_concept_latria_brothel_house_unity_level$ ist die aktuelle Stufe der $game_concept_latria_brothel_house_unity$.\n\nEs gibt fünf Stufen:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "Zersplittert"
+ latria_brothel_scattered_desc: "#weak Jedes Haus hält sich an seine eigene Tür, und die Gäste kennen das Gesicht im Hof, nicht den Namen der Familie. Jedes führt seine eigenen Bücher, und keines fragt nach den anderen.#!"
+ latria_brothel_independent: "Eigenständig"
+ latria_brothel_independent_desc: "#weak Jedes Haus entscheidet für sich und sucht in der Not seinen eigenen Weg. Die Schilder hängen nah beieinander, die Köpfe stehen getrennt.#!"
+ latria_brothel_in_accord: "Einvernehmlich"
+ latria_brothel_in_accord_desc: "#weak Preise, Gäste und die Teilung des Erlöses bereden die Häuser gemeinsam. Was sie aushandeln, hält meist.#!"
+ latria_brothel_consolidated: "Zusammengeführt"
+ latria_brothel_consolidated_desc: "#weak Das Geschäft wandert allmählich in die Hände des Stammhauses, und wer kommt und geht, muss dort gemeldet werden. Die Häuser reden wenig, doch sie blicken zuerst zum Stammhaus.#!"
+ latria_brothel_unified: "Vereint"
+ latria_brothel_unified_desc: "#weak Ein Schild hängt über ihnen allen, und das Stammhaus gibt die Richtung vor. Fremde kennen nur das eine Haus, nicht die Hände dahinter.#!"

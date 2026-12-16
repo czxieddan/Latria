@@ -1,0 +1,10 @@
+﻿# Brothel house unity concept.
+latria_brothel_house_unity = {
+	texture = "gfx/interface/icons/latria_brothel_house_unity.dds"
+	parent = house_unity
+}
+
+latria_brothel_house_unity_level = {
+	texture = "gfx/interface/icons/latria_brothel_house_unity.dds"
+	parent = latria_brothel_house_unity
+}

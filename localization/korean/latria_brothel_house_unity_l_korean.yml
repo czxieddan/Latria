@@ -1,0 +1,22 @@
+﻿l_korean:
+ latria_brothel_house_unity: "창업 통합"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "결속"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "창업 통합"
+
+ game_concept_latria_brothel_house_unity: "창업 통합"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$는 한 [house|E]의 여러 집안 사이의 정이다. 한쪽 끝에서는 저마다 제 문전과 장부를 지키고, 다른 쪽 끝에서는 위아래가 한 목소리로 말하며 한 간판을 건다.\n\n다섯 단계가 있으며, 단계마다 가문 구성원에게 다른 이득과 벌을 준다.\n\n[house_heads|E]는 다른 구성원보다 이 정에 더 큰 영향을 미친다."
+ game_concept_latria_brothel_house_unity_level: "창업 통합 단계"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$는 [latria_brothel_house_unity|E]의 현재 단계다.\n\n다섯 단계가 있다:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "분산"
+ latria_brothel_scattered_desc: "#weak 저마다 제 문전을 지키고, 손님은 집안 성씨가 아니라 마당의 얼굴을 기억한다. 장부도 따로라 서로 묻지 않는다.#!"
+ latria_brothel_independent: "자립"
+ latria_brothel_independent_desc: "#weak 무슨 일이든 집집이 제 판단으로 정하고, 곤란한 일도 제 나름의 길을 찾는다. 간판은 가까이 걸려도 마음은 한곳에 모이지 않는다.#!"
+ latria_brothel_in_accord: "협의"
+ latria_brothel_in_accord_desc: "#weak 값을 깎는 일, 손님을 들이는 일, 수익을 나누는 일은 집들이 모여 앉아 의논한다. 정한 규칙은 대체로 지켜진다.#!"
+ latria_brothel_consolidated: "결집"
+ latria_brothel_consolidated_desc: "#weak 영업이 본가의 손으로 모여들기 시작하고, 누가 드나드는지도 본가에 알린다. 집들은 말을 아끼지만, 무슨 일이든 먼저 본가의 눈치를 본다.#!"
+ latria_brothel_unified: "일체"
+ latria_brothel_unified_desc: "#weak 위아래가 한 간판을 걸고, 나아가고 물러섬은 본가의 뜻을 따른다. 바깥에서는 한 집안만 보일 뿐, 그 뒤에 누구의 손이 있는지는 알지 못한다.#!"

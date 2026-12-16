@@ -1,0 +1,22 @@
+﻿l_english:
+ latria_brothel_house_unity: "Harlotry Unity"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "Unity"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "Harlotry Unity"
+
+ game_concept_latria_brothel_house_unity: "Harlotry Unity"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ is the bond between the brothels of one [house|E]: at one end every house keeps its own door and its own books, at the other they speak with one voice under one sign.\n\nThere are five stages, each giving the members of the house different boons and penalties.\n\n[house_heads|E] have more sway over this bond than other members."
+ game_concept_latria_brothel_house_unity_level: "Harlotry Unity Level"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ is the current stage of [latria_brothel_house_unity|E].\n\nThere are five stages:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "Scattered"
+ latria_brothel_scattered_desc: "#weak Every house keeps to its own door, and guests know the face in the yard rather than the family name. Each keeps its own books, and none asks after another's.#!"
+ latria_brothel_independent: "Independent"
+ latria_brothel_independent_desc: "#weak Every house decides for itself and finds its own way through trouble. Their signboards hang close together, but their minds do not.#!"
+ latria_brothel_in_accord: "In Accord"
+ latria_brothel_in_accord_desc: "#weak Prices, guests and the splitting of the take are matters the houses sit down to settle. What they agree on mostly holds.#!"
+ latria_brothel_consolidated: "Consolidated"
+ latria_brothel_consolidated_desc: "#weak The trade is drifting into the hands of the head house, and comings and goings are reported to it. The houses say little, but they look to the head house first.#!"
+ latria_brothel_unified: "Unified"
+ latria_brothel_unified_desc: "#weak One sign hangs over all of them, and the head house sets the course. Outsiders know only the one house, not whose hands lie behind it.#!"

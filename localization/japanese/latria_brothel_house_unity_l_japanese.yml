@@ -1,0 +1,22 @@
+﻿l_japanese:
+ latria_brothel_house_unity: "売春業の結束"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "結束"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "売春業の結束"
+
+ game_concept_latria_brothel_house_unity: "売春業の結束"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$は一つの[house|E]に連なる院と院の間の情である。一方の端では各院が自らの戸口と帳面を守り、もう一方の端では上下が同じ声で語り、一つの看板を掲げる。\n\n五つの段階があり、それぞれが家族の成員に異なる利と罰をもたらす。\n\n[house_heads|E]は他の成員よりもこの情を左右する。"
+ game_concept_latria_brothel_house_unity_level: "売春業の結束段階"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$は[latria_brothel_house_unity|E]の現在の段階である。\n\n五つの段階がある：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "分散"
+ latria_brothel_scattered_desc: "#weak それぞれの家が自分の戸口を守り、客は家名ではなく庭先の顔を覚えている。帳面も別々で、互いに尋ねることもない。#!"
+ latria_brothel_independent: "自立"
+ latria_brothel_independent_desc: "#weak 何事も家ごとに決め、困り事もそれぞれの道を探す。看板は近くに並んでも、心は一つに寄らない。#!"
+ latria_brothel_in_accord: "協議"
+ latria_brothel_in_accord_desc: "#weak 値段、客の回し方、上がりの分配は、各家が席に着いて話し合う。決めた作法は、たいてい守られる。#!"
+ latria_brothel_consolidated: "集約"
+ latria_brothel_consolidated_desc: "#weak 商いが本家の手に集まりはじめ、誰が出入りしたかも本家へ届け出るようになった。各家は口には出さぬが、まず本家の顔色をうかがう。#!"
+ latria_brothel_unified: "一体"
+ latria_brothel_unified_desc: "#weak 上下が一つの看板を掲げ、進退は本家の采配に従う。外から見れば一つの家にすぎず、その裏に誰の手があるかも知られない。#!"

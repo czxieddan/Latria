@@ -1,0 +1,22 @@
+﻿l_spanish:
+ latria_brothel_house_unity: "Unidad de la rufianería"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "Unidad"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "Unidad de la rufianería"
+
+ game_concept_latria_brothel_house_unity: "Unidad de la rufianería"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ es el vínculo entre las casas de un [house|E]: en un extremo cada una cuida su puerta y sus cuentas, en el otro todas hablan con una sola voz bajo un mismo letrero.\n\nHay cinco grados, y cada uno da a los miembros de la casa distintas ventajas y penalizaciones.\n\nLos [house_heads|E] tienen más influencia sobre este vínculo que el resto de los miembros."
+ game_concept_latria_brothel_house_unity_level: "Grado de unidad de la rufianería"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ es el grado actual de [latria_brothel_house_unity|E].\n\nHay cinco grados:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "Dispersa"
+ latria_brothel_scattered_desc: "#weak Cada casa cuida su propia puerta, y los clientes conocen la cara del patio, no el apellido de la familia. Cada una lleva sus cuentas y no pregunta por las ajenas.#!"
+ latria_brothel_independent: "Independiente"
+ latria_brothel_independent_desc: "#weak Cada casa decide por su cuenta y busca su propio camino en los apuros. Los letreros cuelgan juntos, pero los ánimos no.#!"
+ latria_brothel_in_accord: "En acuerdo"
+ latria_brothel_in_accord_desc: "#weak Los precios, los clientes y el reparto de la ganancia se tratan en común. Lo que acuerdan, por lo general se sostiene.#!"
+ latria_brothel_consolidated: "Consolidada"
+ latria_brothel_consolidated_desc: "#weak El negocio va pasando a manos de la casa mayor, y quien entra o sale ha de dar aviso. Las casas hablan poco, pero miran primero a la casa mayor.#!"
+ latria_brothel_unified: "Unificada"
+ latria_brothel_unified_desc: "#weak Un solo letrero cubre a todas, y la casa mayor marca el rumbo. Los de fuera conocen una sola casa, no las manos que hay detrás.#!"

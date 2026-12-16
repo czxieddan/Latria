@@ -1,0 +1,22 @@
+﻿l_simp_chinese:
+ latria_brothel_house_unity: "娼业团结度"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "团结度"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "娼业团结度"
+
+ game_concept_latria_brothel_house_unity: "娼业团结度"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$是一户[house|E]里各院之间的情分：一头各守门户、各记各账，一头上下同声、共挂一块招牌。\n\n共有五等，每一等给家族成员不同的增益与惩罚。\n\n[house_heads|E]比寻常成员更能牵动这份情分。"
+ game_concept_latria_brothel_house_unity_level: "娼业团结等级"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$是[latria_brothel_house_unity|E]当前所在的等第。\n\n共有五等：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "离散"
+ latria_brothel_scattered_desc: "#weak 各院守着自己的门，客人认的是院里的人，不是这家的姓。账各记各的，谁也不问谁。#!"
+ latria_brothel_independent: "自立"
+ latria_brothel_independent_desc: "#weak 各家拿各家的主意，遇上事也各自找门路。招牌挂得近，心不在一处。#!"
+ latria_brothel_in_accord: "共议"
+ latria_brothel_in_accord_desc: "#weak 减价、迎客、分账，这些事各院会坐下来议。议定的规矩，大多还作数。#!"
+ latria_brothel_consolidated: "归拢"
+ latria_brothel_consolidated_desc: "#weak 生意渐渐拢到总号手里，客来客去也要报一声。各院嘴上不说，遇事先看总号的意思。#!"
+ latria_brothel_unified: "一体"
+ latria_brothel_unified_desc: "#weak 上下共一块招牌，进退都听总号的。外人只知这一家，不晓得里头还有谁的手笔。#!"

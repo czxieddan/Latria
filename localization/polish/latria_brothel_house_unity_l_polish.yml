@@ -1,0 +1,22 @@
+﻿l_polish:
+ latria_brothel_house_unity: "Jedność nierządu"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "Jedność"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "Jedność nierządu"
+
+ game_concept_latria_brothel_house_unity: "Jedność nierządu"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ to więź między domami jednego [house|E]: z jednej strony każdy pilnuje własnego progu i własnych ksiąg, z drugiej wszyscy mówią jednym głosem pod jednym szyldem.\n\nIstnieje pięć poziomów, a każdy daje członkom rodu różne korzyści i kary.\n\n[house_heads|E] mają większy wpływ na tę więź niż pozostali członkowie."
+ game_concept_latria_brothel_house_unity_level: "Poziom jedności nierządu"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ to obecny poziom [latria_brothel_house_unity|E].\n\nIstnieje pięć poziomów:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "Rozproszenie"
+ latria_brothel_scattered_desc: "#weak Każdy dom trzyma się własnych drzwi, a goście znają twarz na podwórzu, nie nazwisko rodziny. Każdy prowadzi własne księgi i nikt nie pyta o cudze.#!"
+ latria_brothel_independent: "Samodzielność"
+ latria_brothel_independent_desc: "#weak Każdy dom sam o sobie stanowi i sam szuka wyjścia z kłopotów. Szyldy wiszą blisko siebie, ale myśli już nie.#!"
+ latria_brothel_in_accord: "Porozumienie"
+ latria_brothel_in_accord_desc: "#weak Ceny, gości i podział utargu domy omawiają przy wspólnym stole. To, co uradzą, zwykle się trzyma.#!"
+ latria_brothel_consolidated: "Konsolidacja"
+ latria_brothel_consolidated_desc: "#weak Handel powoli przechodzi w ręce domu głównego, a kto wchodzi i wychodzi, ma być zgłaszane. Domy milczą, ale najpierw patrzą na dom główny.#!"
+ latria_brothel_unified: "Zjednoczenie"
+ latria_brothel_unified_desc: "#weak Jeden szyld wisi nad nimi wszystkimi, a dom główny wytycza drogę. Obcy znają tylko jeden dom, nie wiedzą, czyje ręce za nim stoją.#!"

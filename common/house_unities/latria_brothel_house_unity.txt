@@ -1,0 +1,68 @@
+﻿# Brothel house unity. The low end is each house keeping its own door; the
+# high end is every house trading under one sign. Every stage one step higher
+# puts more of the trade under the head house, with less room for the members.
+# Stage icons reuse the vanilla stage art until dedicated art is drawn.
+latria_brothel_house_unity = {
+	default_value = 100
+	min_value = 0
+
+	icon = "gfx/interface/icons/latria_brothel_house_unity.dds"
+
+	latria_brothel_scattered = {
+		icon = divided
+		points = 40
+
+		modifiers = {
+			dynasty_house_opinion = 20
+			monthly_income_mult = 0.1
+			monthly_lifestyle_xp_gain_mult = 0.1
+			monthly_dynasty_prestige = -0.2
+		}
+	}
+
+	latria_brothel_independent = {
+		icon = fractious
+		points = 40
+
+		modifiers = {
+			dynasty_house_opinion = 10
+			monthly_income_mult = 0.05
+			monthly_lifestyle_xp_gain_mult = 0.05
+			monthly_dynasty_prestige = -0.1
+		}
+	}
+
+	latria_brothel_in_accord = {
+		icon = independent
+		points = 40
+
+		modifiers = {
+			dynasty_house_opinion = -5
+			enemy_hostile_scheme_success_chance_add = 10
+		}
+	}
+
+	latria_brothel_consolidated = {
+		icon = cooperative
+		points = 40
+
+		modifiers = {
+			dynasty_house_opinion = -10
+			monthly_income_mult = 0.05
+			monthly_prestige_gain_mult = 0.1
+			monthly_dynasty_prestige = 0.1
+		}
+	}
+
+	latria_brothel_unified = {
+		icon = concerted
+		points = 41
+
+		modifiers = {
+			dynasty_house_opinion = -20
+			monthly_income_mult = 0.1
+			monthly_prestige_gain_mult = 0.2
+			monthly_dynasty_prestige = 0.2
+		}
+	}
+}

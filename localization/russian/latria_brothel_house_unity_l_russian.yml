@@ -1,0 +1,22 @@
+﻿l_russian:
+ latria_brothel_house_unity: "Единство блудного дела"
+ latria_brothel_house_unity_concept: "[latria_brothel_house_unity|E]"
+ latria_brothel_house_unity_short_name: "Единство"
+ latria_brothel_house_unity_level_concept: "[latria_brothel_house_unity_level|E]"
+ latria_brothel_house_unity_button_label: "Единство блудного дела"
+
+ game_concept_latria_brothel_house_unity: "Единство блудного дела"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ — это связь между домами одного [house|E]: на одном конце каждый держится своего крыльца и своих книг, на другом все говорят в один голос под одной вывеской.\n\nВсего пять ступеней, и каждая даёт членам дома свои выгоды и кары.\n\n[house_heads|E] влияют на эту связь сильнее прочих членов."
+ game_concept_latria_brothel_house_unity_level: "Ступень единства блудного дела"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ — текущая ступень [latria_brothel_house_unity|E].\n\nВсего пять ступеней:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+
+ latria_brothel_scattered: "Разрозненность"
+ latria_brothel_scattered_desc: "#weak Каждый дом держится своего крыльца, и гости знают лицо во дворе, а не имя семьи. Счёт каждый ведёт свой, и чужого не спрашивает.#!"
+ latria_brothel_independent: "Самостоятельность"
+ latria_brothel_independent_desc: "#weak Каждый дом решает сам за себя и в беде ищет свой путь. Вывески висят рядом, а мысли врозь.#!"
+ latria_brothel_in_accord: "Согласие"
+ latria_brothel_in_accord_desc: "#weak Цены, гостей и долю с выручки дома обсуждают сообща. Что порешили, то большей частью и держится.#!"
+ latria_brothel_consolidated: "Сплочение"
+ latria_brothel_consolidated_desc: "#weak Промысел понемногу стекается в руки головного дома, и о каждом, кто пришёл или ушёл, положено доносить. Дома молчат, но прежде всего смотрят на головной дом.#!"
+ latria_brothel_unified: "Единство"
+ latria_brothel_unified_desc: "#weak Одна вывеска висит над всеми, и головной дом задаёт ход. Чужие знают лишь один дом, а чьи руки за ним стоят — не ведают.#!"
