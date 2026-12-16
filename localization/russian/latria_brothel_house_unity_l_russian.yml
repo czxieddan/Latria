@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Единство блудного дела"
 
  game_concept_latria_brothel_house_unity: "Единство блудного дела"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ — это связь между домами одного [house|E]: на одном конце каждый держится своего крыльца и своих книг, на другом все говорят в один голос под одной вывеской.\n\nВсего пять ступеней, и каждая даёт членам дома свои выгоды и кары.\n\n[house_heads|E] влияют на эту связь сильнее прочих членов."
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ отражает методы работы [latria_brothel_family_possessive|E] и отношение её членов друг к другу.\n\nСуществует несколько [latria_brothel_house_unity_levels|E], каждый из которых даёт членам [house|E] определённые бонусы и штрафы.\n\n$game_concept_latria_brothel_house_unity$ меняется в зависимости от действий семейства в целом.\n\n[house_heads|E] обычно оказывают большее влияние на $game_concept_latria_brothel_house_unity$ своего дома, чем остальные его члены."
  game_concept_latria_brothel_house_unity_level: "Ступень единства блудного дела"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ — текущая ступень [latria_brothel_house_unity|E].\n\nВсего пять ступеней:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Ступени единства блудного дела"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ — текущее состояние [latria_brothel_house_unity|E]. Действующая ступень меняется по мере роста или падения единства, и каждая ступень даёт членам [house|E] различные бонусы и штрафы.\n\nВсего пять различных ступеней:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Разрозненность"
  latria_brothel_scattered_desc: "#weak Каждый дом держится своего крыльца, и гости знают лицо во дворе, а не имя семьи. Счёт каждый ведёт свой, и чужого не спрашивает.#!"

@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "売春業の結束"
 
  game_concept_latria_brothel_house_unity: "売春業の結束"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$は一つの[house|E]に連なる院と院の間の情である。一方の端では各院が自らの戸口と帳面を守り、もう一方の端では上下が同じ声で語り、一つの看板を掲げる。\n\n五つの段階があり、それぞれが家族の成員に異なる利と罰をもたらす。\n\n[house_heads|E]は他の成員よりもこの情を左右する。"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$とは、[latria_brothel_family_possessive|E]の行動様式や、その成員同士の互いへの態度を表すものです。\n\n複数の[latria_brothel_house_unity_levels|E]が存在し、それぞれが[house|E]の成員にさまざまな利益と不利益をもたらします。\n\n$game_concept_latria_brothel_house_unity$は家族全体の行動に応じて変化します。\n\n[house_heads|E]は通常、一族の$game_concept_latria_brothel_house_unity$に対して他の成員よりも大きな影響力を持っています。"
  game_concept_latria_brothel_house_unity_level: "売春業の結束段階"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$は[latria_brothel_house_unity|E]の現在の段階である。\n\n五つの段階がある：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "売春業の結束段階"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$は[latria_brothel_house_unity|E]の現在の状態です。結束の上下に応じて有効な段階も変わり、各段階は[house|E]の成員に異なる利益と不利益をもたらします。\n\n五つの異なる段階があります：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "分散"
  latria_brothel_scattered_desc: "#weak それぞれの家が自分の戸口を守り、客は家名ではなく庭先の顔を覚えている。帳面も別々で、互いに尋ねることもない。#!"

@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "娼业团结度"
 
  game_concept_latria_brothel_house_unity: "娼业团结度"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$是一户[house|E]里各院之间的情分：一头各守门户、各记各账，一头上下同声、共挂一块招牌。\n\n共有五等，每一等给家族成员不同的增益与惩罚。\n\n[house_heads|E]比寻常成员更能牵动这份情分。"
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$代表[latria_brothel_family_possessive|E]的行事风格，以及其成员间的态度。\n\n存在多个[latria_brothel_house_unity_levels|E]，每个都会对[house|E]成员施加不同的增益与惩罚。\n\n$game_concept_latria_brothel_house_unity$会根据家族整体的行动而变化。\n\n与普通成员相比，[house_heads|E]通常对其家族的$game_concept_latria_brothel_house_unity$拥有更大的影响力。"
  game_concept_latria_brothel_house_unity_level: "娼业团结等级"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$是[latria_brothel_house_unity|E]当前所在的等第。\n\n共有五等：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "娼业团结等级"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$是[latria_brothel_house_unity|E]的当前状态。每一级都会为[house|E]成员提供不同的增益与惩罚。\n\n共有五种不同的等级：\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "离散"
  latria_brothel_scattered_desc: "#weak 各院守着自己的门，客人认的是院里的人，不是这家的姓。账各记各的，谁也不问谁。#!"

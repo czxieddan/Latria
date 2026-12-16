@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Unité de la maquerellerie"
 
  game_concept_latria_brothel_house_unity: "Unité de la maquerellerie"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ est le lien entre les maisons closes d’une [house|E] : d’un côté chacune garde sa porte et ses comptes, de l’autre toutes parlent d’une voix sous une même enseigne.\n\nIl y a cinq niveaux, chacun offrant aux membres de la maison des avantages et des inconvénients différents.\n\nLes [house_heads|E] ont plus de prise sur ce lien que les autres membres."
+ game_concept_latria_brothel_house_unity_desc: "L’$game_concept_latria_brothel_house_unity|l$ reflète les pratiques d’une [latria_brothel_family|E] et les relations entre ses membres.\n\nIl existe plusieurs [latria_brothel_house_unity_levels|E], chacun apportant divers avantages et inconvénients aux membres de la [house|E].\n\nL’$game_concept_latria_brothel_house_unity|l$ évolue en fonction des actions menées par la famille dans son ensemble.\n\nEn général, les [house_heads|E] exercent une plus grande influence sur l’$game_concept_latria_brothel_house_unity|l$ de leur maison que les autres membres."
  game_concept_latria_brothel_house_unity_level: "Niveau d’unité de la maquerellerie"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ est le niveau actuel de [latria_brothel_house_unity|E].\n\nIl y a cinq niveaux :\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Niveaux d’unité de la maquerellerie"
+ game_concept_latria_brothel_house_unity_level_desc: "Le $game_concept_latria_brothel_house_unity_level$ est l’état actuel de l’$game_concept_latria_brothel_house_unity|l$. Le niveau actif change à mesure que l’unité monte ou descend, et chaque niveau accorde aux membres d’une [house|E] divers avantages et inconvénients.\n\nIl existe cinq niveaux différents :\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Dispersée"
  latria_brothel_scattered_desc: "#weak Chaque maison garde sa porte, et les clients connaissent le visage de la cour plutôt que le nom de la famille. Chacune tient ses comptes, sans demander ceux des autres.#!"

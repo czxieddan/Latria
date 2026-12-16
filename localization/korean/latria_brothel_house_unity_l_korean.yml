@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "창업 통합"
 
  game_concept_latria_brothel_house_unity: "창업 통합"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$는 한 [house|E]의 여러 집안 사이의 정이다. 한쪽 끝에서는 저마다 제 문전과 장부를 지키고, 다른 쪽 끝에서는 위아래가 한 목소리로 말하며 한 간판을 건다.\n\n다섯 단계가 있으며, 단계마다 가문 구성원에게 다른 이득과 벌을 준다.\n\n[house_heads|E]는 다른 구성원보다 이 정에 더 큰 영향을 미친다."
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$은 [latria_brothel_family_possessive|E] 운영 방식 및 구성원이 서로를 어떻게 대하는지를 알 수 있는 척도입니다.\n\n여러 개의 [latria_brothel_house_unity_levels|E]이 있으며, 각 단계는 [house|E] 구성원에게 다양한 이로운 효과와 불이익을 제공합니다.\n\n$game_concept_latria_brothel_house_unity$은 가문 전체의 행동에 따라 달라집니다.\n\n일반적으로 [house_heads|E]은 집안의 $game_concept_latria_brothel_house_unity$에 다른 구성원보다 더 큰 영향을 줍니다."
  game_concept_latria_brothel_house_unity_level: "창업 통합 단계"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$는 [latria_brothel_house_unity|E]의 현재 단계다.\n\n다섯 단계가 있다:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "창업 통합 단계"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$는 [latria_brothel_house_unity|E]의 현재 상태입니다. 통합이 오르거나 내리면 유효한 단계도 바뀌며, 각 단계는 [house|E] 구성원에게 다양한 이로운 효과와 불이익을 제공합니다.\n\n다섯 가지의 서로 다른 단계가 있습니다:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "분산"
  latria_brothel_scattered_desc: "#weak 저마다 제 문전을 지키고, 손님은 집안 성씨가 아니라 마당의 얼굴을 기억한다. 장부도 따로라 서로 묻지 않는다.#!"

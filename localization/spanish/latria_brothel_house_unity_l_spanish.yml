@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Unidad de la rufianería"
 
  game_concept_latria_brothel_house_unity: "Unidad de la rufianería"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ es el vínculo entre las casas de un [house|E]: en un extremo cada una cuida su puerta y sus cuentas, en el otro todas hablan con una sola voz bajo un mismo letrero.\n\nHay cinco grados, y cada uno da a los miembros de la casa distintas ventajas y penalizaciones.\n\nLos [house_heads|E] tienen más influencia sobre este vínculo que el resto de los miembros."
+ game_concept_latria_brothel_house_unity_desc: "La $game_concept_latria_brothel_house_unity$ representa los procedimientos de una [latria_brothel_family|E] y la actitud que los miembros tienen entre ellos.\n\nHay varias [latria_brothel_house_unity_levels|E] y cada una proporciona diversos beneficios y penalizaciones a los miembros de la [house|E].\n\nLa $game_concept_latria_brothel_house_unity$ cambia según las acciones de la familia en su conjunto.\n\nGeneralmente, los [house_heads|E] tienen un grado mayor de influencia sobre la $game_concept_latria_brothel_house_unity$ de su casa que otros miembros."
  game_concept_latria_brothel_house_unity_level: "Grado de unidad de la rufianería"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ es el grado actual de [latria_brothel_house_unity|E].\n\nHay cinco grados:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Grados de unidad de la rufianería"
+ game_concept_latria_brothel_house_unity_level_desc: "El $game_concept_latria_brothel_house_unity_level$ es el estado actual de la $game_concept_latria_brothel_house_unity$. El grado activo cambia a medida que la unidad sube o baja, y cada grado proporciona a los miembros de una [house|E] diversos beneficios y penalizaciones.\n\nHay cinco grados diferentes:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Dispersa"
  latria_brothel_scattered_desc: "#weak Cada casa cuida su propia puerta, y los clientes conocen la cara del patio, no el apellido de la familia. Cada una lleva sus cuentas y no pregunta por las ajenas.#!"

@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Jedność nierządu"
 
  game_concept_latria_brothel_house_unity: "Jedność nierządu"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ to więź między domami jednego [house|E]: z jednej strony każdy pilnuje własnego progu i własnych ksiąg, z drugiej wszyscy mówią jednym głosem pod jednym szyldem.\n\nIstnieje pięć poziomów, a każdy daje członkom rodu różne korzyści i kary.\n\n[house_heads|E] mają większy wpływ na tę więź niż pozostali członkowie."
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ odzwierciedla sposób działania [latria_brothel_family_possessive|El] oraz wzajemne stosunki jej członków.\n\nIstnieje kilka [latria_brothel_house_unity_levels|El], z których każdy zapewnia członkom [house|E] różne korzyści i kary.\n\n$game_concept_latria_brothel_house_unity$ zmienia się w zależności od działań rodziny jako całości.\n\n[house_heads|E] mają zazwyczaj większy wpływ na $game_concept_latria_brothel_house_unity$ swojego rodu niż inni jego członkowie."
  game_concept_latria_brothel_house_unity_level: "Poziom jedności nierządu"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ to obecny poziom [latria_brothel_house_unity|E].\n\nIstnieje pięć poziomów:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Poziomy jedności nierządu"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ to obecny stan [latria_brothel_house_unity|E]. Aktywny poziom zmienia się wraz ze wzrostem lub spadkiem jedności, a każdy poziom zapewnia członkom [house|E] różne korzyści i kary.\n\nIstnieje pięć różnych poziomów:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Rozproszenie"
  latria_brothel_scattered_desc: "#weak Każdy dom trzyma się własnych drzwi, a goście znają twarz na podwórzu, nie nazwisko rodziny. Każdy prowadzi własne księgi i nikt nie pyta o cudze.#!"

@@ -16,3 +16,9 @@ latria_brothel_house = {
 	parent = domicile
 	alias = { latria_brothel_house_i }
 }
+
+# Houses that live by the brothel trade, styled after the vanilla merchant_family concept.
+latria_brothel_family = {
+	parent = house
+	alias = { latria_brothel_families latria_brothel_family_possessive }
+}

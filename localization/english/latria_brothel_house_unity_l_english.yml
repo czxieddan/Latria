@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Harlotry Unity"
 
  game_concept_latria_brothel_house_unity: "Harlotry Unity"
- game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ is the bond between the brothels of one [house|E]: at one end every house keeps its own door and its own books, at the other they speak with one voice under one sign.\n\nThere are five stages, each giving the members of the house different boons and penalties.\n\n[house_heads|E] have more sway over this bond than other members."
+ game_concept_latria_brothel_house_unity_desc: "$game_concept_latria_brothel_house_unity$ represents a [latria_brothel_family_possessive|E] modus operandi, and the attitude its members have toward each other.\n\nThere are several [latria_brothel_house_unity_levels|E], each applying different benefits and penalties to [house|E] members.\n\n$game_concept_latria_brothel_house_unity$ changes depending on the actions of the family as a whole.\n\n[house_heads|E] generally have a greater degree of influence over their House's $game_concept_latria_brothel_house_unity$ than other members."
  game_concept_latria_brothel_house_unity_level: "Harlotry Unity Level"
- game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ is the current stage of [latria_brothel_house_unity|E].\n\nThere are five stages:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Harlotry Unity Levels"
+ game_concept_latria_brothel_house_unity_level_desc: "$game_concept_latria_brothel_house_unity_level$ is the current state of [latria_brothel_house_unity|E]. The active level changes as unity rises or falls, and each level provides the members of a [house|E] with various benefits and penalties.\n\nThere are five different levels:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Scattered"
  latria_brothel_scattered_desc: "#weak Every house keeps to its own door, and guests know the face in the yard rather than the family name. Each keeps its own books, and none asks after another's.#!"

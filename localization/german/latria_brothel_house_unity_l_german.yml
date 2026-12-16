@@ -6,9 +6,10 @@
  latria_brothel_house_unity_button_label: "Einigkeit des Hurenwesens"
 
  game_concept_latria_brothel_house_unity: "Einigkeit des Hurenwesens"
- game_concept_latria_brothel_house_unity_desc: "Die $game_concept_latria_brothel_house_unity$ ist das Band zwischen den Häusern einer [house|E]: An einem Ende hält jedes Haus seine eigene Tür und seine eigenen Bücher, am anderen sprechen alle mit einer Stimme unter einem Schild.\n\nEs gibt fünf Stufen, jede gibt den Mitgliedern des Hauses andere Vor- und Nachteile.\n\n[house_heads|E] haben mehr Einfluss auf dieses Band als andere Mitglieder."
+ game_concept_latria_brothel_house_unity_desc: "Die $game_concept_latria_brothel_house_unity$ zeigt, wie eine [latria_brothel_family|E] ihr Gewerbe führt und welche Haltung die Mitglieder zueinander haben.\n\nEs gibt mehrere [latria_brothel_house_unity_levels|E], die bei [house|E]-Mitgliedern für verschiedene Vorteile und Abzüge sorgen.\n\nDie $game_concept_latria_brothel_house_unity$ ändert sich je nach den Taten der Familie als Ganzes.\n\n[house_heads|E] besitzen allgemein einen größeren Einfluss auf die $game_concept_latria_brothel_house_unity$ des eigenen Hauses als andere Mitglieder."
  game_concept_latria_brothel_house_unity_level: "Stufe der Einigkeit des Hurenwesens"
- game_concept_latria_brothel_house_unity_level_desc: "Die $game_concept_latria_brothel_house_unity_level$ ist die aktuelle Stufe der $game_concept_latria_brothel_house_unity$.\n\nEs gibt fünf Stufen:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
+ game_concept_latria_brothel_house_unity_levels: "Stufen der Einigkeit des Hurenwesens"
+ game_concept_latria_brothel_house_unity_level_desc: "Die $game_concept_latria_brothel_house_unity_level$ ist der aktuelle Zustand der $game_concept_latria_brothel_house_unity$. Die aktive Stufe ändert sich mit dem Steigen oder Fallen der Einigkeit, und jede Stufe verleiht den Mitgliedern eines [house|E] verschiedene Vorteile und Abzüge.\n\nEs gibt fünf verschiedene Stufen:\n[GetCurrentHouseUnityStagesDescForLocalPlayer]"
 
  latria_brothel_scattered: "Zersplittert"
  latria_brothel_scattered_desc: "#weak Jedes Haus hält sich an seine eigene Tür, und die Gäste kennen das Gesicht im Hof, nicht den Namen der Familie. Jedes führt seine eigenen Bücher, und keines fragt nach den anderen.#!"
