@@ -1,9 +1,11 @@
-﻿# Beating option: the guardian sheds minor stress, the ward takes minor stress and rolls each outcome on its own.
+﻿# Beating option: the guardian sheds minor stress, the ward rolls each outcome on its own, and may die if the beating is brutal enough.
 latria_guardian_discipline_beat = {
 	add_stress = minor_stress_impact_loss
 	scope:ward = {
 		latria_guardian_discipline_ward_outcome = yes
 	}
+	save_scope_as = latria_discipline_beating_target
+	latria_guardian_discipline_ward_may_be_beaten_to_death = yes
 }
 
 latria_guardian_discipline_ward_outcome = {
@@ -16,6 +18,29 @@ latria_guardian_discipline_ward_outcome = {
 latria_guardian_discipline_ward_learns = {
 	random = {
 		chance = 35
+		compare_modifier = {
+			trigger = { stress >= 1 }
+			value = stress
+			multiplier = -1
+			divisor = 4
+		}
+		compare_modifier = {
+			trigger = { prowess <= scope:root.prowess }
+			value = prowess
+			multiplier = -0.5
+			divisor = 2
+		}
+		compare_modifier = {
+			trigger = { learning >= 4 }
+			value = learning
+			multiplier = -0.5
+			divisor = 2
+		}
+		compare_modifier = {
+			trigger = { NOT = { has_focus = education_learning } }
+			value = 0
+			multiplier = -10
+		}
 		add_learning_skill = 1
 	}
 }
@@ -28,6 +53,31 @@ latria_guardian_discipline_ward_becomes_masochistic = {
 		}
 		random = {
 			chance = 20
+			compare_modifier = {
+				trigger = { stress >= 1 }
+				value = stress
+				multiplier = {
+					value = 12
+					divide = max_stress_gain_threshold
+				}
+			}
+			compare_modifier = {
+				trigger = { prowess <= scope:root.prowess }
+				value = prowess
+				multiplier = -1
+				divisor = 4
+			}
+			compare_modifier = {
+				trigger = { learning >= 6 }
+				value = learning
+				multiplier = -0.5
+				divisor = 2
+			}
+			compare_modifier = {
+				trigger = { has_trait = content }
+				value = 0
+				multiplier = -10
+			}
 			add_trait = latria_masochistic
 		}
 	}
@@ -36,10 +86,96 @@ latria_guardian_discipline_ward_becomes_masochistic = {
 latria_guardian_discipline_ward_is_wounded = {
 	random = {
 		chance = 15
+		compare_modifier = {
+			trigger = { stress >= 1 }
+			value = stress
+			multiplier = {
+				value = 12
+				divide = max_stress_gain_threshold
+			}
+		}
+		compare_modifier = {
+			trigger = { prowess <= scope:root.prowess }
+			value = prowess
+			multiplier = -1
+			divisor = 2
+		}
+		compare_modifier = {
+			trigger = { NOT = { has_trait = tough } }
+			value = 0
+			multiplier = 10
+		}
 		increase_wounds_effect = { REASON = beaten }
 	}
 }
 
 latria_guardian_discipline_ward_stressed = {
-	add_stress = minor_stress_impact_gain
+	random = {
+		chance = 100
+		compare_modifier = {
+			trigger = { has_trait = stressed }
+			value = 0
+			multiplier = 10
+		}
+		compare_modifier = {
+			trigger = { has_trait = content }
+			value = 0
+			multiplier = -10
+		}
+		add_stress = minor_stress_impact_gain
+	}
+}
+
+# Death depends on the prowess gap and the guardian's current stress level.
+latria_guardian_discipline_ward_may_be_beaten_to_death = {
+	if = {
+		limit = {
+			exists = scope:latria_discipline_beating_target
+			is_alive = yes
+		}
+		scope:latria_discipline_beating_target = {
+			latria_guardian_discipline_beaten_to_death = yes
+		}
+	}
+}
+
+latria_guardian_discipline_beaten_to_death = {
+	random = {
+		chance = 2
+		compare_modifier = {
+			trigger = { stress >= 1 }
+			value = stress
+			multiplier = {
+				value = 12
+				divide = max_stress_gain_threshold
+			}
+		}
+		compare_modifier = {
+			trigger = { prowess <= scope:root.prowess }
+			value = prowess
+			multiplier = -1
+			divisor = 4
+		}
+		compare_modifier = {
+			trigger = { learning >= 6 }
+			value = learning
+			multiplier = -0.5
+			divisor = 2
+		}
+		compare_modifier = {
+			trigger = { prowess > scope:root.prowess }
+			value = prowess
+			multiplier = 0.25
+			divisor = 2
+		}
+		compare_modifier = {
+			trigger = { has_trait = stressed }
+			value = 0
+			multiplier = 5
+		}
+		death = {
+			death_reason = death_beaten
+			killer = scope:root
+		}
+	}
 }
