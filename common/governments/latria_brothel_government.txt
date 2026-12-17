@@ -62,6 +62,8 @@ latria_brothel_government = {
 		latria_government_is_brothel
 		government_has_treasury
 		government_uses_landless_lifestyle_perks
+		# Skipped by events/latria_treasury_budget_override.txt
+		latria_cannot_enact_budget
 	}
 
 	color = hsv{ 0.93 0.55 0.62 }
