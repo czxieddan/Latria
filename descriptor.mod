@@ -1,4 +1,4 @@
-version="0.3.121"
+version="0.3.122"
 tags={
 	"Gameplay"
 	"Character Interactions"
