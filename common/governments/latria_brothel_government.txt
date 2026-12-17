@@ -10,9 +10,9 @@ latria_brothel_government = {
 		allow_out_of_realm_inheritance = yes
 		use_as_base_on_landed = yes
 		# Treasury purse for night and redemption takings, courtesan salaries and
-		# domicile building upgrades. Landless with no tax base, so no
-		# monthly_treasury_from_vassals conversion, and other gold costs stay
-		# gold: replace_gold_cost_by_treasury stays off.
+		# domicile building upgrades. Tax income that does reach the house keeps
+		# 65% in treasury; other gold costs stay gold:
+		# replace_gold_cost_by_treasury stays off.
 		treasury = yes
 		can_have_vassal_suzerain = yes
 		profit_trade_routes = no
@@ -40,6 +40,8 @@ latria_brothel_government = {
 	valid_holdings = { tribal_holding church_holding castle_holding city_holding temple_citadel_holding }
 
 	character_modifier = {
+		monthly_treasury_from_vassals = 0.65
+		monthly_treasury_from_non_vassals = 0.65
 		men_at_arms_cap = -99
 		men_at_arms_limit = -99
 		character_travel_speed = 20
