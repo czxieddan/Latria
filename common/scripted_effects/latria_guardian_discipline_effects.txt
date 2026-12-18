@@ -30,20 +30,17 @@ latria_guardian_discipline_ward_learns = {
 		compare_modifier = {
 			trigger = { stress >= 1 }
 			value = stress
-			multiplier = -1
-			divisor = 4
+			multiplier = -0.25
 		}
 		compare_modifier = {
 			trigger = { prowess <= scope:root.prowess }
 			value = prowess
-			multiplier = -0.5
-			divisor = 2
+			multiplier = -0.25
 		}
 		compare_modifier = {
 			trigger = { learning >= 4 }
 			value = learning
-			multiplier = -0.5
-			divisor = 2
+			multiplier = -0.25
 		}
 		compare_modifier = {
 			trigger = { NOT = { has_focus = education_learning } }
@@ -73,14 +70,12 @@ latria_guardian_discipline_ward_becomes_masochistic = {
 			compare_modifier = {
 				trigger = { prowess <= scope:root.prowess }
 				value = prowess
-				multiplier = -1
-				divisor = 4
+				multiplier = -0.25
 			}
 			compare_modifier = {
 				trigger = { learning >= 6 }
 				value = learning
-				multiplier = -0.5
-				divisor = 2
+				multiplier = -0.25
 			}
 			compare_modifier = {
 				trigger = { has_trait = content }
@@ -106,8 +101,7 @@ latria_guardian_discipline_ward_is_wounded = {
 		compare_modifier = {
 			trigger = { prowess <= scope:root.prowess }
 			value = prowess
-			multiplier = -1
-			divisor = 2
+			multiplier = -0.5
 		}
 		compare_modifier = {
 			trigger = { NOT = { has_trait = tough } }
@@ -162,20 +156,17 @@ latria_guardian_discipline_beaten_to_death = {
 		compare_modifier = {
 			trigger = { prowess <= scope:root.prowess }
 			value = prowess
-			multiplier = -1
-			divisor = 4
+			multiplier = -0.25
 		}
 		compare_modifier = {
 			trigger = { learning >= 6 }
 			value = learning
-			multiplier = -0.5
-			divisor = 2
+			multiplier = -0.25
 		}
 		compare_modifier = {
 			trigger = { prowess > scope:root.prowess }
 			value = prowess
-			multiplier = 0.25
-			divisor = 2
+			multiplier = 0.125
 		}
 		compare_modifier = {
 			trigger = { has_trait = stressed }
@@ -204,20 +195,17 @@ latria_guardian_discipline_ward_may_kill_guardian = {
 			compare_modifier = {
 				trigger = { age >= 45 }
 				value = age
-				multiplier = -1
-				divisor = 4
+				multiplier = -0.25
 			}
 			compare_modifier = {
 				trigger = { prowess <= scope:root.prowess }
 				value = scope:root.prowess
-				multiplier = -1
-				divisor = 2
+				multiplier = -0.5
 			}
 			compare_modifier = {
 				trigger = { prowess > scope:root.prowess }
 				value = prowess
-				multiplier = 0.25
-				divisor = 2
+				multiplier = 0.125
 			}
 			compare_modifier = {
 				trigger = { has_trait = brave }
