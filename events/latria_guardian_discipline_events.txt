@@ -44,3 +44,18 @@ latria_guardian_discipline.0001 = {
 		}
 	}
 }
+
+latria_guardian_discipline.0002 = {
+	hidden = yes
+
+	trigger = {
+		exists = scope:latria_discipline_beating_target
+		is_alive = yes
+	}
+
+	immediate = {
+		scope:latria_discipline_beating_target = {
+			latria_guardian_discipline_ward_survived = yes
+		}
+	}
+}

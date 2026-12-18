@@ -1,14 +1,23 @@
-﻿# Beating option: the guardian sheds minor stress, the ward rolls each outcome on its own, and may die if the beating is brutal enough.
+﻿# Beating option: the guardian sheds minor stress, the ward rolls each outcome on its own, and may die if the beating is brutal enough. A temperamental ward may turn on the guardian.
+# The outcome rolls fire from a follow-up event so a ward who dies here is not stressed, taught or wounded afterwards.
 latria_guardian_discipline_beat = {
 	add_stress = minor_stress_impact_loss
-	scope:ward = {
-		latria_guardian_discipline_ward_outcome = yes
-	}
 	save_scope_as = latria_discipline_beating_target
 	latria_guardian_discipline_ward_may_be_beaten_to_death = yes
+	scope:ward = {
+		trigger_event = latria_guardian_discipline.0002
+	}
+	if = {
+		limit = { is_alive = yes }
+		scope:ward = {
+			latria_guardian_discipline_ward_may_kill_guardian = yes
+		}
+	}
 }
 
-latria_guardian_discipline_ward_outcome = {
+
+# Runs only while the ward survived the beating.
+latria_guardian_discipline_ward_survived = {
 	latria_guardian_discipline_ward_learns = yes
 	latria_guardian_discipline_ward_stressed = yes
 	latria_guardian_discipline_ward_becomes_masochistic = yes
@@ -176,6 +185,54 @@ latria_guardian_discipline_beaten_to_death = {
 		death = {
 			death_reason = death_beaten
 			killer = scope:root
+		}
+	}
+}
+
+# The ward must have a volatile temper; the older the guardian and the smaller the prowess gap, the likelier the backlash.
+latria_guardian_discipline_ward_may_kill_guardian = {
+	if = {
+		limit = {
+			OR = {
+				has_trait = impulsive
+				has_trait = callous
+				has_trait = sadistic
+			}
+		}
+		random = {
+			chance = 2
+			compare_modifier = {
+				trigger = { age >= 45 }
+				value = age
+				multiplier = -1
+				divisor = 4
+			}
+			compare_modifier = {
+				trigger = { prowess <= scope:root.prowess }
+				value = scope:root.prowess
+				multiplier = -1
+				divisor = 2
+			}
+			compare_modifier = {
+				trigger = { prowess > scope:root.prowess }
+				value = prowess
+				multiplier = 0.25
+				divisor = 2
+			}
+			compare_modifier = {
+				trigger = { has_trait = brave }
+				value = 0
+				multiplier = -10
+			}
+			compare_modifier = {
+				trigger = { has_trait = craven }
+				value = 0
+				multiplier = 5
+			}
+			death = {
+				death_reason = death_beaten
+				killer = this
+			}
 		}
 	}
 }
