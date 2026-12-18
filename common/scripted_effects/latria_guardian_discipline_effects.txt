@@ -104,7 +104,7 @@ latria_guardian_discipline_ward_is_wounded = {
 			multiplier = -0.5
 		}
 		compare_modifier = {
-			trigger = { NOT = { has_trait = tough } }
+			trigger = { NOT = { has_trait = strong } }
 			value = 0
 			multiplier = 10
 		}
@@ -116,7 +116,7 @@ latria_guardian_discipline_ward_stressed = {
 	random = {
 		chance = 100
 		compare_modifier = {
-			trigger = { has_trait = stressed }
+			trigger = { stress_level >= 1 }
 			value = 0
 			multiplier = 10
 		}
@@ -169,7 +169,7 @@ latria_guardian_discipline_beaten_to_death = {
 			multiplier = 0.125
 		}
 		compare_modifier = {
-			trigger = { has_trait = stressed }
+			trigger = { stress_level >= 1 }
 			value = 0
 			multiplier = 5
 		}
@@ -185,7 +185,8 @@ latria_guardian_discipline_ward_may_kill_guardian = {
 	if = {
 		limit = {
 			OR = {
-				has_trait = impulsive
+				has_trait = irritable
+				has_trait = wrathful
 				has_trait = callous
 				has_trait = sadistic
 			}
