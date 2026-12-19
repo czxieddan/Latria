@@ -22,7 +22,7 @@ latria_night_with_courtesan_pay_effect = {
 		}
 		$WALKER$ = {
 			if = {
-				limit = { government_has_flag = latria_government_is_brothel }
+				limit = { latria_has_brothel_house = yes }
 				save_scope_as = latria_night_house
 			}
 			else = {

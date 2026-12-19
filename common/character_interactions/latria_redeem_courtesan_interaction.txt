@@ -28,7 +28,7 @@ latria_redeem_courtesan_interaction = {
 		}
 		# A house keeps its keeper: only someone outside the house carries one off.
 		trigger_if = {
-			limit = { scope:recipient = { government_has_flag = latria_government_is_brothel } }
+			limit = { scope:recipient = { latria_has_brothel_house = yes } }
 			OR = {
 				scope:actor = scope:recipient
 				NOT = { scope:actor = { is_courtier_of = scope:recipient } }
@@ -99,7 +99,7 @@ latria_redeem_courtesan_interaction = {
 		localization = latria_redeem_use_hook
 		is_valid = {
 			trigger_if = {
-				limit = { scope:recipient = { government_has_flag = latria_government_is_brothel } }
+				limit = { scope:recipient = { latria_has_brothel_house = yes } }
 				scope:actor = { has_usable_hook = scope:recipient }
 			}
 			trigger_else = {
@@ -115,7 +115,7 @@ latria_redeem_courtesan_interaction = {
 		scope:recipient = { save_scope_as = latria_redeem_target }
 		scope:recipient = {
 			if = {
-				limit = { government_has_flag = latria_government_is_brothel }
+				limit = { latria_has_brothel_house = yes }
 				save_scope_as = latria_redeem_owner
 			}
 			else = {

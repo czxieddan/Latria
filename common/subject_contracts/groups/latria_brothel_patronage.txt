@@ -10,7 +10,7 @@ latria_brothel_patronage = {
 	suzerain_heir_succession = yes
 
 	is_valid_tributary_contract = {
-		government_has_flag = latria_government_is_brothel
+		latria_has_brothel_house = yes
 		is_landed = no
 		scope:suzerain = { is_landed = yes }
 	}

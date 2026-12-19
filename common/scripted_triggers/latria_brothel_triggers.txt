@@ -1,4 +1,15 @@
-﻿# Shared checks for the brothel government and its size law.
+﻿# Shared checks for the brothel government, its house and its size law.
+# The house and unity flags advertise a capability. Scripts test them through
+# the two triggers below; the engine still binds the domicile and unity types
+# through the government's domicile_type and house_unity fields.
+latria_uses_brothel_house_unity = {
+	government_has_flag = latria_government_uses_brothel_house_unity
+}
+
+latria_has_brothel_house = {
+	government_has_flag = latria_government_has_brothel_house
+}
+
 latria_brothel_uses_size_law = {
 	government_has_flag = latria_government_is_brothel
 }
@@ -60,8 +71,8 @@ latria_brothel_can_expand_to_kingdom = {
 # Is this character part of a brothel house, as owner or retainer?
 latria_is_brothel_folk = {
 	OR = {
-		government_has_flag = latria_government_is_brothel
-		liege ?= { government_has_flag = latria_government_is_brothel }
+		latria_has_brothel_house = yes
+		liege ?= { latria_has_brothel_house = yes }
 	}
 }
 

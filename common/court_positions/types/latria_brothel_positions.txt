@@ -56,13 +56,13 @@ latria_brothel_keeper_court_position = {
 	}
 
 	is_shown = {
-		government_has_flag = latria_government_is_brothel
+		latria_has_brothel_house = yes
 	}
 
 	valid_position = {
 		custom_tooltip = {
 			text = latria_brothel_government_tt
-			government_has_flag = latria_government_is_brothel
+			latria_has_brothel_house = yes
 		}
 	}
 

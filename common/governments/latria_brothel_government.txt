@@ -24,6 +24,8 @@ latria_brothel_government = {
 
 	domicile_type = latria_brothel_house
 	court_generate_commanders = no
+	# Scripts read the unity through latria_uses_brothel_house_unity; the type
+	# itself has to be bound here, since house_unity is a government field.
 	house_unity = latria_brothel_house_unity
 	# No merchant mechanic or merchant display flags: company laws, company
 	# sentiment and trader perks must not surface for a brothel house. The
@@ -61,7 +63,8 @@ latria_brothel_government = {
 		cannot_be_vassal_or_liege
 		latria_government_is_brothel
 		government_has_treasury
-		# Displayed in the government type tooltip, each localized under its own flag name.
+		# Capability flags: tooltip tags, and the conditions read by
+		# latria_uses_brothel_house_unity and latria_has_brothel_house.
 		latria_government_uses_brothel_house_unity
 		latria_government_has_brothel_house
 		government_uses_landless_lifestyle_perks
