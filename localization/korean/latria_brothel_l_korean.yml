@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "[vassals|E]는 후원자와 [obligations|E]를 정한다"
  latria_brothel_government_obligations: "창업 [obligations|E]"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "[GetGovernment( 'latria_brothel_government' ).GetName]임"
+ latria_government_uses_brothel_house_unity: "[latria_brothel_house_unity|E] 사용"
+ latria_government_has_brothel_house: "[latria_brothel_house|E] 이용 가능"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

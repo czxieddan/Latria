@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "娼业[vassals|E]的[obligations|E]另由庇护者议定"
  latria_brothel_government_obligations: "娼业[obligations|E]"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "是[GetGovernment( 'latria_brothel_government' ).GetName]"
+ latria_government_uses_brothel_house_unity: "使用[latria_brothel_house_unity|E]"
+ latria_government_has_brothel_house: "可使用[latria_brothel_house|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "Harlotry [vassals|E] settle their [obligations|E] with their patron"
  latria_brothel_government_obligations: "Harlotry [obligations|E]"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "Is [GetGovernment( 'latria_brothel_government' ).GetName]"
+ latria_government_uses_brothel_house_unity: "Uses [latria_brothel_house_unity|E]"
+ latria_government_has_brothel_house: "Has access to a [latria_brothel_house|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

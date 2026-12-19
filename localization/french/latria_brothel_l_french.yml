@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "Les [vassals|E] d’une maquerellerie règlent leurs [obligations|E] avec leur mécène"
  latria_brothel_government_obligations: "[obligations|E] de maquerellerie"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "Est [GetGovernment( 'latria_brothel_government' ).GetName|l]"
+ latria_government_uses_brothel_house_unity: "Utilise l’[latria_brothel_house_unity|El]"
+ latria_government_has_brothel_house: "Accède à un [latria_brothel_house|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

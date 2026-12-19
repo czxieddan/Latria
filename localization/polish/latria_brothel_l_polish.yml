@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "[vassals|E] w domu nierządu ustalają [obligations|E] ze swoim patronem"
  latria_brothel_government_obligations: "[obligations|E] nierządu"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "Forma rządów w państwie to [GetGovernment( 'latria_brothel_government' ).GetName|l]"
+ latria_government_uses_brothel_house_unity: "Używa [Concept('latria_brothel_house_unity', 'jedności nierządu')|E]"
+ latria_government_has_brothel_house: "Ma dostęp do [Concept('latria_brothel_house', 'domu publicznego')|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

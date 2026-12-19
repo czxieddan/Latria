@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "[vassals|E] блудного дела согласуют [obligations|E] со своим покровителем"
  latria_brothel_government_obligations: "[obligations|E] блудного дела"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "[GetGovernment( 'latria_brothel_government' ).GetName]"
+ latria_government_uses_brothel_house_unity: "Использует [Concept('latria_brothel_house_unity', 'единство блудного дела')|E]"
+ latria_government_has_brothel_house: "Есть доступ к [Concept('latria_brothel_house', 'борделю')|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

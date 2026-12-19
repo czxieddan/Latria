@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "[vassals|E]は後援者と[obligations|E]を取り決める"
  latria_brothel_government_obligations: "売春業の[obligations|E]"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "[GetGovernment( 'latria_brothel_government' ).GetName]である"
+ latria_government_uses_brothel_house_unity: "[latria_brothel_house_unity|E]を使用する"
+ latria_government_has_brothel_house: "[latria_brothel_house|E]を利用できる"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

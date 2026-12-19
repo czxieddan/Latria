@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "[vassals|E] eines Hurenwesens regeln ihre [obligations|E] mit ihrem Gönner"
  latria_brothel_government_obligations: "[obligations|E] des Hurenwesens"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "Ist [GetGovernment( 'latria_brothel_government' ).GetName]"
+ latria_government_uses_brothel_house_unity: "Verwendet [latria_brothel_house_unity|E]"
+ latria_government_has_brothel_house: "Hat Zugang zu einem [latria_brothel_house|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

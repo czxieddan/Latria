@@ -7,6 +7,9 @@
  latria_brothel_government_vassals_label: "Los [vassals|E] de una rufianería ajustan sus [obligations|E] con su patrón"
  latria_brothel_government_obligations: "[obligations|E] de rufianería"
  latria_brothel_government_icon: "[latria_brothel_government_i|E]"
+ latria_government_is_brothel: "Es [GetGovernment( 'latria_brothel_government' ).GetName|l]"
+ latria_government_uses_brothel_house_unity: "Usa la [latria_brothel_house_unity|El]"
+ latria_government_has_brothel_house: "Tiene acceso a un [latria_brothel_house|E]"
 
  game_concept_latria_brothel_government: "$latria_brothel_government$"
  game_concept_latria_brothel_government_i: "@latria_brothel_government!"

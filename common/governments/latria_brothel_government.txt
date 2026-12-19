@@ -61,6 +61,9 @@ latria_brothel_government = {
 		cannot_be_vassal_or_liege
 		latria_government_is_brothel
 		government_has_treasury
+		# Displayed in the government type tooltip, each localized under its own flag name.
+		latria_government_uses_brothel_house_unity
+		latria_government_has_brothel_house
 		government_uses_landless_lifestyle_perks
 		# Skipped by events/latria_treasury_budget_override.txt
 		latria_cannot_enact_budget
