@@ -1,0 +1,4 @@
+﻿l_english:
+ trait_latria_exhibitionist: "Exhibitionist"
+ trait_latria_exhibitionist_desc: "This character cannot keep their body covered, and would rather be watched than dressed."
+ trait_latria_exhibitionist_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] cannot keep [ROOT.GetCharacter.GetHerHis] body covered, and would rather be watched than dressed."

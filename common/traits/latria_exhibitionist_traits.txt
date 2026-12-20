@@ -1,0 +1,28 @@
+﻿latria_exhibitionist = {
+	category = personality
+	icon = latria_exhibitionist.dds
+
+	attraction_opinion = 10
+	general_opinion = -5
+	stress_loss_mult = 0.1
+
+	ruler_designer_cost = 25
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { NOT = { exists = this } }
+				desc = trait_latria_exhibitionist_desc
+			}
+			desc = trait_latria_exhibitionist_character_desc
+		}
+	}
+
+	ai_boldness = medium_positive_ai_value
+	ai_energy = low_positive_ai_value
+
+	compatibility = {
+		lustful = 10
+		deviant = 10
+	}
+}
