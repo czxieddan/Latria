@@ -36,6 +36,7 @@
  latria_daily_sexual_frustration_gain_prime_age: "장년기"
  latria_daily_sexual_frustration_gain_senior_age: "노년기"
  latria_daily_sexual_frustration_gain_lustful: "[GetTrait('lustful').GetName( GetPlayer )]"
+ latria_daily_sexual_frustration_gain_exhibitionist: "[GetTrait('latria_exhibitionist').GetName( GetPlayer )]"
  latria_daily_sexual_frustration_gain_chaste: "[GetTrait('chaste').GetName( GetPlayer )]"
  latria_daily_sexual_frustration_gain_temperate: "[GetTrait('temperate').GetName( GetPlayer )]"
  latria_daily_sexual_frustration_gain_gluttonous: "[GetTrait('gluttonous').GetName( GetPlayer )]"

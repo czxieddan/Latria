@@ -35,6 +35,13 @@ latria_daily_sexual_frustration_potential = {
 		}
 	}
 	if = {
+		limit = { has_trait = latria_exhibitionist }
+		add = {
+			value = 0.025
+			desc = latria_daily_sexual_frustration_gain_exhibitionist
+		}
+	}
+	if = {
 		limit = { has_trait = chaste }
 		add = {
 			value = -0.025
