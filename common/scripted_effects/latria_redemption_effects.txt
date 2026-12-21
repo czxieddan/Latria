@@ -112,7 +112,16 @@ latria_redemption_join_court_effect = {
 # The keeper has agreed: the coin moves, the worker is freed and follows the payer.
 latria_redemption_complete_effect = {
 	scope:latria_redeem_actor = { latria_redemption_pay_effect = yes }
-	scope:latria_redeem_target = { latria_redemption_retire_effect = yes }
+	if = {
+		limit = { exists = scope:latria_redeem_owner }
+		scope:latria_redeem_owner = {
+			latria_brothel_clear_worker_post_effect = { WORKER = scope:latria_redeem_target }
+		}
+	}
+	scope:latria_redeem_target = {
+		latria_redemption_retire_effect = yes
+		remove_character_flag = blocked_from_leaving
+	}
 	latria_redemption_join_court_effect = yes
 	if = {
 		limit = {

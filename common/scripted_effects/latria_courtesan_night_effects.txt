@@ -32,6 +32,15 @@ latria_night_with_courtesan_pay_effect = {
 		if = {
 			limit = {
 				exists = scope:latria_night_house
+				$WALKER$ = { latria_courtesan_available_for_night = yes }
+			}
+			scope:latria_night_house = {
+				add_variable = { name = latria_brothel_fame value = 1 }
+			}
+		}
+		if = {
+			limit = {
+				exists = scope:latria_night_house
 				scope:latria_night_house = { has_treasury = yes }
 			}
 			scope:latria_night_house = {

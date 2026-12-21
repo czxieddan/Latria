@@ -1,1 +1,2 @@
 ﻿gui/latria_brothel_laws_panel.gui = latria_brothel_laws_panel_root
+gui/latria_brothel_worker_slots.gui = latria_brothel_worker_slots_root

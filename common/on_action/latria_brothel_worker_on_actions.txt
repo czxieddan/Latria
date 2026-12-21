@@ -1,0 +1,74 @@
+# Maintain worker protections and fame, and give players a yearly house gathering choice.
+quarterly_playable_pulse = {
+	on_actions = { latria_brothel_worker_quarterly_update }
+}
+
+latria_brothel_worker_quarterly_update = {
+	trigger = { latria_has_brothel_house = yes }
+	effect = { latria_brothel_quarterly_worker_effect = yes }
+}
+
+yearly_playable_pulse = {
+	on_actions = { latria_brothel_unity_yearly_event }
+}
+
+latria_brothel_unity_yearly_event = {
+	trigger = {
+		latria_has_brothel_house = yes
+		is_ai = no
+		NOT = { has_character_flag = latria_brothel_unity_event_cooldown }
+	}
+	effect = {
+		add_character_flag = { flag = latria_brothel_unity_event_cooldown years = 1 }
+		trigger_event = latria_brothel.0001
+	}
+}
+
+# New guests and courtiers with a trade trait are protected from leaving.
+on_guest_arrived_from_pool = {
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					has_trait = latria_courtesan
+					has_trait = latria_performer
+				}
+				host = { latria_has_brothel_house = yes }
+			}
+			add_character_flag = blocked_from_leaving
+		}
+	}
+}
+
+on_courtier_decided_to_move_to_pool = {
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					has_trait = latria_courtesan
+					has_trait = latria_performer
+				}
+				liege = { latria_has_brothel_house = yes }
+			}
+			add_character_flag = blocked_from_leaving
+		}
+	}
+}
+
+on_death = {
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					has_character_flag = latria_brothel_active_courtesan
+					has_character_flag = latria_brothel_active_performer
+				}
+				exists = liege
+				liege = { latria_has_brothel_house = yes }
+			}
+			liege = {
+				latria_brothel_clear_worker_post_effect = { WORKER = scope:root }
+			}
+		}
+	}
+}

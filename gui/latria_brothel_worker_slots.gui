@@ -1,0 +1,169 @@
+# Transparent worker assignment panel shown below the brothel section in My Realm.
+types LatriaBrothelWorkerSlots {
+type latria_brothel_worker_slot_interaction_button = button_round_interaction {
+	blockoverride "interaction_functions" {
+		blockoverride "show_interaction" {
+			visible = yes
+		}
+		enabled = "[Character.IsPlayerInteractionValid( PdxGuiWidget.GetName )]"
+		onclick = "[Character.OpenPlayerInteraction( PdxGuiWidget.GetName )]"
+		tooltip = "[Character.GetPlayerInteractionTooltip( PdxGuiWidget.GetName )]"
+	}
+}
+
+	type latria_brothel_worker_slots_panel = widget {
+		size = { 500 132 }
+		alwaystransparent = yes
+
+		text_label_center = {
+			parentanchor = top|hcenter
+			widgetanchor = top|hcenter
+			position = { 0 2 }
+			min_width = 500
+			max_width = 500
+			using = Font_Size_Medium
+			text = "latria_brothel_worker_slots_title"
+			alwaystransparent = yes
+		}
+
+		widget = {
+			parentanchor = top|left
+			widgetanchor = top|left
+			position = { 16 34 }
+			size = { 230 42 }
+			alwaystransparent = yes
+
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_performer_slot_1_interaction"
+				datacontext = "[GetPlayer]"
+				parentanchor = top|left
+				widgetanchor = top|left
+				size = { 42 42 }
+			}
+			icon = {
+				position = { 7 7 }
+				size = { 28 28 }
+				texture = "gfx/interface/icons/traits/latria_performer.dds"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet]"
+				alwaystransparent = yes
+			}
+			text_single = {
+				position = { 54 11 }
+				min_width = 170
+				max_width = 170
+				text = "latria_brothel_worker_slot_performer_1"
+				alwaystransparent = yes
+			}
+		}
+
+		widget = {
+			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)1' )]"
+			parentanchor = top|left
+			widgetanchor = top|left
+			position = { 254 34 }
+			size = { 230 42 }
+			alwaystransparent = yes
+
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_courtesan_slot_1_interaction"
+				datacontext = "[GetPlayer]"
+				parentanchor = top|left
+				widgetanchor = top|left
+				size = { 42 42 }
+			}
+			icon = {
+				position = { 7 7 }
+				size = { 28 28 }
+				texture = "gfx/interface/icons/traits/latria_courtesan.dds"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+				alwaystransparent = yes
+			}
+			text_single = {
+				position = { 54 11 }
+				min_width = 170
+				max_width = 170
+				text = "latria_brothel_worker_slot_courtesan_1"
+				alwaystransparent = yes
+			}
+		}
+
+		widget = {
+			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)2' )]"
+			parentanchor = top|left
+			widgetanchor = top|left
+			position = { 16 82 }
+			size = { 230 42 }
+			alwaystransparent = yes
+
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_performer_slot_2_interaction"
+				datacontext = "[GetPlayer]"
+				parentanchor = top|left
+				widgetanchor = top|left
+				size = { 42 42 }
+			}
+			icon = {
+				position = { 7 7 }
+				size = { 28 28 }
+				texture = "gfx/interface/icons/traits/latria_performer.dds"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+				alwaystransparent = yes
+			}
+			text_single = {
+				position = { 54 11 }
+				min_width = 170
+				max_width = 170
+				text = "latria_brothel_worker_slot_performer_2"
+				alwaystransparent = yes
+			}
+		}
+
+		widget = {
+			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)3' )]"
+			parentanchor = top|left
+			widgetanchor = top|left
+			position = { 254 82 }
+			size = { 230 42 }
+			alwaystransparent = yes
+
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_courtesan_slot_2_interaction"
+				datacontext = "[GetPlayer]"
+				parentanchor = top|left
+				widgetanchor = top|left
+				size = { 42 42 }
+			}
+			icon = {
+				position = { 7 7 }
+				size = { 28 28 }
+				texture = "gfx/interface/icons/traits/latria_courtesan.dds"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet]"
+				alwaystransparent = yes
+			}
+			text_single = {
+				position = { 54 11 }
+				min_width = 170
+				max_width = 170
+				text = "latria_brothel_worker_slot_courtesan_2"
+				alwaystransparent = yes
+			}
+		}
+	}
+}
+
+widget = {
+	name = "latria_brothel_worker_slots_root"
+	datacontext = "[GetPlayer]"
+	size = { 100% 100% }
+	layer = hud_layer
+	alwaystransparent = yes
+	visible_at_creation = no
+	using = Window_Position_MainTab
+	visible = "[And( And( GetPlayer.IsValid, GetPlayer.GetGovernment.IsType( 'latria_brothel_government' ) ), And( GetVariableSystem.HasValue( 'bookmark', 'domain' ), IsGameViewOpen( 'my_realm' ) ) )]"
+
+	latria_brothel_worker_slots_panel = {
+		parentanchor = top|right
+		widgetanchor = top|hcenter
+		position = { -327 480 }
+	}
+}

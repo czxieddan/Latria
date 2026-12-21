@@ -1,0 +1,79 @@
+# Worker availability and role-slot checks for the brothel house.
+latria_courtesan_available_for_night = {
+	has_trait = latria_courtesan
+	OR = {
+		NOT = { latria_is_brothel_folk = yes }
+		AND = {
+			has_character_flag = latria_brothel_active_courtesan
+			liege = {
+				latria_has_brothel_house = yes
+				latria_brothel_carnal_sales_licensed = yes
+			}
+		}
+	}
+}
+
+latria_brothel_can_recruit_worker = {
+	this != scope:actor
+	is_alive = yes
+	is_adult = yes
+	is_landed = no
+	is_ruler = no
+	is_landless_ruler = no
+	is_imprisoned = no
+	NOR = {
+		has_trait = latria_courtesan
+		has_trait = latria_performer
+	}
+}
+
+latria_brothel_courtesan_slot_free = {
+	OR = {
+		AND = {
+			has_domicile_building_or_higher = latria_brothel_building_main_02
+			OR = {
+				NOT = { has_variable = latria_brothel_courtesan_slot_1 }
+				AND = {
+					has_variable = latria_brothel_courtesan_slot_1
+					var:latria_brothel_courtesan_slot_1 = { is_alive = no }
+				}
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = latria_brothel_building_main_04
+			OR = {
+				NOT = { has_variable = latria_brothel_courtesan_slot_2 }
+				AND = {
+					has_variable = latria_brothel_courtesan_slot_2
+					var:latria_brothel_courtesan_slot_2 = { is_alive = no }
+				}
+			}
+		}
+	}
+}
+
+latria_brothel_performer_slot_free = {
+	OR = {
+		AND = {
+			has_domicile_building_or_higher = latria_brothel_building_main_01
+			OR = {
+				NOT = { has_variable = latria_brothel_performer_slot_1 }
+				AND = {
+					has_variable = latria_brothel_performer_slot_1
+					var:latria_brothel_performer_slot_1 = { is_alive = no }
+				}
+			}
+		}
+		AND = {
+			has_domicile_building_or_higher = latria_brothel_building_main_03
+			OR = {
+				NOT = { has_variable = latria_brothel_performer_slot_2 }
+				AND = {
+					has_variable = latria_brothel_performer_slot_2
+					var:latria_brothel_performer_slot_2 = { is_alive = no }
+				}
+			}
+		}
+	}
+}
+

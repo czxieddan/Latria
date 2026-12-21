@@ -135,10 +135,10 @@
  latria_repression_lost_tt: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'lose', 'loses')] #P $VALUE|0$#! [latria_sexual_repression|E] @latria_repression_loss_icon!"
 
  latria_night_with_courtesan_interaction: "A Night of Pleasure"
- latria_night_with_courtesan_interaction_desc: "Pay for a night with [recipient.GetShortUINameNoTooltip]."
+ latria_night_with_courtesan_interaction_desc: "Spend a night with [recipient.GetShortUINameNoTooltip] for @gold_icon!#V [recipient.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E]."
  latria_night_with_courtesan_send: "Send Offer"
- latria_night_with_courtesan_tt: "Pay the price and spend a night with [latria_partner.GetShortUINameNoTooltip]"
- latria_night_with_courtesan_cannot_pay: "Not enough gold"
+ latria_night_with_courtesan_tt: "Pay @gold_icon!#V [latria_partner.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E] to spend a night with [latria_partner.GetShortUINameNoTooltip]"
+ latria_night_with_courtesan_cannot_pay: "You do not have enough [gold|E] to pay this fee."
  latria_act_accept_gold_offer: "Coin offered: $VALUE|+0=$"
 
  latria_act.0501.t: "A Night Bought"

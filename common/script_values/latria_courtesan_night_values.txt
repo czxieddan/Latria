@@ -1,7 +1,7 @@
-﻿# Price of a night, set by the courtesan track of the character being paid.
-# One base step per tier, then a rising share on top.
+# Price of a night, set by the courtesan track and brothel scale.
+# Larger houses draw wealthier guests and can charge more for the same service.
 latria_night_with_courtesan_price = {
-	value = 0
+	value = 25
 	if = {
 		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 25 } }
 		add = 25
@@ -17,6 +17,25 @@ latria_night_with_courtesan_price = {
 	if = {
 		limit = { has_trait_xp = { trait = latria_courtesan track = latria_courtesan value >= 100 } }
 		add = 25
+	}
+	if = {
+		limit = { latria_is_brothel_folk = yes }
+		if = {
+			limit = { liege = { latria_brothel_is_medium = yes } }
+			multiply = { value = 1.25 desc = latria_brothel_guest_quality_medium }
+		}
+		else_if = {
+			limit = { liege = { latria_brothel_is_large = yes } }
+			multiply = { value = 1.5 desc = latria_brothel_guest_quality_large }
+		}
+		else_if = {
+			limit = { liege = { latria_brothel_is_huge = yes } }
+			multiply = { value = 1.75 desc = latria_brothel_guest_quality_huge }
+		}
+		else_if = {
+			limit = { liege = { latria_brothel_is_kingdom = yes } }
+			multiply = { value = 2 desc = latria_brothel_guest_quality_kingdom }
+		}
 	}
 }
 

@@ -1,0 +1,37 @@
+namespace = latria_brothel
+
+latria_brothel.0001 = {
+	theme = stewardship_wealth_focus
+	override_background = { reference = council_chamber }
+	type = character_event
+	title = latria_brothel.0001.t
+	left_portrait = root
+	desc = latria_brothel.0001.desc
+	override_icon = {
+		reference = "gfx/interface/icons/latria_brothel_house_unity_concept.dds"
+	}
+
+	option = {
+		name = latria_brothel.0001.a
+		trigger = { gold >= 30 }
+		add_gold = { value = 30 multiply = -1 }
+		house = {
+			add_unity_value = {
+				value = 5
+				character = root
+				desc = latria_brothel_unity_feast
+			}
+		}
+	}
+
+	option = {
+		name = latria_brothel.0001.b
+		house = {
+			add_unity_value = {
+				value = -5
+				character = root
+				desc = latria_brothel_unity_separate_accounts
+			}
+		}
+	}
+}

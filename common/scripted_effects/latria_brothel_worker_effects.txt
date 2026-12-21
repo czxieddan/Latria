@@ -1,0 +1,72 @@
+# Clear a worker from every role slot in the current brothel house.
+latria_brothel_clear_worker_post_effect = {
+	$WORKER$ = {
+		remove_character_flag = latria_brothel_active_courtesan
+		remove_character_flag = latria_brothel_active_performer
+	}
+	if = {
+		limit = { var:latria_brothel_courtesan_slot_1 = $WORKER$ }
+		remove_variable = latria_brothel_courtesan_slot_1
+	}
+	if = {
+		limit = { var:latria_brothel_courtesan_slot_2 = $WORKER$ }
+		remove_variable = latria_brothel_courtesan_slot_2
+	}
+	if = {
+		limit = { var:latria_brothel_performer_slot_1 = $WORKER$ }
+		remove_variable = latria_brothel_performer_slot_1
+	}
+	if = {
+		limit = { var:latria_brothel_performer_slot_2 = $WORKER$ }
+		remove_variable = latria_brothel_performer_slot_2
+	}
+}
+
+# Put a house courtier into one unlocked service slot.
+latria_brothel_assign_worker_effect = {
+	if = {
+		limit = { has_variable = $SLOT$ }
+		latria_brothel_clear_worker_post_effect = { WORKER = var:$SLOT$ }
+	}
+	latria_brothel_clear_worker_post_effect = { WORKER = $WORKER$ }
+	set_variable = { name = $SLOT$ value = $WORKER$ }
+	$WORKER$ = { add_character_flag = $ACTIVE_FLAG$ }
+}
+
+# Recruitment adds a trait and a court place; the worker is not assigned to a service slot.
+latria_brothel_recruit_worker_effect = {
+	add_gold = { value = 100 multiply = -1 }
+	$WORKER$ = {
+		add_gold = 100
+		add_trait = $TRAIT$
+		add_character_flag = blocked_from_leaving
+	}
+	add_courtier = $WORKER$
+}
+
+# Keep trade workers in the court and grow the house name through its performers.
+latria_brothel_quarterly_worker_effect = {
+	every_courtier_or_guest = {
+		limit = {
+			OR = {
+				has_trait = latria_courtesan
+				has_trait = latria_performer
+			}
+		}
+		add_character_flag = blocked_from_leaving
+	}
+	if = {
+		limit = {
+			has_variable = latria_brothel_performer_slot_1
+			var:latria_brothel_performer_slot_1 = { is_alive = yes }
+		}
+		add_variable = { name = latria_brothel_fame value = 1 }
+	}
+	if = {
+		limit = {
+			has_variable = latria_brothel_performer_slot_2
+			var:latria_brothel_performer_slot_2 = { is_alive = yes }
+		}
+		add_variable = { name = latria_brothel_fame value = 1 }
+	}
+}

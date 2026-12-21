@@ -1,0 +1,299 @@
+# Offer a landless stranger a place in the house for a fee.
+latria_brothel_recruit_worker_interaction = {
+	icon = latria_brothel_recruit_worker_placeholder
+	desc = latria_brothel_recruit_worker_interaction_desc
+	common_interaction = yes
+	use_diplomatic_range = no
+	interface_priority = 43
+	category = interaction_category_friendly
+	send_name = latria_brothel_recruit_worker_send
+
+	is_shown = {
+		scope:actor = { latria_has_brothel_house = yes }
+		scope:recipient = { latria_brothel_can_recruit_worker = yes }
+	}
+
+	is_valid_showing_failures_only = {
+		scope:actor = {
+			custom_tooltip = {
+				text = latria_brothel_recruit_worker_cannot_pay
+				gold >= 100
+			}
+		}
+	}
+
+	send_options_exclusive = yes
+	send_option = {
+		flag = latria_brothel_recruit_as_courtesan
+		localization = latria_brothel_recruit_as_courtesan
+		is_valid = { scope:actor = { gold >= 100 } }
+	}
+	send_option = {
+		flag = latria_brothel_recruit_as_performer
+		localization = latria_brothel_recruit_as_performer
+		is_valid = { scope:actor = { gold >= 100 } }
+	}
+
+	on_accept = {
+		if = {
+			limit = { scope:latria_brothel_recruit_as_courtesan = yes }
+			scope:actor = {
+				latria_brothel_recruit_worker_effect = {
+					WORKER = scope:recipient
+					TRAIT = latria_courtesan
+				}
+			}
+		}
+		else = {
+			scope:actor = {
+				latria_brothel_recruit_worker_effect = {
+					WORKER = scope:recipient
+					TRAIT = latria_performer
+				}
+			}
+		}
+	}
+
+	ai_accept = {
+		base = -20
+		modifier = {
+			add = 40
+			desc = latria_brothel_recruit_low_funds
+			scope:recipient = { gold <= 25 }
+		}
+		modifier = {
+			add = 20
+			desc = latria_brothel_recruit_few_funds
+			scope:recipient = { gold <= 100 }
+		}
+		modifier = {
+			add = 20
+			desc = latria_brothel_recruit_greedy
+			scope:recipient = { has_trait = greedy }
+		}
+		modifier = {
+			add = 10
+			desc = latria_brothel_recruit_ambitious
+			scope:recipient = { has_trait = ambitious }
+		}
+		modifier = {
+			add = -20
+			desc = latria_brothel_recruit_shy
+			scope:recipient = { has_trait = shy }
+		}
+		modifier = {
+			add = -15
+			desc = latria_brothel_recruit_content
+			scope:recipient = { has_trait = content }
+		}
+	}
+
+	ai_will_do = { base = 0 }
+}
+
+# Assign an existing courtesan to the first room for paid nights.
+latria_brothel_assign_courtesan_slot_1_interaction = {
+	icon = latria_brothel_assign_courtesan_placeholder
+	desc = latria_brothel_assign_courtesan_slot_1_desc
+	common_interaction = yes
+	interface_priority = 44
+	category = interaction_category_friendly
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = {
+			latria_has_brothel_house = yes
+			has_domicile_building_or_higher = latria_brothel_building_main_02
+		}
+		scope:recipient = scope:actor
+	}
+
+	is_valid_showing_failures_only = { always = yes }
+
+	populate_recipient_list = {
+		scope:actor = {
+			every_courtier_or_guest = {
+				limit = { has_trait = latria_courtesan is_alive = yes }
+				add_to_list = characters
+			}
+		}
+	}
+
+	can_be_picked = {
+		has_trait = latria_courtesan
+		is_alive = yes
+		is_courtier_of = scope:actor
+	}
+
+	on_accept = {
+		scope:actor = {
+			latria_brothel_assign_worker_effect = {
+				WORKER = scope:secondary_recipient
+				SLOT = latria_brothel_courtesan_slot_1
+				ACTIVE_FLAG = latria_brothel_active_courtesan
+			}
+		}
+	}
+}
+
+# Assign an existing courtesan to the second room.
+latria_brothel_assign_courtesan_slot_2_interaction = {
+	icon = latria_brothel_assign_courtesan_placeholder
+	desc = latria_brothel_assign_courtesan_slot_2_desc
+	common_interaction = yes
+	interface_priority = 44
+	category = interaction_category_friendly
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = {
+			latria_has_brothel_house = yes
+			has_domicile_building_or_higher = latria_brothel_building_main_04
+		}
+		scope:recipient = scope:actor
+	}
+
+	is_valid_showing_failures_only = { always = yes }
+
+	populate_recipient_list = {
+		scope:actor = {
+			every_courtier_or_guest = {
+				limit = { has_trait = latria_courtesan is_alive = yes }
+				add_to_list = characters
+			}
+		}
+	}
+
+	can_be_picked = {
+		has_trait = latria_courtesan
+		is_alive = yes
+		is_courtier_of = scope:actor
+	}
+
+	on_accept = {
+		scope:actor = {
+			latria_brothel_assign_worker_effect = {
+				WORKER = scope:secondary_recipient
+				SLOT = latria_brothel_courtesan_slot_2
+				ACTIVE_FLAG = latria_brothel_active_courtesan
+			}
+		}
+	}
+}
+
+# Assign an existing performer to the first room for music and dance.
+latria_brothel_assign_performer_slot_1_interaction = {
+	icon = latria_brothel_assign_performer_placeholder
+	desc = latria_brothel_assign_performer_slot_1_desc
+	common_interaction = yes
+	interface_priority = 44
+	category = interaction_category_friendly
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = {
+			latria_has_brothel_house = yes
+			has_domicile_building_or_higher = latria_brothel_building_main_01
+		}
+		scope:recipient = scope:actor
+	}
+
+	is_valid_showing_failures_only = { always = yes }
+
+	populate_recipient_list = {
+		scope:actor = {
+			every_courtier_or_guest = {
+				limit = { has_trait = latria_performer is_alive = yes }
+				add_to_list = characters
+			}
+		}
+	}
+
+	can_be_picked = {
+		has_trait = latria_performer
+		is_alive = yes
+		is_courtier_of = scope:actor
+	}
+
+	on_accept = {
+		scope:actor = {
+			latria_brothel_assign_worker_effect = {
+				WORKER = scope:secondary_recipient
+				SLOT = latria_brothel_performer_slot_1
+				ACTIVE_FLAG = latria_brothel_active_performer
+			}
+		}
+	}
+}
+
+# Assign an existing performer to the second room.
+latria_brothel_assign_performer_slot_2_interaction = {
+	icon = latria_brothel_assign_performer_placeholder
+	desc = latria_brothel_assign_performer_slot_2_desc
+	common_interaction = yes
+	interface_priority = 44
+	category = interaction_category_friendly
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = {
+			latria_has_brothel_house = yes
+			has_domicile_building_or_higher = latria_brothel_building_main_03
+		}
+		scope:recipient = scope:actor
+	}
+
+	is_valid_showing_failures_only = { always = yes }
+
+	populate_recipient_list = {
+		scope:actor = {
+			every_courtier_or_guest = {
+				limit = { has_trait = latria_performer is_alive = yes }
+				add_to_list = characters
+			}
+		}
+	}
+
+	can_be_picked = {
+		has_trait = latria_performer
+		is_alive = yes
+		is_courtier_of = scope:actor
+	}
+
+	on_accept = {
+		scope:actor = {
+			latria_brothel_assign_worker_effect = {
+				WORKER = scope:secondary_recipient
+				SLOT = latria_brothel_performer_slot_2
+				ACTIVE_FLAG = latria_brothel_active_performer
+			}
+		}
+	}
+}
+
+# A worker may leave a service post while remaining a protected courtier.
+latria_brothel_remove_worker_from_post_interaction = {
+	icon = latria_brothel_remove_worker_placeholder
+	desc = latria_brothel_remove_worker_from_post_desc
+	common_interaction = yes
+	interface_priority = 45
+	category = interaction_category_friendly
+	auto_accept = yes
+
+	is_shown = {
+		scope:actor = { latria_has_brothel_house = yes }
+		scope:recipient = {
+			is_courtier_of = scope:actor
+			OR = {
+				has_character_flag = latria_brothel_active_courtesan
+				has_character_flag = latria_brothel_active_performer
+			}
+		}
+	}
+
+	on_accept = {
+		scope:actor = {
+			latria_brothel_clear_worker_post_effect = { WORKER = scope:recipient }
+		}
+	}
+}

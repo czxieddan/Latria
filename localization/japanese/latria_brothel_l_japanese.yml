@@ -66,6 +66,11 @@
  latria_brothel_layout_spacer_2_law: "II"
  latria_brothel_layout_spacer_2_law_effects: "$latria_brothel_size_small_effects$"
 
+ latria_brothel_worker_slots_title: "娼館の役目"
+ latria_brothel_worker_slot_performer_1: "伶人の席（一）"
+ latria_brothel_worker_slot_courtesan_1: "遊女の席（一）"
+ latria_brothel_worker_slot_performer_2: "伶人の席（二）"
+ latria_brothel_worker_slot_courtesan_2: "遊女の席（二）"
  latria_brothel_building_main_01: "玄関"
  latria_brothel_building_main_01_domicile_building: "$latria_brothel_building_main_01$"
  latria_brothel_building_main_02: "大広間"
