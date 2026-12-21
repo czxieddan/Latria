@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ latria_debug_add_prestige_interaction: "增加1000威望（调试）"
+ latria_debug_add_prestige_interaction_desc: "为此角色增加1000[prestige|E]。"
