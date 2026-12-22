@@ -185,8 +185,8 @@
  latria_brothel_assign_courtesan_slot_1_desc: "Choose a [GetTrait('latria_courtesan').GetName( GetNullCharacter )] in your [court|E] to take paid guests in the first room."
  latria_brothel_assign_courtesan_slot_2_interaction: "Assign a Courtesan to the Second Room"
  latria_brothel_assign_courtesan_slot_2_desc: "Choose a [GetTrait('latria_courtesan').GetName( GetNullCharacter )] in your [court|E] to take paid guests in the second room."
- latria_brothel_assign_performer_slot_1_interaction: "Assign a Performer to the First Hall"
- latria_brothel_assign_performer_slot_1_desc: "Choose a [GetTrait('latria_performer').GetName( GetNullCharacter )] in your [court|E] to perform in the first hall."
+ latria_brothel_assign_performer_slot_1_interaction: "Assign a Performer to the Front Hall"
+ latria_brothel_assign_performer_slot_1_desc: "Choose a [GetTrait('latria_performer').GetName( GetNullCharacter )] in your [court|E] to perform in the front hall."
  latria_brothel_assign_performer_slot_2_interaction: "Assign a Performer to the Upper Hall"
  latria_brothel_assign_performer_slot_2_desc: "Choose a [GetTrait('latria_performer').GetName( GetNullCharacter )] in your [court|E] to perform in the upper hall."
  latria_brothel_remove_worker_from_post_interaction: "Remove from Post"
@@ -200,4 +200,4 @@
  latria_brothel_guest_quality_medium: "Nightly guest price at $latria_brothel_size_medium$: #P +25%#!"
  latria_brothel_guest_quality_large: "Nightly guest price at $latria_brothel_size_large$: #P +50%#!"
  latria_brothel_guest_quality_huge: "Nightly guest price at $latria_brothel_size_huge$: #P +75%#!"
- latria_brothel_guest_quality_kingdom: "Nightly guest price at $latria_brothel_size_kingdom$: #P +100%#!
+ latria_brothel_guest_quality_kingdom: "Nightly guest price at $latria_brothel_size_kingdom$: #P +100%#!"

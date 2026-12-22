@@ -104,6 +104,7 @@
  latria_act.0201.t: "Внутренние покои"
  latria_act.0201.desc: "Я жду, пока внешняя комната опустеет и даже последняя проходящая лампа удалится, прежде чем сам опускаю засов. Когда голоса исчезают, лишь фитиль иногда трещит.\n\nОдежда лежит на стуле. Я приглушаю лампу, пока у постели не остаётся одна свеча, и долго лежу в постели, где нет второго человека. Ночь не коротка. Иные желания приходят ясно и уходят медленно, как вода, омывающая один и тот же камень, отступающая и тихо возвращающаяся.\n\nКогда дыхание наконец выравнивается, в окне уже день. Я слушаю собственное сердце, потом пустую комнату и лишь затем вспоминаю, что надо разгладить постель и придать ночи вид, будто ничего не было."
  latria_act.0201.a: "Одеться и открыть засов."
+
  latria_act.0301.t: "Предел тела"
  latria_act.0301.desc.illness: "Ночь ещё не совсем прошла, а недомогание приходит раньше утра.\n\nЯ хочу сесть. Вместо этого жар поднимается ко лбу. Руки и ноги словно заменили чужими: я пробую дважды, и они всё равно не слушаются. Постель тяжела и горяча, даже в дыхании есть сухая сладость. Я хочу позвать того, кто снаружи, но звук доходит только до губ.\n\nСвет медленно собирается у окна. Я смотрю, как он переходит раму, надеясь, что жар скоро уйдёт, и подозревая, что он не будет так послушен."
  latria_act.0301.desc.stress: "Тело остановилось, и я вынул руки из-под покрывала, но мысли не остановились.\n\nЯ лежу без сна и несколько раз возвращаюсь к ночи. Где сбилось дыхание, какую фразу не следовало произносить и где я загнал себя слишком далеко: всё остаётся ясным. За пологом тихо, и тишина только делает мысли громче. Даже далёкий оклик сторожа словно считает их.\n\nЯ поворачиваюсь и поворачиваюсь снова. Близко к рассвету подушка уже несколько раз меняла направление, а я всё ещё не сплю."
@@ -127,16 +128,17 @@
 
  latria_wedding_night.t: "Брачная ночь"
  latria_wedding_night.desc: "Гости, проводившие новобрачных в покои, наконец разошлись. Смех остаётся в коридоре, но дверь закрыта и оставляет снаружи дневные любезности, благословения и будто бесконечное вино.\n\nСвет лампы греет занавеси. Постель только что постлана, одежда только что сменена, и даже то, как они смотрят друг на друга, ещё немного непривычно. [latria_actor.GetShortUIName] и [latria_partner.GetShortUIName] некоторое время сидят лицом к лицу. Никто не спешит заговорить первым. Они только слушают, как люди за дверью постепенно удаляются.\n\nПосле этой ночи они уже не будут только той новобрачной парой, о которой говорили гости."
+
  latria_serene_mind: "Свежесть и безмятежность"
  latria_serene_mind_desc: "Близость, принёсшая глубокое удовлетворение, бодрит тело и разум."
  latria_repression_gained_tt: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'получите', 'получит')] #N $VALUE|0$#! [latria_sexual_repression|E] @latria_repression_gain_icon!"
  latria_repression_lost_tt: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'потеряете', 'потеряет')] #P $VALUE|0$#! [latria_sexual_repression|E] @latria_repression_loss_icon!"
 
  latria_night_with_courtesan_interaction: "Ночь удовольствий"
- latria_night_with_courtesan_interaction_desc: "Заплатить за ночь с [recipient.GetShortUINameNoTooltip]."
+ latria_night_with_courtesan_interaction_desc: "Провести ночь с [recipient.GetShortUINameNoTooltip] за @gold_icon!#V [recipient.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E]."
  latria_night_with_courtesan_send: "Отправить предложение"
- latria_night_with_courtesan_tt: "Уплатить цену и провести ночь с [latria_partner.GetShortUINameNoTooltip]"
- latria_night_with_courtesan_cannot_pay: "Недостаточно золота"
+ latria_night_with_courtesan_tt: "Заплатить @gold_icon!#V [latria_partner.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E] и провести ночь с [latria_partner.GetShortUINameNoTooltip]"
+ latria_night_with_courtesan_cannot_pay: "У вас недостаточно [gold|E], чтобы уплатить эту сумму."
  latria_act_accept_gold_offer: "Предложено золота: $VALUE|+0=$"
 
  latria_act.0501.t: "Купленная ночь"

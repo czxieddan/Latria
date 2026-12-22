@@ -195,9 +195,9 @@
  latria_brothel.0001.desc: "又过了一年，家中的账册也该理清了。公中的开销须有人料理，各房的收支也要各自盘点。"
  latria_brothel.0001.a: "拨出@gold_icon!#V 30#![gold|E]充作家用"
  latria_brothel.0001.b: "各房照旧自行打理账目"
- latria_brothel_unity_feast: "众人共议家事"
+ latria_brothel_unity_feast: "众人共议账目"
  latria_brothel_unity_separate_accounts: "各房各自料理账目"
  latria_brothel_guest_quality_medium: "妓院达到$latria_brothel_size_medium$规模时，接客费用：#P +25%#!"
  latria_brothel_guest_quality_large: "妓院达到$latria_brothel_size_large$规模时，接客费用：#P +50%#!"
  latria_brothel_guest_quality_huge: "妓院达到$latria_brothel_size_huge$规模时，接客费用：#P +75%#!"
- latria_brothel_guest_quality_kingdom: "妓院达到$latria_brothel_size_kingdom$规模时，接客费用：#P +100%#!
+ latria_brothel_guest_quality_kingdom: "妓院达到$latria_brothel_size_kingdom$规模时，接客费用：#P +100%#!"

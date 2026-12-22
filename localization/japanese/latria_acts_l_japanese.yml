@@ -104,6 +104,7 @@
  latria_act.0201.t: "奥の間"
  latria_act.0201.desc: "外の間の人が散り、通り過ぎる最後の灯まで遠ざかるのを待ってから、自分で閂を下ろす。話し声が消えると、灯芯がときどき爆ぜるだけになる。\n\n衣は椅子にかけておく。灯を低くし、寝台のそばの一本だけを残して、もう一人のいない寝具の中に長く横たわる。夜は短くない。欲ははっきり来て、ゆっくり去る。同じ石を洗う潮が引き、また静かに戻るようだ。\n\n呼吸がようやく落ち着いたとき、窓の外は白んでいる。自分の鼓動を聞き、それから空の部屋を聞いてから、寝具を平らにし、何もなかったようにこの夜を片づけるべきだと気づく。"
  latria_act.0201.a: "衣を整え、扉を開ける。"
+
  latria_act.0301.t: "身体の限界"
  latria_act.0301.desc.illness: "夜はまだ完全には終わっていないのに、不快が朝より先に来る。\n\n身を起こそうとすると、熱が額へ上がる。手足は誰かのものに替わったようで、二度力を入れても従わない。寝具は重く熱く、息にさえ乾いた甘さがある。外の人を呼ぼうとしても、声は唇までしか届かない。\n\n光がゆっくり窓に集まり、窓枠を越える。それを見ながら、熱が早く去ることを願い、そう素直にはいかないだろうとも思う。"
  latria_act.0301.desc.stress: "体は止まり、手も寝具から抜いた。考えは止まらない。\n\n目を開けたまま、この夜を何度もたどる。どこで息が乱れ、どの一言を言うべきでなく、どこで自分を追い込みすぎたか。どれもはっきりしている。帳の外は静かで、静かなほど考えは大きくなる。遠くの夜回りさえ、それを数えているようだ。\n\n身を翻し、また戻る。夜明け近くには枕の向きを何度も変えているのに、まだ眠っていない。"
@@ -127,16 +128,17 @@
 
  latria_wedding_night.t: "初夜"
  latria_wedding_night.desc: "新夫婦を部屋まで送った客は、ようやく散った。笑い声は廊下に残っているが、扉は閉まり、昼の挨拶も、祝辞も、尽きないように見えた酒も外に残す。\n\n灯火は帳を暖める。寝台は新しく敷かれ、衣も新しく替えられ、互いに見る様子さえまだ少し他人のようだ。[latria_actor.GetShortUIName]と[latria_partner.GetShortUIName]はしばらく向かい合って座る。どちらも先に口を開こうとせず、扉の向こうの人がだんだん遠ざかるのを聞いているだけだ。\n\nこの夜のあと、二人は客の口に上る新人ではなくなる。"
+
  latria_serene_mind: "爽やかな安らぎ"
  latria_serene_mind_desc: "心から満ち足りた親密な逢瀬が、心身に活力をもたらした。"
  latria_repression_gained_tt: "[CHARACTER.GetShortUIName|U]が#N $VALUE|0$#!の[latria_sexual_repression|E]を得る @latria_repression_gain_icon!"
  latria_repression_lost_tt: "[CHARACTER.GetShortUIName|U]が#P $VALUE|0$#!の[latria_sexual_repression|E]を失う @latria_repression_loss_icon!"
 
  latria_night_with_courtesan_interaction: "一夜の愉しみ"
- latria_night_with_courtesan_interaction_desc: "[recipient.GetShortUINameNoTooltip]との一夜の代を支払う。"
+ latria_night_with_courtesan_interaction_desc: "@gold_icon!#V [recipient.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E]を支払い、[recipient.GetShortUINameNoTooltip]と一夜を過ごす。"
  latria_night_with_courtesan_send: "申し出を送る"
- latria_night_with_courtesan_tt: "代を支払い、[latria_partner.GetShortUINameNoTooltip]と一夜を過ごす"
- latria_night_with_courtesan_cannot_pay: "金が足りない"
+ latria_night_with_courtesan_tt: "@gold_icon!#V [latria_partner.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E]を支払い、[latria_partner.GetShortUINameNoTooltip]と一夜を過ごす"
+ latria_night_with_courtesan_cannot_pay: "この費用を支払うだけの[gold|E]がない。"
  latria_act_accept_gold_offer: "提示した金：$VALUE|+0=$"
 
  latria_act.0501.t: "買った夜"

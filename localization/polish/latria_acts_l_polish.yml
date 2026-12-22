@@ -104,6 +104,7 @@
  latria_act.0201.t: "Wewnętrzna komnata"
  latria_act.0201.desc: "Czekam, aż zewnętrzna izba opustoszeje i odejdzie nawet ostatnia mijająca lampa, zanim sam opuszczę rygiel. Gdy głosy znikają, tylko knot czasem trzaska.\n\nUbranie leży na krześle. Przygaszam lampę, aż przy łóżku zostaje sama świeca, i długo leżę w pościeli, w której nie ma drugiej osoby. Noc nie jest krótka. Niektóre pragnienia przychodzą jasno i odchodzą powoli, jak woda obmywająca ten sam kamień, cofająca się i cicho wracająca.\n\nGdy oddech wreszcie się uspokaja, w oknie jest już dzień. Słucham własnego serca, potem pustej izby i dopiero wtedy przypominam sobie, by wygładzić łóżko i nadać nocy wygląd, jakby nic się nie stało."
  latria_act.0201.a: "Ubrać się i otworzyć rygiel."
+
  latria_act.0301.t: "Granice ciała"
  latria_act.0301.desc.illness: "Noc jeszcze nie całkiem minęła, a niedyspozycja przychodzi przed rankiem.\n\nChcę usiąść. Zamiast tego gorąco podnosi się do czoła. Kończyny zdają się zamienione na cudze: próbuję dwa razy i wciąż mnie nie słuchają. Pościel jest ciężka i gorąca, nawet oddech ma suchą słodycz. Chcę zawołać kogoś na zewnątrz, ale dźwięk dochodzi tylko do warg.\n\nŚwiatło powoli zbiera się w oknie. Patrzę, jak przekracza ramę, mając nadzieję, że gorączka szybko odejdzie, i podejrzewając, że nie będzie tak posłuszna."
  latria_act.0301.desc.stress: "Ciało się zatrzymało, a ja wyciągnąłem dłonie spod okrycia, ale myśli się nie zatrzymały.\n\nLeżę bezsennie i kilka razy wracam do nocy. Gdzie oddech się splątał, którego zdania nie należało wypowiadać i gdzie zapędziłem się za daleko: wszystko zostaje jasne. Za zasłonami łóżka jest cicho, a cisza tylko czyni myśli głośniejszymi. Nawet dalekie wołanie strażnika zdaje się je liczyć.\n\nObracam się i obracam z powrotem. Blisko świtu poduszka już kilka razy zmieniła kierunek, a ja wciąż nie śpię."
@@ -127,16 +128,17 @@
 
  latria_wedding_night.t: "Noc poślubna"
  latria_wedding_night.desc: "Goście, którzy odprowadzili nowożeńców do komnaty, wreszcie się rozeszli. Śmiech zostaje na korytarzu, ale drzwi są zamknięte i zostawiają na zewnątrz dzienne grzeczności, błogosławieństwa i niby nieskończone wino.\n\nŚwiatło lampy grzeje zasłony. Łóżko jest świeżo posłane, ubrania świeżo zmienione, a nawet sposób, w jaki na siebie patrzą, jest jeszcze trochę obcy. [latria_actor.GetShortUIName] i [latria_partner.GetShortUIName] przez chwilę siedzą naprzeciw siebie. Żadne nie spieszy się, by odezwać się pierwsze. Słuchają tylko, jak ludzie za drzwiami stopniowo odchodzą.\n\nPo tej nocy nie będą już tylko nowożeńcami, o których mówili goście."
+
  latria_serene_mind: "Rześkość i spokój"
  latria_serene_mind_desc: "Głęboko satysfakcjonujące intymne spotkanie ożywiło ciało i umysł."
  latria_repression_gained_tt: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'zyskujesz', 'zyskuje')] #N $VALUE|0$#! [latria_sexual_repression|E] @latria_repression_gain_icon!"
  latria_repression_lost_tt: "[CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer, 'tracisz', 'traci')] #P $VALUE|0$#! [latria_sexual_repression|E] @latria_repression_loss_icon!"
 
  latria_night_with_courtesan_interaction: "Noc rozkoszy"
- latria_night_with_courtesan_interaction_desc: "Zapłać za noc z [recipient.GetShortUINameNoTooltip]."
+ latria_night_with_courtesan_interaction_desc: "Zapłać za noc z [recipient.GetShortUINameNoTooltip]: @gold_icon!#V [recipient.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E]."
  latria_night_with_courtesan_send: "Wyślij ofertę"
- latria_night_with_courtesan_tt: "Zapłać cenę i spędź noc z [latria_partner.GetShortUINameNoTooltip]"
- latria_night_with_courtesan_cannot_pay: "Za mało złota"
+ latria_night_with_courtesan_tt: "Zapłać @gold_icon!#V [latria_partner.MakeScope.ScriptValue('latria_night_with_courtesan_price')|0]#![gold|E], by spędzić noc z [latria_partner.GetShortUINameNoTooltip]"
+ latria_night_with_courtesan_cannot_pay: "Nie masz dość [gold|E], by zapłacić tę opłatę."
  latria_act_accept_gold_offer: "Zaoferowane złoto: $VALUE|+0=$"
 
  latria_act.0501.t: "Kupiona noc"
