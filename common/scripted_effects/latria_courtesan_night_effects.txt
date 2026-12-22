@@ -35,7 +35,7 @@ latria_night_with_courtesan_pay_effect = {
 				$WALKER$ = { latria_courtesan_available_for_night = yes }
 			}
 			scope:latria_night_house = {
-				add_variable = { name = latria_brothel_fame value = 1 }
+				change_variable = { name = latria_brothel_fame add = 1 }
 			}
 		}
 		if = {

@@ -96,6 +96,7 @@ latria_brothel_assign_courtesan_slot_1_interaction = {
 	icon = latria_brothel_assign_courtesan_placeholder
 	desc = latria_brothel_assign_courtesan_slot_1_desc
 	common_interaction = yes
+	hidden = yes
 	interface_priority = 44
 	category = interaction_category_friendly
 	auto_accept = yes
@@ -103,7 +104,9 @@ latria_brothel_assign_courtesan_slot_1_interaction = {
 	is_shown = {
 		scope:actor = {
 			latria_has_brothel_house = yes
-			has_domicile_building_or_higher = latria_brothel_building_main_02
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_02
+			}
 		}
 		scope:recipient = scope:actor
 	}
@@ -141,6 +144,7 @@ latria_brothel_assign_courtesan_slot_2_interaction = {
 	icon = latria_brothel_assign_courtesan_placeholder
 	desc = latria_brothel_assign_courtesan_slot_2_desc
 	common_interaction = yes
+	hidden = yes
 	interface_priority = 44
 	category = interaction_category_friendly
 	auto_accept = yes
@@ -148,7 +152,9 @@ latria_brothel_assign_courtesan_slot_2_interaction = {
 	is_shown = {
 		scope:actor = {
 			latria_has_brothel_house = yes
-			has_domicile_building_or_higher = latria_brothel_building_main_04
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_04
+			}
 		}
 		scope:recipient = scope:actor
 	}
@@ -186,6 +192,7 @@ latria_brothel_assign_performer_slot_1_interaction = {
 	icon = latria_brothel_assign_performer_placeholder
 	desc = latria_brothel_assign_performer_slot_1_desc
 	common_interaction = yes
+	hidden = yes
 	interface_priority = 44
 	category = interaction_category_friendly
 	auto_accept = yes
@@ -193,7 +200,9 @@ latria_brothel_assign_performer_slot_1_interaction = {
 	is_shown = {
 		scope:actor = {
 			latria_has_brothel_house = yes
-			has_domicile_building_or_higher = latria_brothel_building_main_01
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_01
+			}
 		}
 		scope:recipient = scope:actor
 	}
@@ -231,6 +240,7 @@ latria_brothel_assign_performer_slot_2_interaction = {
 	icon = latria_brothel_assign_performer_placeholder
 	desc = latria_brothel_assign_performer_slot_2_desc
 	common_interaction = yes
+	hidden = yes
 	interface_priority = 44
 	category = interaction_category_friendly
 	auto_accept = yes
@@ -238,7 +248,9 @@ latria_brothel_assign_performer_slot_2_interaction = {
 	is_shown = {
 		scope:actor = {
 			latria_has_brothel_house = yes
-			has_domicile_building_or_higher = latria_brothel_building_main_03
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_03
+			}
 		}
 		scope:recipient = scope:actor
 	}
@@ -276,6 +288,7 @@ latria_brothel_remove_worker_from_post_interaction = {
 	icon = latria_brothel_remove_worker_placeholder
 	desc = latria_brothel_remove_worker_from_post_desc
 	common_interaction = yes
+	hidden = yes
 	interface_priority = 45
 	category = interaction_category_friendly
 	auto_accept = yes

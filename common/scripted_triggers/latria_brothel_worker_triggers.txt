@@ -30,7 +30,9 @@ latria_brothel_can_recruit_worker = {
 latria_brothel_courtesan_slot_free = {
 	OR = {
 		AND = {
-			has_domicile_building_or_higher = latria_brothel_building_main_02
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_02
+			}
 			OR = {
 				NOT = { has_variable = latria_brothel_courtesan_slot_1 }
 				AND = {
@@ -40,7 +42,9 @@ latria_brothel_courtesan_slot_free = {
 			}
 		}
 		AND = {
-			has_domicile_building_or_higher = latria_brothel_building_main_04
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_04
+			}
 			OR = {
 				NOT = { has_variable = latria_brothel_courtesan_slot_2 }
 				AND = {
@@ -55,7 +59,9 @@ latria_brothel_courtesan_slot_free = {
 latria_brothel_performer_slot_free = {
 	OR = {
 		AND = {
-			has_domicile_building_or_higher = latria_brothel_building_main_01
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_01
+			}
 			OR = {
 				NOT = { has_variable = latria_brothel_performer_slot_1 }
 				AND = {
@@ -65,7 +71,9 @@ latria_brothel_performer_slot_free = {
 			}
 		}
 		AND = {
-			has_domicile_building_or_higher = latria_brothel_building_main_03
+			domicile ?= {
+				has_domicile_building_or_higher = latria_brothel_building_main_03
+			}
 			OR = {
 				NOT = { has_variable = latria_brothel_performer_slot_2 }
 				AND = {

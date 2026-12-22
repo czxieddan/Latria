@@ -55,20 +55,18 @@ on_courtier_decided_to_move_to_pool = {
 	}
 }
 
-on_death = {
+latria_brothel_worker_post_cleanup_on_death = {
+	trigger = {
+		OR = {
+			has_character_flag = latria_brothel_active_courtesan
+			has_character_flag = latria_brothel_active_performer
+		}
+		exists = liege
+		liege = { latria_has_brothel_house = yes }
+	}
 	effect = {
-		if = {
-			limit = {
-				OR = {
-					has_character_flag = latria_brothel_active_courtesan
-					has_character_flag = latria_brothel_active_performer
-				}
-				exists = liege
-				liege = { latria_has_brothel_house = yes }
-			}
-			liege = {
-				latria_brothel_clear_worker_post_effect = { WORKER = scope:root }
-			}
+		liege = {
+			latria_brothel_clear_worker_post_effect = { WORKER = scope:root }
 		}
 	}
 }

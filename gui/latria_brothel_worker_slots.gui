@@ -1,18 +1,19 @@
-# Transparent worker assignment panel shown below the brothel section in My Realm.
+# Worker assignment slots shown below the brothel section in My Realm.
 types LatriaBrothelWorkerSlots {
-type latria_brothel_worker_slot_interaction_button = button_round_interaction {
-	blockoverride "interaction_functions" {
-		blockoverride "show_interaction" {
-			visible = yes
+	type latria_brothel_worker_slot_interaction_button = button_round_interaction {
+		blockoverride "interaction_functions" {
+			blockoverride "show_interaction" {
+				visible = yes
+			}
+			enabled = yes
+			onclick = "[Character.OpenPlayerInteraction( PdxGuiWidget.GetName )]"
+			tooltip = "[Character.GetPlayerInteractionTooltip( PdxGuiWidget.GetName )]"
 		}
-		enabled = "[Character.IsPlayerInteractionValid( PdxGuiWidget.GetName )]"
-		onclick = "[Character.OpenPlayerInteraction( PdxGuiWidget.GetName )]"
-		tooltip = "[Character.GetPlayerInteractionTooltip( PdxGuiWidget.GetName )]"
 	}
-}
+
 
 	type latria_brothel_worker_slots_panel = widget {
-		size = { 500 132 }
+		size = { 500 190 }
 		alwaystransparent = yes
 
 		text_label_center = {
@@ -26,126 +27,290 @@ type latria_brothel_worker_slot_interaction_button = button_round_interaction {
 			alwaystransparent = yes
 		}
 
+		# Front hall performer.
 		widget = {
-			parentanchor = top|left
-			widgetanchor = top|left
 			position = { 16 34 }
-			size = { 230 42 }
+			size = { 230 68 }
 			alwaystransparent = yes
 
-			latria_brothel_worker_slot_interaction_button = {
-				name = "latria_brothel_assign_performer_slot_1_interaction"
-				datacontext = "[GetPlayer]"
+			portrait_head_small = {
+				name = "latria_brothel_empty_performer_slot_1"
+				datacontext = "[GetNullCharacter]"
+				visible = "[Not( GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet )]"
+				scale = 0.72
 				parentanchor = top|left
 				widgetanchor = top|left
-				size = { 42 42 }
+				blockoverride "portrait_button_template_onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_performer_slot_1_interaction')]"
+				}
+				blockoverride "portrait_button_template_onrightclick" {}
+				blockoverride "portrait_button_template_tooltip" {
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_performer_slot_1_interaction')]"
+				}
+				blockoverride "onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_performer_slot_1_interaction')]"
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_performer_slot_1_interaction')]"
+					button_icon = {
+						parentanchor = center
+						alwaystransparent = yes
+						size = { 26 26 }
+						position = { -5 0 }
+						texture = "gfx/interface/icons/flat_icons/plus.dds"
+					}
+				}
 			}
-			icon = {
-				position = { 7 7 }
-				size = { 28 28 }
-				texture = "gfx/interface/icons/traits/latria_performer.dds"
+			portrait_head_small = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').Char]"
 				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet]"
-				alwaystransparent = yes
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
 			}
 			text_single = {
-				position = { 54 11 }
-				min_width = 170
-				max_width = 170
+				position = { 64 5 }
+				min_width = 104
+				max_width = 104
 				text = "latria_brothel_worker_slot_performer_1"
 				alwaystransparent = yes
 			}
-		}
-
-		widget = {
-			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)1' )]"
-			parentanchor = top|left
-			widgetanchor = top|left
-			position = { 254 34 }
-			size = { 230 42 }
-			alwaystransparent = yes
-
-			latria_brothel_worker_slot_interaction_button = {
-				name = "latria_brothel_assign_courtesan_slot_1_interaction"
-				datacontext = "[GetPlayer]"
-				parentanchor = top|left
-				widgetanchor = top|left
-				size = { 42 42 }
-			}
-			icon = {
-				position = { 7 7 }
-				size = { 28 28 }
-				texture = "gfx/interface/icons/traits/latria_courtesan.dds"
-				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+			text_single = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet]"
+				position = { 64 29 }
+				min_width = 104
+				max_width = 104
+				text = "[Character.GetUIName]"
 				alwaystransparent = yes
 			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_performer_slot_1_interaction"
+				datacontext = "[GetPlayer]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet]"
+				position = { 174 5 }
+				size = { 24 24 }
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_remove_worker_from_post_interaction"
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_1').IsSet]"
+				position = { 202 5 }
+				size = { 24 24 }
+			}
+		}
+
+		# First courtesan room.
+		widget = {
+			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)1' )]"
+			position = { 254 34 }
+			size = { 230 68 }
+			alwaystransparent = yes
+
+			portrait_head_small = {
+				name = "latria_brothel_empty_courtesan_slot_1"
+				datacontext = "[GetNullCharacter]"
+				visible = "[Not( GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet )]"
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
+				blockoverride "portrait_button_template_onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_courtesan_slot_1_interaction')]"
+				}
+				blockoverride "portrait_button_template_onrightclick" {}
+				blockoverride "portrait_button_template_tooltip" {
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_courtesan_slot_1_interaction')]"
+				}
+				blockoverride "onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_courtesan_slot_1_interaction')]"
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_courtesan_slot_1_interaction')]"
+					button_icon = {
+						parentanchor = center
+						alwaystransparent = yes
+						size = { 26 26 }
+						position = { -5 0 }
+						texture = "gfx/interface/icons/flat_icons/plus.dds"
+					}
+				}
+			}
+			portrait_head_small = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
+			}
 			text_single = {
-				position = { 54 11 }
-				min_width = 170
-				max_width = 170
+				position = { 64 5 }
+				min_width = 104
+				max_width = 104
 				text = "latria_brothel_worker_slot_courtesan_1"
 				alwaystransparent = yes
 			}
-		}
-
-		widget = {
-			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)2' )]"
-			parentanchor = top|left
-			widgetanchor = top|left
-			position = { 16 82 }
-			size = { 230 42 }
-			alwaystransparent = yes
-
-			latria_brothel_worker_slot_interaction_button = {
-				name = "latria_brothel_assign_performer_slot_2_interaction"
-				datacontext = "[GetPlayer]"
-				parentanchor = top|left
-				widgetanchor = top|left
-				size = { 42 42 }
-			}
-			icon = {
-				position = { 7 7 }
-				size = { 28 28 }
-				texture = "gfx/interface/icons/traits/latria_performer.dds"
-				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+			text_single = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+				position = { 64 29 }
+				min_width = 104
+				max_width = 104
+				text = "[Character.GetUIName]"
 				alwaystransparent = yes
 			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_courtesan_slot_1_interaction"
+				datacontext = "[GetPlayer]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+				position = { 174 5 }
+				size = { 24 24 }
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_remove_worker_from_post_interaction"
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_1').IsSet]"
+				position = { 202 5 }
+				size = { 24 24 }
+			}
+		}
+
+		# Upper hall performer.
+		widget = {
+			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)2' )]"
+			position = { 16 108 }
+			size = { 230 68 }
+			alwaystransparent = yes
+
+			portrait_head_small = {
+				name = "latria_brothel_empty_performer_slot_2"
+				datacontext = "[GetNullCharacter]"
+				visible = "[Not( GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet )]"
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
+				blockoverride "portrait_button_template_onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_performer_slot_2_interaction')]"
+				}
+				blockoverride "portrait_button_template_onrightclick" {}
+				blockoverride "portrait_button_template_tooltip" {
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_performer_slot_2_interaction')]"
+				}
+				blockoverride "onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_performer_slot_2_interaction')]"
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_performer_slot_2_interaction')]"
+					button_icon = {
+						parentanchor = center
+						alwaystransparent = yes
+						size = { 26 26 }
+						position = { -5 0 }
+						texture = "gfx/interface/icons/flat_icons/plus.dds"
+					}
+				}
+			}
+			portrait_head_small = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
+			}
 			text_single = {
-				position = { 54 11 }
-				min_width = 170
-				max_width = 170
+				position = { 64 5 }
+				min_width = 104
+				max_width = 104
 				text = "latria_brothel_worker_slot_performer_2"
 				alwaystransparent = yes
 			}
+			text_single = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+				position = { 64 29 }
+				min_width = 104
+				max_width = 104
+				text = "[Character.GetUIName]"
+				alwaystransparent = yes
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_performer_slot_2_interaction"
+				datacontext = "[GetPlayer]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+				position = { 174 5 }
+				size = { 24 24 }
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_remove_worker_from_post_interaction"
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_performer_slot_2').IsSet]"
+				position = { 202 5 }
+				size = { 24 24 }
+			}
 		}
 
+		# Second courtesan room.
 		widget = {
 			visible = "[GreaterThanOrEqualTo_int32( GetPlayer.GetActiveLawInGroupWithFlag( 'latria_brothel_size' ).GetIndexInLawGroup, '(int32)3' )]"
-			parentanchor = top|left
-			widgetanchor = top|left
-			position = { 254 82 }
-			size = { 230 42 }
+			position = { 254 108 }
+			size = { 230 68 }
 			alwaystransparent = yes
 
-			latria_brothel_worker_slot_interaction_button = {
-				name = "latria_brothel_assign_courtesan_slot_2_interaction"
-				datacontext = "[GetPlayer]"
+			portrait_head_small = {
+				name = "latria_brothel_empty_courtesan_slot_2"
+				datacontext = "[GetNullCharacter]"
+				visible = "[Not( GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet )]"
+				scale = 0.72
 				parentanchor = top|left
 				widgetanchor = top|left
-				size = { 42 42 }
+				blockoverride "portrait_button_template_onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_courtesan_slot_2_interaction')]"
+				}
+				blockoverride "portrait_button_template_onrightclick" {}
+				blockoverride "portrait_button_template_tooltip" {
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_courtesan_slot_2_interaction')]"
+				}
+				blockoverride "onclick" {
+					onclick = "[GetPlayer.OpenPlayerInteraction('latria_brothel_assign_courtesan_slot_2_interaction')]"
+					tooltip = "[GetPlayer.GetPlayerInteractionTooltip('latria_brothel_assign_courtesan_slot_2_interaction')]"
+					button_icon = {
+						parentanchor = center
+						alwaystransparent = yes
+						size = { 26 26 }
+						position = { -5 0 }
+						texture = "gfx/interface/icons/flat_icons/plus.dds"
+					}
+				}
 			}
-			icon = {
-				position = { 7 7 }
-				size = { 28 28 }
-				texture = "gfx/interface/icons/traits/latria_courtesan.dds"
+			portrait_head_small = {
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').Char]"
 				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet]"
+				scale = 0.72
+				parentanchor = top|left
+				widgetanchor = top|left
+			}
+			text_single = {
+				position = { 64 5 }
+				min_width = 104
+				max_width = 104
+				text = "latria_brothel_worker_slot_courtesan_2"
 				alwaystransparent = yes
 			}
 			text_single = {
-				position = { 54 11 }
-				min_width = 170
-				max_width = 170
-				text = "latria_brothel_worker_slot_courtesan_2"
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet]"
+				position = { 64 29 }
+				min_width = 104
+				max_width = 104
+				text = "[Character.GetUIName]"
 				alwaystransparent = yes
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_assign_courtesan_slot_2_interaction"
+				datacontext = "[GetPlayer]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet]"
+				position = { 174 5 }
+				size = { 24 24 }
+			}
+			latria_brothel_worker_slot_interaction_button = {
+				name = "latria_brothel_remove_worker_from_post_interaction"
+				datacontext = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').Char]"
+				visible = "[GetPlayer.MakeScope.Var('latria_brothel_courtesan_slot_2').IsSet]"
+				position = { 202 5 }
+				size = { 24 24 }
 			}
 		}
 	}
