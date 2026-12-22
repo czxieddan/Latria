@@ -7,7 +7,10 @@ latria_courtesan_available_for_night = {
 			has_character_flag = latria_brothel_active_courtesan
 			liege = {
 				latria_has_brothel_house = yes
-				latria_brothel_carnal_sales_licensed = yes
+				OR = {
+					is_independent_ruler = yes
+					latria_brothel_carnal_sales_licensed = yes
+				}
 			}
 		}
 	}
