@@ -60,12 +60,20 @@ latria_brothel_quarterly_worker_effect = {
 			has_variable = latria_brothel_performer_slot_1
 			var:latria_brothel_performer_slot_1 = { is_alive = yes }
 		}
+		if = {
+			limit = { NOT = { has_variable = latria_brothel_fame } }
+			set_variable = { name = latria_brothel_fame value = 0 }
+		}
 		change_variable = { name = latria_brothel_fame add = 1 }
 	}
 	if = {
 		limit = {
 			has_variable = latria_brothel_performer_slot_2
 			var:latria_brothel_performer_slot_2 = { is_alive = yes }
+		}
+		if = {
+			limit = { NOT = { has_variable = latria_brothel_fame } }
+			set_variable = { name = latria_brothel_fame value = 0 }
 		}
 		change_variable = { name = latria_brothel_fame add = 1 }
 	}

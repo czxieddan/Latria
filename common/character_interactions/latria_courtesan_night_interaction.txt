@@ -60,7 +60,7 @@ latria_night_with_courtesan_interaction = {
 		scope:puppet_or_actor = {
 			custom_tooltip = {
 				text = latria_night_with_courtesan_cannot_pay
-				gold >= latria_night_with_courtesan_price
+				gold >= scope:recipient.latria_night_with_courtesan_price
 			}
 		}
 	}
