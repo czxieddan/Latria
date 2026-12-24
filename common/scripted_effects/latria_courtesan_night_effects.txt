@@ -10,59 +10,57 @@ latria_night_with_courtesan_pay_effect = {
 				min = 25
 			}
 		}
-		add_gold = {
-			value = scope:latria_night_price
-			multiply = -1
+		remove_gold = scope:latria_night_price
+	}
+
+	# The house is the brothel ruler whose court the paid character stands in.
+	$WALKER$ = {
+		if = {
+			limit = { employer ?= { latria_has_brothel_house = yes } }
+			employer ?= { save_scope_as = latria_night_house }
+		}
+		else = {
+			if = {
+				limit = { liege ?= { latria_has_brothel_house = yes } }
+				liege ?= { save_scope_as = latria_night_house }
+			}
+			else = {
+				if = {
+					limit = { latria_has_brothel_house = yes }
+					save_scope_as = latria_night_house
+				}
+			}
 		}
 	}
 
 	if = {
 		limit = {
-			$WALKER$ = { latria_is_brothel_folk = yes }
+			exists = scope:latria_night_house
+			$WALKER$ = { latria_courtesan_available_for_night = yes }
+		}
+		scope:latria_night_house = {
+			if = {
+				limit = { NOT = { has_variable = latria_brothel_fame } }
+				set_variable = { name = latria_brothel_fame value = 0 }
+			}
+			change_variable = { name = latria_brothel_fame add = 1 }
+		}
+	}
+	if = {
+		limit = {
+			exists = scope:latria_night_house
+			scope:latria_night_house = { has_treasury = yes }
+		}
+		scope:latria_night_house = {
+			add_treasury = {
+				value = scope:latria_night_price
+				multiply = 0.9
+			}
 		}
 		$WALKER$ = {
-			if = {
-				limit = { latria_has_brothel_house = yes }
-				save_scope_as = latria_night_house
-			}
-			else = {
-				liege ?= { save_scope_as = latria_night_house }
-			}
-		}
-		if = {
-			limit = {
-				exists = scope:latria_night_house
-				$WALKER$ = { latria_courtesan_available_for_night = yes }
-			}
-			scope:latria_night_house = {
-				if = {
-					limit = { NOT = { has_variable = latria_brothel_fame } }
-					set_variable = { name = latria_brothel_fame value = 0 }
-				}
-				change_variable = { name = latria_brothel_fame add = 1 }
-			}
-		}
-		if = {
-			limit = {
-				exists = scope:latria_night_house
-				scope:latria_night_house = { has_treasury = yes }
-			}
-			scope:latria_night_house = {
-				add_treasury = {
-					value = scope:latria_night_price
-					multiply = 0.9
-				}
-			}
-			$WALKER$ = {
-				add_gold = {
-					value = scope:latria_night_price
-					multiply = 0.1
-				}
-			}
-		}
-		else = {
-			$WALKER$ = {
-				add_gold = scope:latria_night_price
+			add_gold = {
+				value = scope:latria_night_price
+				multiply = 0.1
 			}
 		}
 	}
