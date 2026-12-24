@@ -1,4 +1,4 @@
-# Price of a night, set by the courtesan track and brothel scale.
+﻿# Price of a night, set by the courtesan track and brothel scale.
 # Larger houses draw wealthier guests and can charge more for the same service.
 latria_night_with_courtesan_price = {
 	value = 25

@@ -1,4 +1,4 @@
-namespace = latria_brothel
+﻿namespace = latria_brothel
 
 latria_brothel.0001 = {
 	theme = stewardship_wealth_focus

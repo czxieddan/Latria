@@ -1,4 +1,4 @@
-# Offer a landless stranger a place in the house for a fee.
+﻿# Offer a landless stranger a place in the house for a fee.
 latria_brothel_recruit_worker_interaction = {
 	icon = latria_brothel_recruit_worker_placeholder
 	desc = latria_brothel_recruit_worker_interaction_desc

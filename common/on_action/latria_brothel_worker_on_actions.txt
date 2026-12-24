@@ -1,4 +1,4 @@
-# Maintain worker protections and fame, and give players a yearly house gathering choice.
+﻿# Maintain worker protections and fame, and give players a yearly house gathering choice.
 quarterly_playable_pulse = {
 	on_actions = { latria_brothel_worker_quarterly_update }
 }
