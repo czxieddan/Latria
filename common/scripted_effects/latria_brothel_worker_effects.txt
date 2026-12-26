@@ -1,4 +1,4 @@
-# Clear a worker from every role slot in the current brothel house.
+﻿# Clear a worker from every role slot in the current brothel house.
 latria_brothel_clear_worker_post_effect = {
 	$WORKER$ = {
 		remove_character_flag = latria_brothel_active_courtesan

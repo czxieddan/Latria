@@ -1,4 +1,4 @@
-# Worker availability and role-slot checks for the brothel house.
+﻿# Worker availability and role-slot checks for the brothel house.
 latria_courtesan_available_for_night = {
 	has_trait = latria_courtesan
 	OR = {
