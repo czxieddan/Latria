@@ -322,9 +322,23 @@ widget = {
 	size = { 100% 100% }
 	layer = hud_layer
 	alwaystransparent = yes
+	allow_outside = yes
 	visible_at_creation = no
-	using = Window_Position_MainTab
+	alpha = 0
+	using = Window_Position_MainTab_Hide
 	visible = "[And( And( GetPlayer.IsValid, GetPlayer.GetGovernment.IsType( 'latria_brothel_government' ) ), And( GetVariableSystem.HasValue( 'bookmark', 'domain' ), IsGameViewOpen( 'my_realm' ) ) )]"
+
+	# Match the realm overlay: fade and slide with the domain tab.
+	state = {
+		name = _show
+		using = Animation_FadeIn_Quick
+		using = Window_Position_MainTab
+	}
+	state = {
+		name = _hide
+		using = Animation_FadeOut_Quick
+		using = Window_Position_MainTab_Hide
+	}
 
 	latria_brothel_worker_slots_panel = {
 		parentanchor = top|right
