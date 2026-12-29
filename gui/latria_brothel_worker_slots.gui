@@ -343,6 +343,6 @@ widget = {
 	latria_brothel_worker_slots_panel = {
 		parentanchor = top|right
 		widgetanchor = top|hcenter
-		position = { -336 480 }
+		position = { -334 480 }
 	}
 }
