@@ -7,7 +7,6 @@ latria_courtesan = {
 	icon = latria_courtesan.dds
 
 	attraction_opinion = 10
-	fertility = 0.05
 	monthly_prestige = -0.05
 
 	shown_in_ruler_designer = yes
