@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetName]"
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] – [latria_brothel_house|El]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "Domy publiczne są bazą operacyjną gospodarstwa domu publicznego i wszyscy jego goście są w nich przyjmowani.\n\nKażda postać domu publicznego ma [domicile|E] w postaci domu publicznego. Jeśli istnieje [merchant_patron|E], dom publiczny znajduje się zazwyczaj w jego [merchant_patron_possessive|E] [holding|E].\n\nBudynki domu publicznego są [domicile_buildings|E] tego domu, zapewniając premie dla jego działalności i wszystkich z nim związanych. Dom publiczny oferuje również zakwaterowanie swoim [courtiers|E], członkom rodziny oraz [knights|E], których można zatrudnić jako [deputies|E].\n\n#WEAK Podobnie jak [courts|E], domy publiczne obejmują niektórych bezimiennych [characters|E], niewystarczająco ważnych, by ich przedstawiać (choć jest ich mniej).#!"

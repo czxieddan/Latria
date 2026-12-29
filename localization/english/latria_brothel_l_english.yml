@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetAdjective]"
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] [latria_brothel_house|E]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "Brothel houses are the base of operations of the brothel household, and all its guests are received within them.\n\nEach brothel character has a brothel house [domicile|E]. If a [merchant_patron|E] exists, the brothel house is typically located in their [merchant_patron_possessive|E] [holding|E].\n\nBrothel buildings are the [domicile_buildings|E] of the house, providing bonuses to its business and to all those who affiliate with it. The brothel house also offers residency to its [courtiers|E], along with family members, and [knights|E], who may be hired as [deputies|E].\n\n#WEAK Like [courts|E], brothel houses include some nameless [characters|E] not important enough to portray (albeit fewer of them).#!"

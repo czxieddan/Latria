@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetAdjective]"
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )] [latria_brothel_house|E]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "유곽은 그 집안의 운영 거점이며, 찾는 손님은 모두 이곳에서 맞는다.\n\n유곽 인물은 누구나 유곽이라는 [domicile|E]를 가진다. [merchant_patron|E]가 있으면 유곽은 대개 그[merchant_patron_possessive|E] [holding|E] 안에 자리한다.\n\n유곽 건물은 그 집의 [domicile_buildings|E]로, 영업과 관련자 전원에게 보너스를 제공한다. 유곽은 [courtiers|E]와 가족, 그리고 [deputies|E]로 고용될 수 있는 [knights|E]에게도 거처를 제공한다.\n\n#WEAK [courts|E]와 마찬가지로 유곽에도 그릴 만큼 중요하지 않은 이름 없는 [characters|E]가 있다(단 수는 더 적다).#!"

@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.Custom('GetGovernmentIcon')] [Character.GetGovernment.GetAdjective]"
  LATRIA_BROTHEL_REALM_TYPE: "[SelectLocalization(ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '')] [latria_brothel_house|E]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "Freudenhäuser sind die Operationsbasis des Freudenhaushalts, und alle seine Gäste werden in ihnen empfangen.\n\nJede Freudenhausfigur hat ein Freudenhaus als [domicile|E]. Gibt es einen [merchant_patron|E], befindet sich das Freudenhaus meist in dessen [merchant_patron_possessive|E] [holding|E].\n\nFreudenhausgebäude sind die [domicile_buildings|E] des Hauses und geben Boni für das Geschäft und alle, die damit verbunden sind. Das Freudenhaus bietet außerdem seinen [courtiers|E], Familienmitgliedern und [knights|E], die als [deputies|E] angeworben werden können, Wohnraum.\n\n#WEAK Wie [courts|E] umfassen Freudenhäuser einige namenlose [characters|E], die nicht wichtig genug sind, um dargestellt zu werden (wenn auch weniger).#!"

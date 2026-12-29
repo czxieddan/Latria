@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.GetGovernment.GetAdjective][Character.Custom('GetGovernmentIcon')]"
  LATRIA_BROTHEL_REALM_TYPE: "[latria_brothel_house|E] [SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "Les maisons de tolérance sont la base d'opérations de la maison close, et tous ses invités y sont reçus.\n\nChaque personnage de maison close a un [domicile|E] de maison close. Si un [merchant_patron|E] existe, le domicile de la maison close se situe généralement dans sa [merchant_patron_possessive|E] [holding|E].\n\nLes bâtiments de la maison close sont les [domicile_buildings|E] de la maison, offrant des bonus à son commerce et à tous ceux qui y sont associés. La maison close offre aussi le logement à ses [courtiers|E], aux membres de la famille et aux [knights|E] qui peuvent être engagés comme [deputies|E].\n\n#WEAK Comme les [courts|E], les maisons closes comptent quelques [characters|E] sans nom, pas assez importants pour être dépeints (mais en plus petit nombre).#!"

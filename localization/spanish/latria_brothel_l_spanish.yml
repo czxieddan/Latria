@@ -21,6 +21,7 @@
  latria_brothel_house_domicile_type_tooltip: "[domicile|E]"
  GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL: "[Character.GetGovernment.GetAdjective] [Character.Custom('GetGovernmentIcon')]"
  LATRIA_BROTHEL_REALM_TYPE: "[latria_brothel_house|E] [SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE_ICON_LATRIA_BROTHEL', '' )]"
+ latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house: "$latria_brothel_house_domicile_type$"
  game_concept_latria_brothel_house_i: "@latria_brothel_house!"
  game_concept_latria_brothel_house_desc: "Las mancebías son la base de operaciones de la casa de mancebía, y todos sus huéspedes son recibidos en ellas.\n\nCada personaje de mancebía tiene un [domicile|E] de mancebía. Si existe un [merchant_patron|E], la mancebía suele estar situada en su [merchant_patron_possessive|E] [holding|E].\n\nLos edificios de la mancebía son los [domicile_buildings|E] de la casa y aportan bonificaciones a su negocio y a todos los relacionados con él. La mancebía también ofrece alojamiento a sus [courtiers|E], a los familiares y a los [knights|E] que pueden ser contratados como [deputies|E].\n\n#WEAK Al igual que las [courts|E], las mancebías incluyen a algunos [characters|E] sin nombre, no lo bastante importantes para ser representados (aunque en menor número).#!"
