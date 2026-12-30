@@ -6,6 +6,10 @@ latria_courtesan = {
 	category = fame
 	icon = latria_courtesan.dds
 
+	flag = can_not_marry
+	inheritance_blocker = all
+	claim_inheritance_blocker = all
+
 	attraction_opinion = 10
 	monthly_prestige = -0.05
 
@@ -45,6 +49,10 @@ latria_courtesan = {
 latria_performer = {
 	category = fame
 	icon = latria_performer.dds
+
+	flag = can_not_marry
+	inheritance_blocker = all
+	claim_inheritance_blocker = all
 
 	diplomacy = 1
 	monthly_prestige = 0.05
