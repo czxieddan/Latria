@@ -56,7 +56,7 @@
  latria_brothel_size_confirmation_title: "[Law.GetNameNoTooltip]になる"
  latria_brothel_size_confirmation_button_text: "娼館を拡張する"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
- has_latria_brothel_size_cooldown: "娼館の規模を最近変えたばかりである\n  @alert_icon!#alert_trial [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]を過ぎるまで再び変えることはできない#!"
+ has_latria_brothel_size_cooldown: "娼館の規模を変更したばかりです\n    @alert_icon! #alert_trial [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]後に再度変更することができます#!"
  NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
  not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 

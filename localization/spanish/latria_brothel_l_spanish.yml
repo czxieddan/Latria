@@ -56,7 +56,7 @@
  latria_brothel_size_confirmation_title: "Pasar a ser [Law.GetNameNoTooltip]"
  latria_brothel_size_confirmation_button_text: "Ampliar el burdel"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
- has_latria_brothel_size_cooldown: "Has cambiado el tamaño del burdel hace poco\n  @alert_icon!#alert_trial No podrás volver a cambiarlo hasta dentro de [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]#!"
+ has_latria_brothel_size_cooldown: "Has cambiado hace poco el tamaño del burdel.\n    @alert_icon! #alert_trial Podrá cambiarse de nuevo tras [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]#!"
  NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
  not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 

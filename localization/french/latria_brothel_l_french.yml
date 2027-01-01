@@ -56,7 +56,7 @@
  latria_brothel_size_confirmation_title: "Devenir [Law.GetNameNoTooltip]"
  latria_brothel_size_confirmation_button_text: "Agrandir le lupanar"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
- has_latria_brothel_size_cooldown: "Vous avez récemment changé la taille du lupanar\n  @alert_icon!#alert_trial Il faudra attendre [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )] pour la changer à nouveau#!"
+ has_latria_brothel_size_cooldown: "Vous avez récemment changé la taille du lupanar\n    @alert_icon! #alert_trial Vous pourrez la refaire dans [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )]#!"
  NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
  not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 

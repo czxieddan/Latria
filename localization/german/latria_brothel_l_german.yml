@@ -56,7 +56,7 @@
  latria_brothel_size_confirmation_title: "[Law.GetNameNoTooltip] werden"
  latria_brothel_size_confirmation_button_text: "Freudenhaus ausbauen"
  latria_brothel_size_pass_phrase: "[Law.GetNameNoTooltip]"
- has_latria_brothel_size_cooldown: "Ihr habt die Größe des Freudenhauses erst kürzlich geändert\n  @alert_icon!#alert_trial Erst in [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )] kann sie erneut geändert werden#!"
+ has_latria_brothel_size_cooldown: "Ihr habt unlängst die Größe Eures Freudenhauses geändert.\n @alert_icon! #alert_trial Sie ist erneut änderbar nach [GetCurrentDateWithDiff( GetVarTimeRemaining( CHARACTER.MakeScope, 'latria_brothel_size_cooldown') )].#!"
  NOT_has_latria_brothel_size_cooldown: "$has_latria_brothel_size_cooldown$"
  not_has_latria_brothel_size_cooldown_first: "$has_latria_brothel_size_cooldown$"
 
